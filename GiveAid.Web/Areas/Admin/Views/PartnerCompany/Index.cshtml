@@ -1,0 +1,33 @@
+﻿@model IEnumerable<GiveAid.Application.DTOs.PartnerCompanyListDto>
+
+<h2>Partner Companies</h2>
+
+<a asp-action="Create" class="btn btn-primary mb-3">Add New</a>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Logo</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var company in Model)
+        {
+            <tr>
+                <td>@company.Name</td>
+                <td>@company.Description</td>
+                <td><img src="@company.LogoUrl" style="height:60px" /></td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@company.Id" class="btn btn-warning">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@company.Id" class="btn btn-sm btn-danger">Delete</a>
+                    @* <form asp-action="Delete" asp-route-id="@company.Id" method="post" style="display:inline;">
+                        <button type="submit" class="btn btn-danger">Delete</button>
+                    </form> *@
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,37 @@
+﻿@model IEnumerable<GiveAid.Domain.Models.GalleryItem>
+
+<h2>Gallery</h2>
+<a asp-action="Create" class="btn btn-primary mb-3">Add New Image</a>
+
+<div class="table-responsive">
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Image</th>
+            <th>Caption</th>
+            <th>Created</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach(var item in Model)
+        {
+            <tr>
+                <td><img src="@item.ImageUrl" width="120" class="img-thumbnail" /></td>
+                <td>@item.Caption</td>
+                <td>@item.CreatedAt.ToShortDateString()</td>
+
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-warning btn-sm">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-danger btn-sm">Delete</a>
+
+                    @* <form asp-action="Delete" asp-route-id="@item.Id" method="post" class="d-inline">
+                        <button class="btn btn-danger btn-sm" onclick="return confirm('Delete?')">Delete</button>
+                    </form> *@
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+</div>

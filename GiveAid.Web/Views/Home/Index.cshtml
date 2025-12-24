@@ -1,0 +1,318 @@
+﻿@model GiveAid.Application.ViewModels.HomePageViewModel
+
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+<div class="hero animate-on-scroll animate-right">
+    <section class="">
+        @* <div class="hero-overlay"></div> *@
+        <div class="hero-content">
+            <h1 class="hero-heading animate-on-scroll animate-top">Join Hands to Make a Difference</h1>
+            <p class=" animate-on-scroll animate-bottom">Together we can support NGOs, help communities, and change lives. Your contribution matters.</p>
+            <div class="hero-buttons">
+                <a asp-controller="Donation" asp-action="Donate" data-auth-check class="btn btn-slide animate-on-scroll animate-left">
+                    <span>Donate Now</span>
+                </a>
+                <a asp-controller="About" asp-action="Index" class="btn btn-slide-outline animate-on-scroll animate-right">
+                    <span>Learn More</span>
+                </a>
+            </div>
+        </div>
+    </section>
+</div>
+
+<!-- PARTNERS -->
+<section class="partners position-relative" style="background-color:#f0fffc;">
+    <div class="gradient-edge"></div>
+    <div class="gradient-edge"></div>
+
+    <h2 class="section-title text-center" style="margin-top:0; margin-bottom:18px;">Our Partners</h2>
+
+    <div class="partner-carousel">
+        <div class="partner-track" id="partnerTrack">
+            @foreach (var img in Model.Companies)
+            {
+                <div class="logo-card">
+                    @if (!string.IsNullOrEmpty(img.LogoUrl))
+                    {
+                        <img src="@img.LogoUrl" alt="Partner logo" />
+                    }
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+
+
+<div class="custom-container mb-5 pb-5">
+    <!-- WHAT WE DO -->
+    <section class="what-we-do">
+        <h2 class="section-title mt-5 animate-on-scroll animate-top">What We Do</h2>
+        <p class="section-subtitle animate-on-scroll animate-left">We are committed to helping communities through trusted charity programs.</p>
+        <div class="custom-card-grid-3">
+            @foreach (var evt in Model.Events.Take(3))
+            {
+                <div class="custom-card animate-on-scroll animate-bottom">
+                    @if (!string.IsNullOrEmpty(evt.ImageUrl))
+                    {
+                        <img src="@evt.ImageUrl" alt="" style="width:330px; object-fit:cover; border-radius:8px;">
+                    }
+                    <h3>@evt.Title</h3>
+                    <p>@evt.Description</p>
+                    <small class="date-time">@evt.EventDate.ToString("yyyy-MM-dd")</small>
+                </div>
+            }
+        </div>
+    </section>
+
+
+    <!--HOW ITS WORKS-->
+    <section class="how-it-works">
+        <div class="how-header">
+            <h2 class="section-title mt-5 animate-on-scroll animate-right">How GiveAid Works</h2>
+            <p class="sub-para animate-on-scroll animate-left">
+                Making a difference is simple. Follow these easy steps to support
+                causes that matter.
+            </p>
+        </div>
+
+        <div class="how-steps animate-on-scroll animate-right">
+
+            <div class="how-step animate-on-scroll animate-bottom">
+                <div class="step-icon">1</div>
+                <h3>Choose a Cause</h3>
+                <p>
+                    Browse verified causes and select the one that aligns with your
+                    values and passion.
+                </p>
+            </div>
+
+            <div class="how-step animate-on-scroll animate-bottom">
+                <div class="step-icon">2</div>
+                <h3>Donate Securely</h3>
+                <p>
+                    Make a safe and secure donation using trusted payment methods.
+                    Every contribution counts.
+                </p>
+            </div>
+
+            <div class="how-step animate-on-scroll animate-bottom">
+                <div class="step-icon">3</div>
+                <h3>Track Your Impact</h3>
+                <p>
+                    Receive updates and reports showing how your donation is creating
+                    real-world impact.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Ngos -->
+    <section class="ngos">
+            <h2 class="section-title mt-5 animate-on-scroll animate-top">Our NGOs</h2>
+            <p class="section-subtitle animate-on-scroll animate-left">We are committed to helping communities through trusted charity programs.</p>
+
+        <div class="ngo-carousel-wrapper">
+            <button class="carousel-btn prev">&#10094;</button>
+
+    
+
+        <div class="ngo-carousel">
+                @foreach (var evt in Model.Ngos)
+                {
+                    <div class="ngo-custom-card animate-on-scroll animate-bottom">
+                        @if (!string.IsNullOrEmpty(evt.LogoUrl))
+                        {
+                            <img src="@evt.LogoUrl" alt="" style="width:330px; object-fit:cover; border-radius:8px;">
+                        }
+                        <div class="contain">
+                            <h3>@evt.Name</h3>
+                            <p>@evt.Description</p>
+                        </div>
+                    </div>
+                }
+            </div>
+            <button class="carousel-btn next">&#10095;</button>
+            </div>
+        </section>
+
+
+    <!-- FEATURED CAUSES -->
+    <section class="features-cards">
+        <h2 class="section-title animate-on-scroll animate-top">Featured Causes</h2>
+        <div class="custom-card-grid-3">
+            <div class="custom-card-secondary animate-on-scroll animate-bottom">
+                <img src="~/images/flood.jpg" alt="images">
+                <h3>Help Flood Victims</h3>
+                <p>Provide food, shelter & emergency medical support.</p>
+                <a class="btn-small btn-pri mb-3" asp-controller="Donation" asp-action="Donate" data-auth-check>Donate</a>
+            </div>
+            <div class="custom-card-secondary animate-on-scroll animate-bottom">
+                <img src="~/images/orphans.jpg" alt="images">
+                <h3>Support Orphans</h3>
+                <p>Your small donation can bring big smiles to orphaned children.</p>
+                <a class="btn-small btn-pri mb-3" asp-controller="Donation" asp-action="Donate" data-auth-check>Donate</a>
+            </div>
+            <div class="custom-card-secondary animate-on-scroll animate-bottom">
+                <img src="~/images/education.jpg" alt="images">
+                <h3>Education For All</h3>
+                <p>We help children continue their education with full support.</p>
+                <a class="btn-small btn-pri mb-3" asp-controller="Donation" asp-action="Donate" data-auth-check>Donate</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- GALLERY PREVIEW -->
+    <section class="gallery-preview">
+        <h2 class="section-title animate-on-scroll animate-left">Our Gallery</h2>
+        <p class="section-subtitle animate-on-scroll animate-right">Take a glimpse at our outreach activities.</p>
+        <div class="custom-card-grid-4">
+
+
+            @foreach (var img in Model.GalleryItems.Take(4))
+            {
+                <div class="custom-card-secondary animate-on-scroll animate-bottom">
+                    @if (!string.IsNullOrEmpty(img.ImageUrl))
+                    {
+                        <img src="@img.ImageUrl" alt="">
+                    }
+                </div>
+            }
+
+            @* <img src="@Model.GalleryItems.FirstOrDefault()?.ImageUrl" alt="">
+            <img src="@Model.GalleryItems.FirstOrDefault()?.ImageUrl" alt="">
+            <img src="@Model.GalleryItems.FirstOrDefault()?.ImageUrl" alt="">
+            <img src="@Model.GalleryItems.FirstOrDefault()?.ImageUrl" alt=""> *@
+        </div>
+        <a class="bt btn-pri mt-5" asp-controller="Gallery" asp-action="Index">
+            <span>View Full Gallery</span>
+        </a>
+    </section>
+
+
+    <!-- FAQS SECTION -->
+    <section class="faqs-section">
+        <div class="faqs-header">
+            <h2>Frequently Asked Questions</h2>
+            <p>
+                Find answers to common questions about donations, transparency,
+                and how GiveAid supports communities in need.
+            </p>
+        </div>
+
+        <div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    What is GiveAid and how does it work?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        GiveAid is a nonprofit donation platform that connects donors
+                        with verified causes and communities. We ensure that every
+                        contribution is directed toward meaningful, real-world impact.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Is my donation secure?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Yes. All donations are processed using secure payment systems
+                        and encrypted transactions to protect your personal and
+                        financial information.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    How do you ensure transparency?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        We work only with verified partners and provide detailed reports
+                        showing how funds are allocated and used across our supported
+                        initiatives.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Can I choose where my donation goes?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Absolutely. You can select specific causes or campaigns that
+                        align with your values, such as healthcare, education, or
+                        emergency relief.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    How can I get involved beyond donating?
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        You can support GiveAid by volunteering, spreading awareness,
+                        or inviting others to contribute toward causes that matter.
+                    </p>
+                </div>
+            </div>
+    </section>
+
+
+ </div>
+
+
+<!-- CTA SECTION -->
+<section class="cta">
+    <h2 class="">Ready To Make A Difference?</h2>
+    <p>Your support can change lives. Join our mission today.</p>
+
+    <a asp-controller="Donation" asp-action="Donate" data-auth-check class="btn btn-slide-outline">
+        <span>Start Donating</span>
+    </a>
+</section>
+
+
+
+    <script>
+    const carousel = document.querySelector('.ngo-carousel');
+     const cards = document.querySelectorAll('.ngo-custom-card');
+     const nextBtn = document.querySelector('.carousel-btn.next');
+     const prevBtn = document.querySelector('.carousel-btn.prev');
+
+     let index = 0; 
+     const cardWidth = cards[0].offsetWidth + 20;
+
+     nextBtn.addEventListener('click', () => {
+         if (index < cards.length - 1) {
+             index++;
+             carousel.style.transform = `translateX(-${index * cardWidth}px)`;
+         }
+     });
+
+     prevBtn.addEventListener('click', () => {
+         if (index > 0) {
+             index--;
+             carousel.style.transform = `translateX(-${index * cardWidth}px)`;
+         }
+     });
+
+    </script>

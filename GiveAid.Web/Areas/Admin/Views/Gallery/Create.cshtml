@@ -1,0 +1,18 @@
+﻿@model GiveAid.Application.DTOs.GalleryCreateDto
+
+<h2>Add Image</h2>
+
+<form asp-action="Create" method="post" enctype="multipart/form-data">
+    <div class="mb-3">
+        <label>Image</label>
+        <input asp-for="Image" type="file" class="form-control" />
+        <span asp-validation-for="Image" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label>Caption</label>
+        <input asp-for="Caption" class="form-control" />
+    </div>
+
+    <button class="btn btn-success">Submit</button>
+</form>

@@ -1,0 +1,44 @@
+﻿@model IEnumerable<GiveAid.Application.DTOs.QueryListDto>
+
+@if (TempData["ModalMessage"] != null)
+{
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            openModal({
+                title: "@TempData["ModalTitle"]",
+                message: "@TempData["ModalMessage"]",
+                type: "@TempData["ModalType"]"
+            });
+        });
+    </script>
+}
+
+<div class="custom-container pb-5">
+<h2 class="section-title pt-10">Your Queries</h2>
+<a class="bt btn-pri mb-3" asp-action="Create">Raise New Query</a>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Subject</th>
+            <th>Message</th>
+            <th>Admin Reply</th>
+            <th>Status</th>
+            <th>Created At</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var q in Model)
+        {
+            <tr>
+                <td>@q.Subject</td>
+                <td>@q.Message</td>
+                <td>@(q.AdminReply ?? "Pending...")</td>
+                <td>@(q.IsResolved ? "Resolved" : "Open")</td>
+                <td>@q.CreatedAt.ToString("yyyy-MM-dd")</td>
+            </tr>
+        }
+    </tbody>
+</table>
+</div>

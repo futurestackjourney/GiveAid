@@ -1,0 +1,51 @@
+﻿@model IEnumerable<GiveAid.Application.DTOs.ProgramEventListDto>
+
+@{
+    ViewData["Title"] = "Program Events";
+}
+
+<h2>Program Events</h2>
+
+<div class="table-responsive">
+<a asp-action="Create" class="btn btn-primary mb-3">Add New Event</a>
+
+<table class="table table-bordered table-striped text-nowrap" style="width:100dvw;">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Description</th>
+            <th>Event Date</th>
+            <th>Image</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var evt in Model)
+        {
+            <tr>
+                <td>@evt.Title</td>
+                <td>@evt.Description</td>
+                <td>@evt.EventDate.ToString("yyyy-MM-dd")</td>
+                <td>
+                    @if (!string.IsNullOrEmpty(evt.ImageUrl))
+                    {
+                        <img src="@evt.ImageUrl" alt="@evt.Title" style="height:60px" />
+                    }
+                </td>
+                <td>
+                    <div class="d-flex gap-3 justify-content-center">
+                         <a asp-action="InterestedUsers" asp-route-eventId="@evt.Id" class="btn btn-info">
+                              View Interested Users
+                         </a>
+                         <a asp-action="Edit" asp-route-id="@evt.Id" class="btn btn-warning">Edit</a>
+                         <a asp-action="Delete" asp-route-id="@evt.Id" class="btn btn-danger btn-sm">Delete</a>
+                    @* <form asp-action="DeleteConfirmed" asp-route-id="@evt.Id" method="post" style="display:inline;">
+                        <button type="submit" class="btn btn-danger" onclick="return confirm('Are you sure?')">Delete</button>
+                    </form> *@
+                    </div>          
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+</div>

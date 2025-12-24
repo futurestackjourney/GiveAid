@@ -1,0 +1,1189 @@
+2025-12-12 21:53:55.547 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 21:53:55.673 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 21:54:02.729 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 21:54:02.909 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 21:54:03.774 [INF] <<< RESPONSE: GET / | Status: 200 | 866ms | Client: ::1
+2025-12-12 21:54:03.784 [INF] HTTP GET / responded 200 in 1035.5064 ms
+2025-12-12 21:54:03.805 [INF] <<< RESPONSE: GET / | Status: 200 | 1103ms | Client: ::1
+2025-12-12 21:54:03.812 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 21:54:03.812 [INF] >>> REQUEST: GET /images/logo.png | Client: ::1
+2025-12-12 21:54:03.812 [INF] >>> REQUEST: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Client: ::1
+2025-12-12 21:54:03.823 [INF] HTTP GET /images/logo.png responded 304 in 3.0361 ms
+2025-12-12 21:54:03.823 [INF] HTTP GET /css/site.css responded 304 in 6.0144 ms
+2025-12-12 21:54:03.823 [INF] HTTP GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png responded 304 in 0.3966 ms
+2025-12-12 21:54:03.830 [INF] <<< RESPONSE: GET /images/logo.png | Status: 304 | 18ms | Client: ::1
+2025-12-12 21:54:03.837 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 25ms | Client: ::1
+2025-12-12 21:54:03.848 [INF] <<< RESPONSE: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Status: 304 | 36ms | Client: ::1
+2025-12-12 21:54:03.851 [INF] >>> REQUEST: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Client: ::1
+2025-12-12 21:54:03.853 [INF] >>> REQUEST: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Client: ::1
+2025-12-12 21:54:03.853 [INF] >>> REQUEST: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Client: ::1
+2025-12-12 21:54:03.854 [INF] >>> REQUEST: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Client: ::1
+2025-12-12 21:54:03.854 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-12 21:54:03.854 [INF] >>> REQUEST: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Client: ::1
+2025-12-12 21:54:03.860 [INF] >>> REQUEST: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Client: ::1
+2025-12-12 21:54:03.860 [INF] >>> REQUEST: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Client: ::1
+2025-12-12 21:54:03.868 [INF] HTTP GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png responded 304 in 2.4730 ms
+2025-12-12 21:54:03.868 [INF] >>> REQUEST: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Client: ::1
+2025-12-12 21:54:03.871 [INF] HTTP GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png responded 304 in 0.3622 ms
+2025-12-12 21:54:03.874 [INF] HTTP GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png responded 304 in 0.3396 ms
+2025-12-12 21:54:03.883 [INF] HTTP GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png responded 304 in 0.9613 ms
+2025-12-12 21:54:03.888 [INF] HTTP GET /js/site.js responded 304 in 0.4194 ms
+2025-12-12 21:54:03.891 [INF] HTTP GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png responded 304 in 0.3123 ms
+2025-12-12 21:54:03.894 [INF] HTTP GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png responded 304 in 0.3050 ms
+2025-12-12 21:54:03.897 [INF] HTTP GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg responded 304 in 0.4467 ms
+2025-12-12 21:54:03.906 [INF] <<< RESPONSE: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Status: 304 | 54ms | Client: ::1
+2025-12-12 21:54:03.909 [INF] HTTP GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg responded 304 in 0.3202 ms
+2025-12-12 21:54:03.915 [INF] <<< RESPONSE: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Status: 304 | 62ms | Client: ::1
+2025-12-12 21:54:03.923 [INF] <<< RESPONSE: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Status: 304 | 70ms | Client: ::1
+2025-12-12 21:54:03.929 [INF] <<< RESPONSE: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Status: 304 | 74ms | Client: ::1
+2025-12-12 21:54:03.939 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 85ms | Client: ::1
+2025-12-12 21:54:03.946 [INF] <<< RESPONSE: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Status: 304 | 91ms | Client: ::1
+2025-12-12 21:54:03.957 [INF] <<< RESPONSE: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Status: 304 | 96ms | Client: ::1
+2025-12-12 21:54:03.963 [INF] <<< RESPONSE: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Status: 304 | 103ms | Client: ::1
+2025-12-12 21:54:03.969 [INF] >>> REQUEST: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Client: ::1
+2025-12-12 21:54:03.974 [INF] <<< RESPONSE: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Status: 304 | 106ms | Client: ::1
+2025-12-12 21:54:03.977 [INF] >>> REQUEST: GET /images/flood.jpg | Client: ::1
+2025-12-12 21:54:03.982 [INF] >>> REQUEST: GET /images/orphans.jpg | Client: ::1
+2025-12-12 21:54:03.988 [INF] >>> REQUEST: GET /images/education.jpg | Client: ::1
+2025-12-12 21:54:03.991 [INF] >>> REQUEST: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Client: ::1
+2025-12-12 21:54:04.002 [INF] >>> REQUEST: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Client: ::1
+2025-12-12 21:54:04.006 [INF] >>> REQUEST: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Client: ::1
+2025-12-12 21:54:04.009 [INF] >>> REQUEST: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Client: ::1
+2025-12-12 21:54:04.013 [INF] HTTP GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg responded 304 in 1.0224 ms
+2025-12-12 21:54:04.025 [INF] HTTP GET /images/flood.jpg responded 304 in 0.3280 ms
+2025-12-12 21:54:04.027 [INF] HTTP GET /images/orphans.jpg responded 304 in 0.3517 ms
+2025-12-12 21:54:04.034 [INF] HTTP GET /images/education.jpg responded 304 in 1.1002 ms
+2025-12-12 21:54:04.037 [INF] HTTP GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg responded 304 in 0.7069 ms
+2025-12-12 21:54:04.043 [INF] HTTP GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg responded 304 in 0.2840 ms
+2025-12-12 21:54:04.045 [INF] HTTP GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg responded 304 in 0.5669 ms
+2025-12-12 21:54:04.046 [INF] >>> REQUEST: GET /images/hero-bg.jpg | Client: ::1
+2025-12-12 21:54:04.051 [INF] HTTP GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg responded 304 in 0.3628 ms
+2025-12-12 21:54:04.058 [INF] <<< RESPONSE: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Status: 304 | 89ms | Client: ::1
+2025-12-12 21:54:04.069 [INF] <<< RESPONSE: GET /images/flood.jpg | Status: 304 | 92ms | Client: ::1
+2025-12-12 21:54:04.077 [INF] <<< RESPONSE: GET /images/orphans.jpg | Status: 304 | 94ms | Client: ::1
+2025-12-12 21:54:04.086 [INF] <<< RESPONSE: GET /images/education.jpg | Status: 304 | 98ms | Client: ::1
+2025-12-12 21:54:04.094 [INF] <<< RESPONSE: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Status: 304 | 102ms | Client: ::1
+2025-12-12 21:54:04.122 [INF] <<< RESPONSE: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Status: 304 | 119ms | Client: ::1
+2025-12-12 21:54:04.128 [INF] <<< RESPONSE: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Status: 304 | 121ms | Client: ::1
+2025-12-12 21:54:04.133 [INF] HTTP GET /images/hero-bg.jpg responded 304 in 0.5991 ms
+2025-12-12 21:54:04.140 [INF] <<< RESPONSE: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Status: 304 | 130ms | Client: ::1
+2025-12-12 21:54:04.291 [INF] <<< RESPONSE: GET /images/hero-bg.jpg | Status: 304 | 244ms | Client: ::1
+2025-12-12 22:34:21.877 [INF] >>> REQUEST: GET /images/hero1.png | Client: ::1
+2025-12-12 22:34:21.950 [INF] HTTP GET /images/hero1.png responded 200 in 67.4323 ms
+2025-12-12 22:34:21.954 [INF] <<< RESPONSE: GET /images/hero1.png | Status: 200 | 77ms | Client: ::1
+2025-12-12 22:36:15.821 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-12 22:36:15.830 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-12 22:36:15.833 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 2ms | Client: ::1
+2025-12-12 22:36:15.836 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 12.1953 ms
+2025-12-12 22:36:15.841 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 20ms | Client: ::1
+2025-12-12 22:36:15.877 [INF] >>> REQUEST: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map | Client: ::1
+2025-12-12 22:36:15.903 [INF] >>> REQUEST: GET /lib/bootstrap/dist/css/bootstrap.min.css.map | Client: ::1
+2025-12-12 22:36:15.941 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 61.1140 ms
+2025-12-12 22:36:15.948 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map | Status: 200 | 70ms | Client: ::1
+2025-12-12 22:36:15.996 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 89.4398 ms
+2025-12-12 22:36:16.003 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/css/bootstrap.min.css.map | Status: 200 | 99ms | Client: ::1
+2025-12-12 22:36:59.588 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 22:36:59.596 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 22:36:59.775 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 22:36:59.782 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 22:36:59.803 [INF] HTTP GET /css/site.css responded 200 in 17.9318 ms
+2025-12-12 22:36:59.803 [INF] HTTP GET /css/site.css responded 200 in 26.5314 ms
+2025-12-12 22:36:59.806 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 23ms | Client: ::1
+2025-12-12 22:36:59.808 [INF] <<< RESPONSE: GET / | Status: 200 | 212ms | Client: ::1
+2025-12-12 22:36:59.809 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 34ms | Client: ::1
+2025-12-12 22:36:59.813 [INF] HTTP GET / responded 200 in 222.2586 ms
+2025-12-12 22:36:59.818 [INF] <<< RESPONSE: GET / | Status: 200 | 229ms | Client: ::1
+2025-12-12 22:36:59.883 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 22:36:59.976 [INF] HTTP GET /css/site.css responded 200 in 1.4554 ms
+2025-12-12 22:36:59.989 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 105ms | Client: ::1
+2025-12-12 22:37:00.077 [INF] >>> REQUEST: GET /images/hero1.png | Client: ::1
+2025-12-12 22:37:00.082 [INF] HTTP GET /images/hero1.png responded 304 in 2.7082 ms
+2025-12-12 22:37:00.086 [INF] <<< RESPONSE: GET /images/hero1.png | Status: 304 | 9ms | Client: ::1
+2025-12-12 22:37:00.136 [INF] >>> REQUEST: GET /images/Nav-logo.png | Client: ::1
+2025-12-12 22:37:00.138 [INF] HTTP GET /images/Nav-logo.png responded 304 in 0.3393 ms
+2025-12-12 22:37:00.143 [INF] <<< RESPONSE: GET /images/Nav-logo.png | Status: 304 | 7ms | Client: ::1
+2025-12-12 22:40:07.888 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-12 22:40:07.891 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-12 22:40:08.005 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 113ms | Client: ::1
+2025-12-12 22:40:08.007 [INF] HTTP GET /Auth/Register responded 200 in 116.6739 ms
+2025-12-12 22:40:08.013 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 125ms | Client: ::1
+2025-12-12 22:40:08.020 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-12 22:40:08.025 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-12 22:40:08.047 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 21ms | Client: ::1
+2025-12-12 22:40:08.050 [INF] HTTP GET /Auth/Register responded 200 in 27.7960 ms
+2025-12-12 22:40:08.054 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 34ms | Client: ::1
+2025-12-12 22:40:08.069 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 22:40:08.071 [INF] HTTP GET /css/site.css responded 304 in 0.3226 ms
+2025-12-12 22:40:08.076 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 7ms | Client: ::1
+2025-12-12 22:40:08.112 [INF] >>> REQUEST: GET /images/authbg.jpg | Client: ::1
+2025-12-12 22:40:08.114 [INF] HTTP GET /images/authbg.jpg responded 304 in 0.1716 ms
+2025-12-12 22:40:08.118 [INF] <<< RESPONSE: GET /images/authbg.jpg | Status: 304 | 6ms | Client: ::1
+2025-12-12 22:40:09.852 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-12 22:40:09.860 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-12 22:40:09.875 [INF] Login page visited.
+2025-12-12 22:40:09.913 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 53ms | Client: ::1
+2025-12-12 22:40:09.915 [INF] HTTP GET /Auth/Login responded 200 in 56.0502 ms
+2025-12-12 22:40:09.920 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 68ms | Client: ::1
+2025-12-12 22:40:09.924 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-12 22:40:09.926 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-12 22:40:09.930 [INF] Login page visited.
+2025-12-12 22:40:09.934 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 8ms | Client: ::1
+2025-12-12 22:40:09.937 [INF] HTTP GET /Auth/Login responded 200 in 10.9070 ms
+2025-12-12 22:40:09.943 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 19ms | Client: ::1
+2025-12-12 22:40:17.344 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-12 22:40:17.346 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-12 22:40:17.679 [INF] Admin Login Successful email: admin@giveaid.com
+2025-12-12 22:40:17.687 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 340ms | Client: ::1
+2025-12-12 22:40:17.689 [INF] HTTP POST /Auth/Login responded 302 in 343.5014 ms
+2025-12-12 22:40:17.694 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 350ms | Client: ::1
+2025-12-12 22:40:17.701 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-12 22:40:17.712 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-12 22:40:18.004 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 292ms | Client: ::1
+2025-12-12 22:40:18.007 [INF] HTTP GET /Admin/Dashboard responded 200 in 303.1559 ms
+2025-12-12 22:40:18.012 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 310ms | Client: ::1
+2025-12-12 22:40:18.024 [INF] >>> REQUEST: GET /css/dashboard.css | Client: ::1
+2025-12-12 22:40:18.026 [INF] HTTP GET /css/dashboard.css responded 304 in 0.1987 ms
+2025-12-12 22:40:18.030 [INF] <<< RESPONSE: GET /css/dashboard.css | Status: 304 | 6ms | Client: ::1
+2025-12-12 22:40:18.031 [INF] >>> REQUEST: GET /GiveAid.Web.styles.css | Client: ::1
+2025-12-12 22:40:18.035 [INF] HTTP GET /GiveAid.Web.styles.css responded 304 in 0.3013 ms
+2025-12-12 22:40:18.041 [INF] <<< RESPONSE: GET /GiveAid.Web.styles.css | Status: 304 | 9ms | Client: ::1
+2025-12-12 22:40:23.492 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 22:40:23.499 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 22:40:23.524 [INF] <<< RESPONSE: GET / | Status: 200 | 25ms | Client: ::1
+2025-12-12 22:40:23.526 [INF] HTTP GET / responded 200 in 31.5650 ms
+2025-12-12 22:40:23.531 [INF] <<< RESPONSE: GET / | Status: 200 | 38ms | Client: ::1
+2025-12-12 22:40:23.561 [INF] >>> REQUEST: GET /images/hero1.png | Client: ::1
+2025-12-12 22:40:23.563 [INF] HTTP GET /images/hero1.png responded 304 in 0.3481 ms
+2025-12-12 22:40:23.569 [INF] <<< RESPONSE: GET /images/hero1.png | Status: 304 | 7ms | Client: ::1
+2025-12-12 22:57:20.514 [INF] >>> REQUEST: GET /images/hero2.jpg | Client: ::1
+2025-12-12 22:57:20.560 [INF] HTTP GET /images/hero2.jpg responded 200 in 44.9207 ms
+2025-12-12 22:57:20.567 [INF] <<< RESPONSE: GET /images/hero2.jpg | Status: 200 | 52ms | Client: ::1
+2025-12-12 22:58:55.658 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 22:58:55.664 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 22:58:55.690 [INF] HTTP GET /css/site.css responded 200 in 23.8166 ms
+2025-12-12 22:58:55.691 [INF] HTTP GET /css/site.css responded 200 in 30.5250 ms
+2025-12-12 22:58:55.694 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 29ms | Client: ::1
+2025-12-12 22:58:55.698 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 40ms | Client: ::1
+2025-12-12 22:58:57.399 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 22:58:57.399 [INF] >>> REQUEST: GET /lib/bootstrap/dist/css/bootstrap.min.css | Client: ::1
+2025-12-12 22:58:57.401 [INF] >>> REQUEST: GET /images/Nav-logo.png | Client: ::1
+2025-12-12 22:58:57.403 [INF] HTTP GET /css/site.css responded 200 in 1.9454 ms
+2025-12-12 22:58:57.408 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 9ms | Client: ::1
+2025-12-12 22:58:57.429 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 26.7447 ms
+2025-12-12 22:58:57.435 [INF] HTTP GET /images/Nav-logo.png responded 200 in 31.2130 ms
+2025-12-12 22:58:57.438 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/css/bootstrap.min.css | Status: 200 | 38ms | Client: ::1
+2025-12-12 22:58:57.441 [INF] <<< RESPONSE: GET /images/Nav-logo.png | Status: 200 | 39ms | Client: ::1
+2025-12-12 22:58:58.516 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 22:58:58.516 [INF] >>> REQUEST: GET /lib/bootstrap/dist/css/bootstrap.min.css | Client: ::1
+2025-12-12 22:58:58.519 [INF] HTTP GET /css/site.css responded 200 in 1.2865 ms
+2025-12-12 22:58:58.522 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 1.8720 ms
+2025-12-12 22:58:58.523 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 7ms | Client: ::1
+2025-12-12 22:58:58.527 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/css/bootstrap.min.css | Status: 200 | 11ms | Client: ::1
+2025-12-12 22:59:01.919 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 22:59:01.927 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 22:59:02.006 [INF] <<< RESPONSE: GET / | Status: 200 | 79ms | Client: ::1
+2025-12-12 22:59:02.009 [INF] HTTP GET / responded 200 in 86.1984 ms
+2025-12-12 22:59:02.015 [INF] <<< RESPONSE: GET / | Status: 200 | 95ms | Client: ::1
+2025-12-12 22:59:02.026 [INF] >>> REQUEST: GET /lib/bootstrap/dist/css/bootstrap.min.css | Client: ::1
+2025-12-12 22:59:02.028 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 22:59:02.032 [INF] HTTP GET /css/site.css responded 200 in 2.2087 ms
+2025-12-12 22:59:02.033 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 4.9361 ms
+2025-12-12 22:59:02.037 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 9ms | Client: ::1
+2025-12-12 22:59:02.042 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/css/bootstrap.min.css | Status: 200 | 15ms | Client: ::1
+2025-12-12 22:59:02.073 [INF] >>> REQUEST: GET /images/hero2.jpg | Client: ::1
+2025-12-12 22:59:02.107 [INF] HTTP GET /images/hero2.jpg responded 200 in 31.2429 ms
+2025-12-12 22:59:02.112 [INF] <<< RESPONSE: GET /images/hero2.jpg | Status: 200 | 39ms | Client: ::1
+2025-12-12 22:59:02.202 [INF] >>> REQUEST: GET /images/Nav-logo.png | Client: ::1
+2025-12-12 22:59:02.211 [INF] HTTP GET /images/Nav-logo.png responded 200 in 7.2007 ms
+2025-12-12 22:59:02.216 [INF] <<< RESPONSE: GET /images/Nav-logo.png | Status: 200 | 13ms | Client: ::1
+2025-12-12 23:03:08.957 [INF] >>> REQUEST: GET /images/b4.png | Client: ::1
+2025-12-12 23:03:09.020 [INF] HTTP GET /images/b4.png responded 200 in 57.5976 ms
+2025-12-12 23:03:09.026 [INF] <<< RESPONSE: GET /images/b4.png | Status: 200 | 68ms | Client: ::1
+2025-12-12 23:06:41.290 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:06:41.294 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:06:41.378 [INF] <<< RESPONSE: GET / | Status: 200 | 83ms | Client: ::1
+2025-12-12 23:06:41.379 [INF] HTTP GET / responded 200 in 86.5502 ms
+2025-12-12 23:06:41.384 [INF] <<< RESPONSE: GET / | Status: 200 | 93ms | Client: ::1
+2025-12-12 23:06:41.409 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:06:41.410 [INF] HTTP GET /css/site.css responded 304 in 0.2577 ms
+2025-12-12 23:06:41.414 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 5ms | Client: ::1
+2025-12-12 23:06:41.459 [INF] >>> REQUEST: GET /images/hero2.jpg | Client: ::1
+2025-12-12 23:06:41.471 [INF] HTTP GET /images/hero2.jpg responded 200 in 10.0378 ms
+2025-12-12 23:06:41.476 [INF] <<< RESPONSE: GET /images/hero2.jpg | Status: 200 | 16ms | Client: ::1
+2025-12-12 23:06:41.622 [INF] >>> REQUEST: GET /images/hero4.jpg | Client: ::1
+2025-12-12 23:06:41.630 [INF] >>> REQUEST: GET /images/hero4.jpg | Client: ::1
+2025-12-12 23:06:41.632 [INF] <<< RESPONSE: GET /images/hero4.jpg | Status: 404 | 2ms | Client: ::1
+2025-12-12 23:06:41.637 [INF] HTTP GET /images/hero4.jpg responded 404 in 9.0599 ms
+2025-12-12 23:06:41.639 [INF] >>> REQUEST: GET /images/hero-bg.jp | Client: ::1
+2025-12-12 23:06:41.644 [INF] <<< RESPONSE: GET /images/hero4.jpg | Status: 404 | 21ms | Client: ::1
+2025-12-12 23:06:41.646 [INF] >>> REQUEST: GET /images/hero-bg.jp | Client: ::1
+2025-12-12 23:06:41.648 [INF] <<< RESPONSE: GET /images/hero-bg.jp | Status: 404 | 2ms | Client: ::1
+2025-12-12 23:06:41.652 [INF] HTTP GET /images/hero-bg.jp responded 404 in 6.4707 ms
+2025-12-12 23:06:41.657 [INF] >>> REQUEST: GET /images/hero4 | Client: ::1
+2025-12-12 23:06:41.661 [INF] <<< RESPONSE: GET /images/hero-bg.jp | Status: 404 | 21ms | Client: ::1
+2025-12-12 23:06:41.663 [INF] >>> REQUEST: GET /images/hero4 | Client: ::1
+2025-12-12 23:06:41.666 [INF] <<< RESPONSE: GET /images/hero4 | Status: 404 | 2ms | Client: ::1
+2025-12-12 23:06:41.669 [INF] HTTP GET /images/hero4 responded 404 in 6.1768 ms
+2025-12-12 23:06:41.674 [INF] >>> REQUEST: GET /images/b4 | Client: ::1
+2025-12-12 23:06:41.677 [INF] <<< RESPONSE: GET /images/hero4 | Status: 404 | 19ms | Client: ::1
+2025-12-12 23:06:41.680 [INF] >>> REQUEST: GET /images/b4 | Client: ::1
+2025-12-12 23:06:41.681 [INF] <<< RESPONSE: GET /images/b4 | Status: 404 | 1ms | Client: ::1
+2025-12-12 23:06:41.685 [INF] HTTP GET /images/b4 responded 404 in 5.8575 ms
+2025-12-12 23:06:41.687 [INF] >>> REQUEST: GET /images/b4.png | Client: ::1
+2025-12-12 23:06:41.691 [INF] <<< RESPONSE: GET /images/b4 | Status: 404 | 17ms | Client: ::1
+2025-12-12 23:06:41.693 [INF] HTTP GET /images/b4.png responded 304 in 0.4291 ms
+2025-12-12 23:06:41.705 [INF] <<< RESPONSE: GET /images/b4.png | Status: 304 | 17ms | Client: ::1
+2025-12-12 23:06:42.422 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:06:42.428 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:06:42.447 [INF] <<< RESPONSE: GET / | Status: 200 | 19ms | Client: ::1
+2025-12-12 23:06:42.449 [INF] HTTP GET / responded 200 in 24.0921 ms
+2025-12-12 23:06:42.456 [INF] <<< RESPONSE: GET / | Status: 200 | 34ms | Client: ::1
+2025-12-12 23:06:44.008 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:06:44.011 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:06:44.024 [INF] <<< RESPONSE: GET / | Status: 200 | 12ms | Client: ::1
+2025-12-12 23:06:44.025 [INF] HTTP GET / responded 200 in 15.2560 ms
+2025-12-12 23:06:44.029 [INF] <<< RESPONSE: GET / | Status: 200 | 21ms | Client: ::1
+2025-12-12 23:07:05.518 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:07:05.561 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:07:07.707 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:07:07.752 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:07:08.056 [INF] <<< RESPONSE: GET / | Status: 200 | 303ms | Client: ::1
+2025-12-12 23:07:08.064 [INF] HTTP GET / responded 200 in 347.3253 ms
+2025-12-12 23:07:08.072 [INF] <<< RESPONSE: GET / | Status: 200 | 371ms | Client: ::1
+2025-12-12 23:07:08.075 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:07:08.089 [INF] HTTP GET /css/site.css responded 200 in 9.3726 ms
+2025-12-12 23:07:08.093 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 17ms | Client: ::1
+2025-12-12 23:11:58.273 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:11:58.412 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:11:58.449 [INF] <<< RESPONSE: GET / | Status: 200 | 36ms | Client: ::1
+2025-12-12 23:11:58.451 [INF] HTTP GET / responded 200 in 173.3252 ms
+2025-12-12 23:11:58.458 [INF] <<< RESPONSE: GET / | Status: 200 | 184ms | Client: ::1
+2025-12-12 23:11:58.473 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:11:58.479 [INF] HTTP GET /css/site.css responded 304 in 2.6416 ms
+2025-12-12 23:11:58.484 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 10ms | Client: ::1
+2025-12-12 23:11:58.497 [INF] >>> REQUEST: GET /images/b4.png | Client: ::1
+2025-12-12 23:11:58.499 [INF] HTTP GET /images/b4.png responded 304 in 0.1688 ms
+2025-12-12 23:11:58.505 [INF] <<< RESPONSE: GET /images/b4.png | Status: 304 | 7ms | Client: ::1
+2025-12-12 23:12:03.363 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:12:03.408 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:12:04.998 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:12:05.041 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:12:05.305 [INF] <<< RESPONSE: GET / | Status: 200 | 264ms | Client: ::1
+2025-12-12 23:12:05.311 [INF] HTTP GET / responded 200 in 305.0953 ms
+2025-12-12 23:12:05.321 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:12:05.321 [INF] <<< RESPONSE: GET / | Status: 200 | 330ms | Client: ::1
+2025-12-12 23:12:05.334 [INF] HTTP GET /css/site.css responded 200 in 10.3271 ms
+2025-12-12 23:12:05.339 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 18ms | Client: ::1
+2025-12-12 23:12:55.778 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:12:55.789 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:12:55.834 [INF] <<< RESPONSE: GET / | Status: 200 | 45ms | Client: ::1
+2025-12-12 23:12:55.836 [INF] HTTP GET / responded 200 in 55.1218 ms
+2025-12-12 23:12:55.842 [INF] <<< RESPONSE: GET / | Status: 200 | 63ms | Client: ::1
+2025-12-12 23:12:55.864 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:12:55.880 [INF] HTTP GET /css/site.css responded 304 in 1.3543 ms
+2025-12-12 23:12:55.884 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 20ms | Client: ::1
+2025-12-12 23:13:00.436 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:13:00.457 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:13:00.468 [INF] <<< RESPONSE: GET / | Status: 200 | 11ms | Client: ::1
+2025-12-12 23:13:00.471 [INF] HTTP GET / responded 200 in 31.2181 ms
+2025-12-12 23:13:00.476 [INF] <<< RESPONSE: GET / | Status: 200 | 39ms | Client: ::1
+2025-12-12 23:13:00.487 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:13:00.490 [INF] HTTP GET /css/site.css responded 304 in 0.3939 ms
+2025-12-12 23:13:00.496 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 9ms | Client: ::1
+2025-12-12 23:13:00.512 [INF] >>> REQUEST: GET /images/b4.png | Client: ::1
+2025-12-12 23:13:00.515 [INF] HTTP GET /images/b4.png responded 304 in 0.1856 ms
+2025-12-12 23:13:00.520 [INF] <<< RESPONSE: GET /images/b4.png | Status: 304 | 7ms | Client: ::1
+2025-12-12 23:13:12.282 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:13:12.287 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:13:12.299 [INF] <<< RESPONSE: GET / | Status: 200 | 11ms | Client: ::1
+2025-12-12 23:13:12.303 [INF] HTTP GET / responded 200 in 16.8224 ms
+2025-12-12 23:13:12.307 [INF] <<< RESPONSE: GET / | Status: 200 | 25ms | Client: ::1
+2025-12-12 23:13:12.322 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:13:12.324 [INF] HTTP GET /css/site.css responded 304 in 0.4580 ms
+2025-12-12 23:13:12.329 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 7ms | Client: ::1
+2025-12-12 23:15:33.797 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:15:33.801 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:15:33.815 [INF] <<< RESPONSE: GET / | Status: 200 | 13ms | Client: ::1
+2025-12-12 23:15:33.821 [INF] HTTP GET / responded 200 in 20.2675 ms
+2025-12-12 23:15:33.825 [INF] <<< RESPONSE: GET / | Status: 200 | 28ms | Client: ::1
+2025-12-12 23:15:33.840 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:15:33.842 [INF] HTTP GET /css/site.css responded 304 in 0.1919 ms
+2025-12-12 23:15:33.847 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 7ms | Client: ::1
+2025-12-12 23:15:33.863 [INF] >>> REQUEST: GET /images/b4.png | Client: ::1
+2025-12-12 23:15:33.866 [INF] HTTP GET /images/b4.png responded 304 in 0.6927 ms
+2025-12-12 23:15:33.871 [INF] <<< RESPONSE: GET /images/b4.png | Status: 304 | 7ms | Client: ::1
+2025-12-12 23:15:34.370 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:15:34.373 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:15:34.380 [INF] <<< RESPONSE: GET / | Status: 200 | 7ms | Client: ::1
+2025-12-12 23:15:34.383 [INF] HTTP GET / responded 200 in 10.9902 ms
+2025-12-12 23:15:34.389 [INF] <<< RESPONSE: GET / | Status: 200 | 18ms | Client: ::1
+2025-12-12 23:15:35.042 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:15:35.047 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:15:35.056 [INF] <<< RESPONSE: GET / | Status: 200 | 8ms | Client: ::1
+2025-12-12 23:15:35.058 [INF] HTTP GET / responded 200 in 13.0078 ms
+2025-12-12 23:15:35.065 [INF] <<< RESPONSE: GET / | Status: 200 | 23ms | Client: ::1
+2025-12-12 23:15:35.386 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:15:35.389 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:15:35.397 [INF] <<< RESPONSE: GET / | Status: 200 | 8ms | Client: ::1
+2025-12-12 23:15:35.403 [INF] HTTP GET / responded 200 in 14.1731 ms
+2025-12-12 23:15:35.406 [INF] <<< RESPONSE: GET / | Status: 200 | 19ms | Client: ::1
+2025-12-12 23:15:40.224 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:15:40.267 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:15:41.362 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:15:41.400 [INF] HTTP GET /css/site.css responded 200 in 31.5273 ms
+2025-12-12 23:15:41.409 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 54ms | Client: ::1
+2025-12-12 23:15:41.754 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:15:41.798 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:15:42.056 [INF] <<< RESPONSE: GET / | Status: 200 | 258ms | Client: ::1
+2025-12-12 23:15:42.060 [INF] HTTP GET / responded 200 in 303.1850 ms
+2025-12-12 23:15:42.065 [INF] <<< RESPONSE: GET / | Status: 200 | 310ms | Client: ::1
+2025-12-12 23:15:42.069 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:15:42.077 [INF] HTTP GET /css/site.css responded 200 in 3.6787 ms
+2025-12-12 23:15:42.082 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 12ms | Client: ::1
+2025-12-12 23:15:42.119 [INF] >>> REQUEST: GET /images/Nav-logo.png | Client: ::1
+2025-12-12 23:15:42.130 [INF] HTTP GET /images/Nav-logo.png responded 200 in 9.0539 ms
+2025-12-12 23:15:42.136 [INF] <<< RESPONSE: GET /images/Nav-logo.png | Status: 200 | 16ms | Client: ::1
+2025-12-12 23:19:18.358 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:19:18.376 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:19:18.377 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:19:18.383 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:19:18.427 [INF] HTTP GET /css/site.css responded 200 in 47.9006 ms
+2025-12-12 23:19:18.428 [INF] HTTP GET /css/site.css responded 200 in 41.2315 ms
+2025-12-12 23:19:18.437 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 60ms | Client: ::1
+2025-12-12 23:19:18.443 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 60ms | Client: ::1
+2025-12-12 23:19:18.565 [INF] <<< RESPONSE: GET / | Status: 200 | 188ms | Client: ::1
+2025-12-12 23:19:18.570 [INF] HTTP GET / responded 200 in 205.3145 ms
+2025-12-12 23:19:18.581 [INF] <<< RESPONSE: GET / | Status: 200 | 223ms | Client: ::1
+2025-12-12 23:19:18.610 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:19:18.617 [INF] HTTP GET /css/site.css responded 200 in 2.7887 ms
+2025-12-12 23:19:18.623 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-12 23:19:18.627 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 16ms | Client: ::1
+2025-12-12 23:19:18.633 [INF] HTTP GET /js/site.js responded 200 in 1.9346 ms
+2025-12-12 23:19:18.643 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 20ms | Client: ::1
+2025-12-12 23:19:18.679 [INF] >>> REQUEST: GET /images/b4.png | Client: ::1
+2025-12-12 23:19:18.685 [INF] HTTP GET /images/b4.png responded 304 in 1.5990 ms
+2025-12-12 23:19:18.694 [INF] <<< RESPONSE: GET /images/b4.png | Status: 304 | 14ms | Client: ::1
+2025-12-12 23:19:18.721 [INF] >>> REQUEST: GET /images/Nav-logo.png | Client: ::1
+2025-12-12 23:19:18.742 [INF] HTTP GET /images/Nav-logo.png responded 200 in 16.0436 ms
+2025-12-12 23:19:18.751 [INF] <<< RESPONSE: GET /images/Nav-logo.png | Status: 200 | 29ms | Client: ::1
+2025-12-12 23:20:19.038 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:20:19.088 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:20:19.217 [INF] <<< RESPONSE: GET / | Status: 200 | 128ms | Client: ::1
+2025-12-12 23:20:19.222 [INF] HTTP GET / responded 200 in 173.0972 ms
+2025-12-12 23:20:19.234 [INF] <<< RESPONSE: GET / | Status: 200 | 195ms | Client: ::1
+2025-12-12 23:20:19.264 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:20:19.269 [INF] HTTP GET /css/site.css responded 304 in 0.7552 ms
+2025-12-12 23:20:19.285 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 21ms | Client: ::1
+2025-12-12 23:22:09.504 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:22:09.594 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:22:12.325 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:22:12.416 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:22:12.992 [INF] <<< RESPONSE: GET / | Status: 200 | 576ms | Client: ::1
+2025-12-12 23:22:13.004 [INF] HTTP GET / responded 200 in 664.4669 ms
+2025-12-12 23:22:13.024 [INF] <<< RESPONSE: GET / | Status: 200 | 713ms | Client: ::1
+2025-12-12 23:22:13.024 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:22:13.057 [INF] HTTP GET /css/site.css responded 200 in 26.5030 ms
+2025-12-12 23:22:13.068 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 43ms | Client: ::1
+2025-12-12 23:22:13.104 [INF] >>> REQUEST: GET /images/b4.png | Client: ::1
+2025-12-12 23:22:13.110 [INF] HTTP GET /images/b4.png responded 304 in 2.0602 ms
+2025-12-12 23:22:13.119 [INF] <<< RESPONSE: GET /images/b4.png | Status: 304 | 15ms | Client: ::1
+2025-12-12 23:22:13.144 [INF] >>> REQUEST: GET /images/Nav-logo.png | Client: ::1
+2025-12-12 23:22:13.165 [INF] HTTP GET /images/Nav-logo.png responded 200 in 17.3342 ms
+2025-12-12 23:22:13.174 [INF] <<< RESPONSE: GET /images/Nav-logo.png | Status: 200 | 30ms | Client: ::1
+2025-12-12 23:22:29.657 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:22:29.670 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:22:29.731 [INF] <<< RESPONSE: GET / | Status: 200 | 61ms | Client: ::1
+2025-12-12 23:22:29.737 [INF] HTTP GET / responded 200 in 73.0551 ms
+2025-12-12 23:22:29.750 [INF] <<< RESPONSE: GET / | Status: 200 | 92ms | Client: ::1
+2025-12-12 23:22:29.765 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:22:29.770 [INF] HTTP GET /css/site.css responded 304 in 0.4687 ms
+2025-12-12 23:22:29.781 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 16ms | Client: ::1
+2025-12-12 23:22:32.278 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:22:32.321 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:22:32.349 [INF] <<< RESPONSE: GET / | Status: 200 | 27ms | Client: ::1
+2025-12-12 23:22:32.353 [INF] HTTP GET / responded 200 in 69.9593 ms
+2025-12-12 23:22:32.363 [INF] <<< RESPONSE: GET / | Status: 200 | 84ms | Client: ::1
+2025-12-12 23:22:32.383 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:22:32.388 [INF] HTTP GET /css/site.css responded 304 in 0.9207 ms
+2025-12-12 23:22:32.402 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 19ms | Client: ::1
+2025-12-12 23:22:50.457 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:22:50.464 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:22:50.484 [INF] <<< RESPONSE: GET / | Status: 200 | 20ms | Client: ::1
+2025-12-12 23:22:50.488 [INF] HTTP GET / responded 200 in 26.9270 ms
+2025-12-12 23:22:50.500 [INF] <<< RESPONSE: GET / | Status: 200 | 42ms | Client: ::1
+2025-12-12 23:22:50.507 [INF] >>> REQUEST: GET /lib/bootstrap/dist/css/bootstrap.min.css | Client: ::1
+2025-12-12 23:22:50.511 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:22:50.515 [INF] >>> REQUEST: GET /images/logo.png | Client: ::1
+2025-12-12 23:22:50.515 [INF] >>> REQUEST: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Client: ::1
+2025-12-12 23:22:50.517 [INF] HTTP GET /css/site.css responded 304 in 0.6657 ms
+2025-12-12 23:22:50.518 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 6.0698 ms
+2025-12-12 23:22:50.532 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 20ms | Client: ::1
+2025-12-12 23:22:50.544 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/css/bootstrap.min.css | Status: 200 | 37ms | Client: ::1
+2025-12-12 23:22:50.561 [INF] HTTP GET /images/logo.png responded 200 in 41.8605 ms
+2025-12-12 23:22:50.566 [INF] HTTP GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png responded 200 in 42.7262 ms
+2025-12-12 23:22:50.569 [INF] <<< RESPONSE: GET /images/logo.png | Status: 200 | 54ms | Client: ::1
+2025-12-12 23:22:50.577 [INF] <<< RESPONSE: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Status: 200 | 61ms | Client: ::1
+2025-12-12 23:22:50.614 [INF] >>> REQUEST: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Client: ::1
+2025-12-12 23:22:50.628 [INF] >>> REQUEST: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Client: ::1
+2025-12-12 23:22:50.628 [INF] >>> REQUEST: GET /lib/jquery/dist/jquery.min.js | Client: ::1
+2025-12-12 23:22:50.659 [INF] HTTP GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png responded 200 in 27.4875 ms
+2025-12-12 23:22:50.663 [INF] HTTP GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png responded 200 in 46.1556 ms
+2025-12-12 23:22:50.667 [INF] <<< RESPONSE: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Status: 200 | 39ms | Client: ::1
+2025-12-12 23:22:50.673 [INF] <<< RESPONSE: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Status: 200 | 59ms | Client: ::1
+2025-12-12 23:22:50.680 [INF] >>> REQUEST: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Client: ::1
+2025-12-12 23:22:50.685 [INF] >>> REQUEST: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Client: ::1
+2025-12-12 23:22:50.709 [INF] HTTP GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png responded 200 in 25.4744 ms
+2025-12-12 23:22:50.716 [INF] <<< RESPONSE: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Status: 200 | 35ms | Client: ::1
+2025-12-12 23:22:50.725 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-12 23:22:50.729 [INF] HTTP GET /js/site.js responded 200 in 1.0212 ms
+2025-12-12 23:22:50.736 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 11ms | Client: ::1
+2025-12-12 23:22:50.748 [INF] >>> REQUEST: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Client: ::1
+2025-12-12 23:22:50.769 [INF] HTTP GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png responded 200 in 17.9629 ms
+2025-12-12 23:22:50.778 [INF] <<< RESPONSE: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Status: 200 | 29ms | Client: ::1
+2025-12-12 23:22:50.787 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 99.1951 ms
+2025-12-12 23:22:50.792 [INF] >>> REQUEST: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Client: ::1
+2025-12-12 23:22:50.797 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Status: 200 | 112ms | Client: ::1
+2025-12-12 23:22:50.813 [INF] >>> REQUEST: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Client: ::1
+2025-12-12 23:22:50.826 [INF] HTTP GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png responded 200 in 25.1345 ms
+2025-12-12 23:22:50.835 [INF] <<< RESPONSE: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Status: 200 | 43ms | Client: ::1
+2025-12-12 23:22:50.846 [INF] >>> REQUEST: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Client: ::1
+2025-12-12 23:22:50.865 [INF] HTTP GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png responded 200 in 48.5346 ms
+2025-12-12 23:22:50.874 [INF] <<< RESPONSE: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Status: 200 | 61ms | Client: ::1
+2025-12-12 23:22:50.889 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 254.5213 ms
+2025-12-12 23:22:50.900 [INF] <<< RESPONSE: GET /lib/jquery/dist/jquery.min.js | Status: 200 | 272ms | Client: ::1
+2025-12-12 23:22:50.905 [INF] >>> REQUEST: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Client: ::1
+2025-12-12 23:22:50.925 [INF] >>> REQUEST: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Client: ::1
+2025-12-12 23:22:50.950 [INF] HTTP GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg responded 200 in 100.0978 ms
+2025-12-12 23:22:50.979 [INF] <<< RESPONSE: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Status: 200 | 132ms | Client: ::1
+2025-12-12 23:22:51.004 [INF] HTTP GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg responded 200 in 95.2860 ms
+2025-12-12 23:22:51.011 [INF] <<< RESPONSE: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Status: 200 | 106ms | Client: ::1
+2025-12-12 23:22:51.112 [INF] HTTP GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg responded 200 in 181.3635 ms
+2025-12-12 23:22:51.121 [INF] <<< RESPONSE: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Status: 200 | 196ms | Client: ::1
+2025-12-12 23:22:51.140 [INF] >>> REQUEST: GET /images/b4.png | Client: ::1
+2025-12-12 23:22:51.152 [INF] >>> REQUEST: GET /images/flood.jpg | Client: ::1
+2025-12-12 23:22:51.177 [INF] HTTP GET /images/b4.png responded 200 in 34.1990 ms
+2025-12-12 23:22:51.179 [INF] >>> REQUEST: GET /images/orphans.jpg | Client: ::1
+2025-12-12 23:22:51.186 [INF] <<< RESPONSE: GET /images/b4.png | Status: 200 | 45ms | Client: ::1
+2025-12-12 23:22:51.237 [INF] HTTP GET /images/flood.jpg responded 200 in 81.4081 ms
+2025-12-12 23:22:51.246 [INF] <<< RESPONSE: GET /images/flood.jpg | Status: 200 | 93ms | Client: ::1
+2025-12-12 23:22:51.271 [INF] HTTP GET /images/orphans.jpg responded 200 in 82.3854 ms
+2025-12-12 23:22:51.280 [INF] <<< RESPONSE: GET /images/orphans.jpg | Status: 200 | 101ms | Client: ::1
+2025-12-12 23:22:51.307 [INF] >>> REQUEST: GET /images/education.jpg | Client: ::1
+2025-12-12 23:22:51.313 [INF] >>> REQUEST: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Client: ::1
+2025-12-12 23:22:51.313 [INF] >>> REQUEST: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Client: ::1
+2025-12-12 23:22:51.356 [INF] HTTP GET /images/education.jpg responded 200 in 45.2802 ms
+2025-12-12 23:22:51.365 [INF] <<< RESPONSE: GET /images/education.jpg | Status: 200 | 57ms | Client: ::1
+2025-12-12 23:22:51.380 [INF] >>> REQUEST: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Client: ::1
+2025-12-12 23:22:51.393 [INF] HTTP GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg responded 200 in 75.4602 ms
+2025-12-12 23:22:51.400 [INF] <<< RESPONSE: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Status: 200 | 87ms | Client: ::1
+2025-12-12 23:22:51.410 [INF] >>> REQUEST: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Client: ::1
+2025-12-12 23:22:51.427 [INF] HTTP GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg responded 200 in 106.4940 ms
+2025-12-12 23:22:51.434 [INF] <<< RESPONSE: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Status: 200 | 120ms | Client: ::1
+2025-12-12 23:22:51.515 [INF] HTTP GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg responded 200 in 131.6170 ms
+2025-12-12 23:22:51.526 [INF] <<< RESPONSE: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Status: 200 | 146ms | Client: ::1
+2025-12-12 23:22:51.527 [INF] HTTP GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg responded 200 in 114.0644 ms
+2025-12-12 23:22:51.552 [INF] <<< RESPONSE: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Status: 200 | 142ms | Client: ::1
+2025-12-12 23:23:37.820 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:23:37.828 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:23:37.862 [INF] <<< RESPONSE: GET / | Status: 200 | 34ms | Client: ::1
+2025-12-12 23:23:37.866 [INF] HTTP GET / responded 200 in 40.6392 ms
+2025-12-12 23:23:37.877 [INF] <<< RESPONSE: GET / | Status: 200 | 56ms | Client: ::1
+2025-12-12 23:23:37.913 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:23:37.914 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-12 23:23:37.928 [INF] HTTP GET /css/site.css responded 304 in 3.2582 ms
+2025-12-12 23:23:37.929 [INF] HTTP GET /js/site.js responded 304 in 0.2548 ms
+2025-12-12 23:23:37.940 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 27ms | Client: ::1
+2025-12-12 23:23:37.949 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 34ms | Client: ::1
+2025-12-12 23:24:47.023 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-12 23:24:47.032 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-12 23:24:47.085 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 52ms | Client: ::1
+2025-12-12 23:24:47.091 [INF] HTTP GET /ProgramEvent responded 200 in 62.4031 ms
+2025-12-12 23:24:47.100 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 76ms | Client: ::1
+2025-12-12 23:24:47.113 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-12 23:24:47.123 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-12 23:24:47.136 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 12ms | Client: ::1
+2025-12-12 23:24:47.141 [INF] HTTP GET /ProgramEvent responded 200 in 22.2941 ms
+2025-12-12 23:24:47.152 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 38ms | Client: ::1
+2025-12-12 23:24:47.179 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:24:47.186 [INF] HTTP GET /css/site.css responded 304 in 0.5310 ms
+2025-12-12 23:24:47.187 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-12 23:24:47.198 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 18ms | Client: ::1
+2025-12-12 23:24:47.202 [INF] HTTP GET /js/site.js responded 304 in 0.3945 ms
+2025-12-12 23:24:47.216 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 29ms | Client: ::1
+2025-12-12 23:24:49.632 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:24:49.638 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:24:49.654 [INF] <<< RESPONSE: GET / | Status: 200 | 16ms | Client: ::1
+2025-12-12 23:24:49.659 [INF] HTTP GET / responded 200 in 22.6065 ms
+2025-12-12 23:24:49.669 [INF] <<< RESPONSE: GET / | Status: 200 | 37ms | Client: ::1
+2025-12-12 23:24:49.670 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:24:49.678 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:24:49.690 [INF] <<< RESPONSE: GET / | Status: 200 | 12ms | Client: ::1
+2025-12-12 23:24:49.695 [INF] HTTP GET / responded 200 in 17.8101 ms
+2025-12-12 23:24:49.706 [INF] <<< RESPONSE: GET / | Status: 200 | 35ms | Client: ::1
+2025-12-12 23:25:30.171 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:25:30.179 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:25:30.207 [INF] <<< RESPONSE: GET / | Status: 200 | 28ms | Client: ::1
+2025-12-12 23:25:30.212 [INF] HTTP GET / responded 200 in 36.3454 ms
+2025-12-12 23:25:30.221 [INF] <<< RESPONSE: GET / | Status: 200 | 50ms | Client: ::1
+2025-12-12 23:25:30.249 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:25:30.251 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-12 23:25:30.253 [INF] HTTP GET /css/site.css responded 304 in 0.5227 ms
+2025-12-12 23:25:30.255 [INF] HTTP GET /js/site.js responded 304 in 0.2463 ms
+2025-12-12 23:25:30.263 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 14ms | Client: ::1
+2025-12-12 23:25:30.271 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 20ms | Client: ::1
+2025-12-12 23:25:30.297 [INF] >>> REQUEST: GET /images/b4.png | Client: ::1
+2025-12-12 23:25:30.301 [INF] HTTP GET /images/b4.png responded 304 in 0.1627 ms
+2025-12-12 23:25:30.310 [INF] <<< RESPONSE: GET /images/b4.png | Status: 304 | 13ms | Client: ::1
+2025-12-12 23:25:31.204 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:25:31.209 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:25:31.223 [INF] <<< RESPONSE: GET / | Status: 200 | 14ms | Client: ::1
+2025-12-12 23:25:31.228 [INF] HTTP GET / responded 200 in 20.4055 ms
+2025-12-12 23:25:31.237 [INF] <<< RESPONSE: GET / | Status: 200 | 33ms | Client: ::1
+2025-12-12 23:25:34.832 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-12 23:25:34.838 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-12 23:25:34.869 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 30ms | Client: ::1
+2025-12-12 23:25:34.874 [INF] HTTP GET /Gallery responded 200 in 36.4724 ms
+2025-12-12 23:25:34.883 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 50ms | Client: ::1
+2025-12-12 23:25:34.884 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-12 23:25:34.893 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-12 23:25:34.903 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 10ms | Client: ::1
+2025-12-12 23:25:34.909 [INF] HTTP GET /Gallery responded 200 in 16.9529 ms
+2025-12-12 23:25:34.918 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 33ms | Client: ::1
+2025-12-12 23:25:34.945 [INF] >>> REQUEST: GET /gallery/b96898df-59cc-41cf-a126-5131b16c0e1f.jpg | Client: ::1
+2025-12-12 23:25:34.947 [INF] >>> REQUEST: GET /gallery/e0980c4a-70c6-4689-a44e-8df165c445c8.jpg | Client: ::1
+2025-12-12 23:25:35.041 [INF] HTTP GET /gallery/b96898df-59cc-41cf-a126-5131b16c0e1f.jpg responded 200 in 93.4012 ms
+2025-12-12 23:25:35.061 [INF] <<< RESPONSE: GET /gallery/b96898df-59cc-41cf-a126-5131b16c0e1f.jpg | Status: 200 | 116ms | Client: ::1
+2025-12-12 23:25:35.112 [INF] HTTP GET /gallery/e0980c4a-70c6-4689-a44e-8df165c445c8.jpg responded 200 in 160.2109 ms
+2025-12-12 23:25:35.119 [INF] <<< RESPONSE: GET /gallery/e0980c4a-70c6-4689-a44e-8df165c445c8.jpg | Status: 200 | 171ms | Client: ::1
+2025-12-12 23:25:36.104 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:25:36.110 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:25:36.124 [INF] <<< RESPONSE: GET / | Status: 200 | 14ms | Client: ::1
+2025-12-12 23:25:36.128 [INF] HTTP GET / responded 200 in 19.2711 ms
+2025-12-12 23:25:36.135 [INF] <<< RESPONSE: GET / | Status: 200 | 30ms | Client: ::1
+2025-12-12 23:25:36.141 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:25:36.145 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:25:36.159 [INF] <<< RESPONSE: GET / | Status: 200 | 13ms | Client: ::1
+2025-12-12 23:25:36.163 [INF] HTTP GET / responded 200 in 18.0193 ms
+2025-12-12 23:25:36.173 [INF] <<< RESPONSE: GET / | Status: 200 | 32ms | Client: ::1
+2025-12-12 23:25:49.268 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:25:49.359 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:25:52.217 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:25:52.323 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:25:52.906 [INF] <<< RESPONSE: GET / | Status: 200 | 583ms | Client: ::1
+2025-12-12 23:25:52.920 [INF] HTTP GET / responded 200 in 687.2050 ms
+2025-12-12 23:25:52.938 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:25:52.943 [INF] <<< RESPONSE: GET / | Status: 200 | 741ms | Client: ::1
+2025-12-12 23:25:52.967 [INF] HTTP GET /css/site.css responded 200 in 23.2675 ms
+2025-12-12 23:25:52.977 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 38ms | Client: ::1
+2025-12-12 23:25:53.049 [INF] >>> REQUEST: GET /images/Nav-logo.png | Client: ::1
+2025-12-12 23:25:53.072 [INF] HTTP GET /images/Nav-logo.png responded 200 in 18.2984 ms
+2025-12-12 23:25:53.082 [INF] <<< RESPONSE: GET /images/Nav-logo.png | Status: 200 | 33ms | Client: ::1
+2025-12-12 23:29:19.729 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:29:19.744 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:29:19.818 [INF] <<< RESPONSE: GET / | Status: 200 | 73ms | Client: ::1
+2025-12-12 23:29:19.822 [INF] HTTP GET / responded 200 in 89.2199 ms
+2025-12-12 23:29:19.833 [INF] <<< RESPONSE: GET / | Status: 200 | 104ms | Client: ::1
+2025-12-12 23:29:19.851 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:29:19.858 [INF] HTTP GET /css/site.css responded 304 in 2.2245 ms
+2025-12-12 23:29:19.862 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-12 23:29:19.887 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 35ms | Client: ::1
+2025-12-12 23:29:19.892 [INF] HTTP GET /js/site.js responded 304 in 0.4249 ms
+2025-12-12 23:29:19.905 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 42ms | Client: ::1
+2025-12-12 23:29:19.924 [INF] >>> REQUEST: GET /images/b4.png | Client: ::1
+2025-12-12 23:29:19.928 [INF] HTTP GET /images/b4.png responded 304 in 0.2084 ms
+2025-12-12 23:29:19.936 [INF] <<< RESPONSE: GET /images/b4.png | Status: 304 | 12ms | Client: ::1
+2025-12-12 23:34:00.499 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:34:00.550 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:34:00.597 [INF] <<< RESPONSE: GET / | Status: 200 | 46ms | Client: ::1
+2025-12-12 23:34:00.602 [INF] HTTP GET / responded 200 in 98.1633 ms
+2025-12-12 23:34:00.613 [INF] <<< RESPONSE: GET / | Status: 200 | 113ms | Client: ::1
+2025-12-12 23:34:00.645 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:34:00.652 [INF] HTTP GET /css/site.css responded 304 in 0.6224 ms
+2025-12-12 23:34:00.658 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-12 23:34:00.662 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 17ms | Client: ::1
+2025-12-12 23:34:00.666 [INF] HTTP GET /js/site.js responded 304 in 0.3926 ms
+2025-12-12 23:34:00.679 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 20ms | Client: ::1
+2025-12-12 23:34:00.726 [INF] >>> REQUEST: GET /images/b4.png | Client: ::1
+2025-12-12 23:34:00.731 [INF] HTTP GET /images/b4.png responded 304 in 0.3598 ms
+2025-12-12 23:34:00.741 [INF] <<< RESPONSE: GET /images/b4.png | Status: 304 | 14ms | Client: ::1
+2025-12-12 23:34:13.303 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:34:13.398 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:34:15.893 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:34:15.984 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:34:16.572 [INF] <<< RESPONSE: GET / | Status: 200 | 588ms | Client: ::1
+2025-12-12 23:34:16.582 [INF] HTTP GET / responded 200 in 675.3855 ms
+2025-12-12 23:34:16.593 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:34:16.599 [INF] <<< RESPONSE: GET / | Status: 200 | 721ms | Client: ::1
+2025-12-12 23:34:16.620 [INF] HTTP GET /css/site.css responded 200 in 20.7467 ms
+2025-12-12 23:34:16.631 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 37ms | Client: ::1
+2025-12-12 23:34:16.851 [INF] >>> REQUEST: GET /images/Nav-logo.png | Client: ::1
+2025-12-12 23:34:16.870 [INF] HTTP GET /images/Nav-logo.png responded 200 in 14.7992 ms
+2025-12-12 23:34:16.878 [INF] <<< RESPONSE: GET /images/Nav-logo.png | Status: 200 | 27ms | Client: ::1
+2025-12-12 23:34:37.770 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:34:37.867 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:34:40.637 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:34:40.736 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:34:41.465 [INF] <<< RESPONSE: GET / | Status: 200 | 729ms | Client: ::1
+2025-12-12 23:34:41.481 [INF] HTTP GET / responded 200 in 827.1157 ms
+2025-12-12 23:34:41.488 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:34:41.511 [INF] <<< RESPONSE: GET / | Status: 200 | 890ms | Client: ::1
+2025-12-12 23:34:41.531 [INF] HTTP GET /css/site.css responded 200 in 19.5008 ms
+2025-12-12 23:34:41.542 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 54ms | Client: ::1
+2025-12-12 23:34:41.942 [INF] >>> REQUEST: GET /images/Nav-logo.png | Client: ::1
+2025-12-12 23:34:41.988 [INF] HTTP GET /images/Nav-logo.png responded 200 in 38.5781 ms
+2025-12-12 23:34:41.997 [INF] <<< RESPONSE: GET /images/Nav-logo.png | Status: 200 | 54ms | Client: ::1
+2025-12-12 23:35:49.304 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:35:49.398 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:35:52.226 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:35:52.318 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:35:52.901 [INF] <<< RESPONSE: GET / | Status: 200 | 583ms | Client: ::1
+2025-12-12 23:35:52.915 [INF] HTTP GET / responded 200 in 670.8450 ms
+2025-12-12 23:35:52.933 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:35:52.934 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-12 23:35:52.936 [INF] <<< RESPONSE: GET / | Status: 200 | 726ms | Client: ::1
+2025-12-12 23:35:52.942 [INF] HTTP GET /js/site.js responded 304 in 2.3653 ms
+2025-12-12 23:35:52.957 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 22ms | Client: ::1
+2025-12-12 23:35:52.962 [INF] HTTP GET /css/site.css responded 200 in 24.9984 ms
+2025-12-12 23:35:52.972 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 39ms | Client: ::1
+2025-12-12 23:35:59.444 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-12 23:35:59.476 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-12 23:35:59.600 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 124ms | Client: ::1
+2025-12-12 23:35:59.605 [INF] HTTP GET /ProgramEvent responded 200 in 151.9151 ms
+2025-12-12 23:35:59.614 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 170ms | Client: ::1
+2025-12-12 23:35:59.617 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-12 23:35:59.666 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-12 23:35:59.687 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 21ms | Client: ::1
+2025-12-12 23:35:59.692 [INF] HTTP GET /ProgramEvent responded 200 in 69.2495 ms
+2025-12-12 23:35:59.703 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 85ms | Client: ::1
+2025-12-12 23:35:59.721 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:35:59.726 [INF] HTTP GET /css/site.css responded 304 in 0.3269 ms
+2025-12-12 23:35:59.736 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 14ms | Client: ::1
+2025-12-12 23:36:02.704 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:36:02.720 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:36:02.772 [INF] <<< RESPONSE: GET / | Status: 200 | 52ms | Client: ::1
+2025-12-12 23:36:02.781 [INF] HTTP GET / responded 200 in 66.9315 ms
+2025-12-12 23:36:02.800 [INF] <<< RESPONSE: GET / | Status: 200 | 95ms | Client: ::1
+2025-12-12 23:36:02.805 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:36:02.821 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:36:02.877 [INF] <<< RESPONSE: GET / | Status: 200 | 56ms | Client: ::1
+2025-12-12 23:36:02.886 [INF] HTTP GET / responded 200 in 69.0557 ms
+2025-12-12 23:36:02.908 [INF] <<< RESPONSE: GET / | Status: 200 | 103ms | Client: ::1
+2025-12-12 23:36:02.932 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:36:02.940 [INF] HTTP GET /css/site.css responded 304 in 0.6800 ms
+2025-12-12 23:36:02.949 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 16ms | Client: ::1
+2025-12-12 23:39:14.221 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:39:14.255 [INF] HTTP GET /css/site.css responded 200 in 29.9276 ms
+2025-12-12 23:39:14.264 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 42ms | Client: ::1
+2025-12-12 23:39:19.849 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:39:19.944 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:39:22.407 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:39:22.496 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:39:23.018 [INF] <<< RESPONSE: GET / | Status: 200 | 522ms | Client: ::1
+2025-12-12 23:39:23.029 [INF] HTTP GET / responded 200 in 608.7149 ms
+2025-12-12 23:39:23.046 [INF] <<< RESPONSE: GET / | Status: 200 | 653ms | Client: ::1
+2025-12-12 23:39:23.047 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-12 23:39:23.047 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:39:23.059 [INF] HTTP GET /js/site.js responded 304 in 6.9426 ms
+2025-12-12 23:39:23.067 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 20ms | Client: ::1
+2025-12-12 23:39:23.073 [INF] HTTP GET /css/site.css responded 200 in 17.2324 ms
+2025-12-12 23:39:23.083 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 35ms | Client: ::1
+2025-12-12 23:39:23.114 [INF] >>> REQUEST: GET /images/b4.png | Client: ::1
+2025-12-12 23:39:23.118 [INF] HTTP GET /images/b4.png responded 304 in 0.2890 ms
+2025-12-12 23:39:23.128 [INF] <<< RESPONSE: GET /images/b4.png | Status: 304 | 14ms | Client: ::1
+2025-12-12 23:39:40.394 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:39:40.417 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:39:40.695 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 277ms | Client: ::1
+2025-12-12 23:39:40.699 [INF] HTTP GET /Donation/Donate responded 200 in 300.2376 ms
+2025-12-12 23:39:40.709 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 315ms | Client: ::1
+2025-12-12 23:39:40.733 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:39:40.781 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:39:40.806 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 24ms | Client: ::1
+2025-12-12 23:39:40.811 [INF] HTTP GET /Donation/Donate responded 200 in 72.3493 ms
+2025-12-12 23:39:40.821 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 87ms | Client: ::1
+2025-12-12 23:39:40.840 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:39:40.847 [INF] HTTP GET /css/site.css responded 304 in 0.4101 ms
+2025-12-12 23:39:40.852 [INF] >>> REQUEST: GET /lib/jquery-validation/dist/jquery.validate.min.js | Client: ::1
+2025-12-12 23:39:40.852 [INF] >>> REQUEST: GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js | Client: ::1
+2025-12-12 23:39:40.862 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 21ms | Client: ::1
+2025-12-12 23:39:40.905 [INF] >>> REQUEST: GET /images/donation1.jpg | Client: ::1
+2025-12-12 23:39:41.006 [INF] HTTP GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js responded 200 in 135.3948 ms
+2025-12-12 23:39:41.021 [INF] <<< RESPONSE: GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js | Status: 200 | 168ms | Client: ::1
+2025-12-12 23:39:41.021 [INF] HTTP GET /lib/jquery-validation/dist/jquery.validate.min.js responded 200 in 154.8160 ms
+2025-12-12 23:39:41.036 [INF] <<< RESPONSE: GET /lib/jquery-validation/dist/jquery.validate.min.js | Status: 200 | 183ms | Client: ::1
+2025-12-12 23:39:41.050 [INF] HTTP GET /images/donation1.jpg responded 200 in 139.4478 ms
+2025-12-12 23:39:41.058 [INF] <<< RESPONSE: GET /images/donation1.jpg | Status: 200 | 153ms | Client: ::1
+2025-12-12 23:39:43.068 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:39:43.077 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:39:43.112 [INF] <<< RESPONSE: GET / | Status: 200 | 35ms | Client: ::1
+2025-12-12 23:39:43.118 [INF] HTTP GET / responded 200 in 43.9570 ms
+2025-12-12 23:39:43.129 [INF] <<< RESPONSE: GET / | Status: 200 | 60ms | Client: ::1
+2025-12-12 23:39:43.130 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:39:43.139 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:39:43.167 [INF] <<< RESPONSE: GET / | Status: 200 | 28ms | Client: ::1
+2025-12-12 23:39:43.172 [INF] HTTP GET / responded 200 in 35.4990 ms
+2025-12-12 23:39:43.182 [INF] <<< RESPONSE: GET / | Status: 200 | 52ms | Client: ::1
+2025-12-12 23:39:43.200 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:39:43.204 [INF] HTTP GET /css/site.css responded 304 in 0.5069 ms
+2025-12-12 23:39:43.217 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 16ms | Client: ::1
+2025-12-12 23:41:30.926 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:41:30.934 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:41:30.961 [INF] <<< RESPONSE: GET / | Status: 200 | 27ms | Client: ::1
+2025-12-12 23:41:30.966 [INF] HTTP GET / responded 200 in 34.4096 ms
+2025-12-12 23:41:30.977 [INF] <<< RESPONSE: GET / | Status: 200 | 50ms | Client: ::1
+2025-12-12 23:41:30.999 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:41:31.004 [INF] HTTP GET /css/site.css responded 304 in 1.0294 ms
+2025-12-12 23:41:31.006 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-12 23:41:31.013 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 13ms | Client: ::1
+2025-12-12 23:41:31.017 [INF] HTTP GET /js/site.js responded 304 in 0.5813 ms
+2025-12-12 23:41:31.029 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 22ms | Client: ::1
+2025-12-12 23:42:17.602 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:42:17.821 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:42:17.845 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 23ms | Client: ::1
+2025-12-12 23:42:17.850 [INF] HTTP GET /Donation/Donate responded 200 in 243.7196 ms
+2025-12-12 23:42:17.860 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 259ms | Client: ::1
+2025-12-12 23:42:17.864 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:42:17.870 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:42:17.885 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 14ms | Client: ::1
+2025-12-12 23:42:17.890 [INF] HTTP GET /Donation/Donate responded 200 in 20.9570 ms
+2025-12-12 23:42:17.901 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 37ms | Client: ::1
+2025-12-12 23:42:17.923 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:42:17.927 [INF] HTTP GET /css/site.css responded 304 in 0.2800 ms
+2025-12-12 23:42:17.937 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 13ms | Client: ::1
+2025-12-12 23:42:18.960 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:42:18.965 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:42:18.987 [INF] <<< RESPONSE: GET / | Status: 200 | 22ms | Client: ::1
+2025-12-12 23:42:18.991 [INF] HTTP GET / responded 200 in 27.1234 ms
+2025-12-12 23:42:19.007 [INF] <<< RESPONSE: GET / | Status: 200 | 47ms | Client: ::1
+2025-12-12 23:42:50.515 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-12 23:42:50.521 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-12 23:42:50.557 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 35ms | Client: ::1
+2025-12-12 23:42:50.562 [INF] HTTP GET /Gallery responded 200 in 42.3522 ms
+2025-12-12 23:42:50.572 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 56ms | Client: ::1
+2025-12-12 23:42:50.577 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-12 23:42:50.583 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-12 23:42:50.596 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 12ms | Client: ::1
+2025-12-12 23:42:50.600 [INF] HTTP GET /Gallery responded 200 in 18.3393 ms
+2025-12-12 23:42:50.609 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 32ms | Client: ::1
+2025-12-12 23:42:50.632 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:42:50.636 [INF] HTTP GET /css/site.css responded 304 in 0.3845 ms
+2025-12-12 23:42:50.643 [INF] >>> REQUEST: GET /gallery/b96898df-59cc-41cf-a126-5131b16c0e1f.jpg | Client: ::1
+2025-12-12 23:42:50.645 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 12ms | Client: ::1
+2025-12-12 23:42:50.645 [INF] >>> REQUEST: GET /gallery/e0980c4a-70c6-4689-a44e-8df165c445c8.jpg | Client: ::1
+2025-12-12 23:42:50.690 [INF] HTTP GET /gallery/b96898df-59cc-41cf-a126-5131b16c0e1f.jpg responded 200 in 41.4788 ms
+2025-12-12 23:42:50.699 [INF] <<< RESPONSE: GET /gallery/b96898df-59cc-41cf-a126-5131b16c0e1f.jpg | Status: 200 | 56ms | Client: ::1
+2025-12-12 23:42:50.760 [INF] HTTP GET /gallery/e0980c4a-70c6-4689-a44e-8df165c445c8.jpg responded 200 in 104.4190 ms
+2025-12-12 23:42:50.772 [INF] <<< RESPONSE: GET /gallery/e0980c4a-70c6-4689-a44e-8df165c445c8.jpg | Status: 200 | 127ms | Client: ::1
+2025-12-12 23:42:56.108 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:42:56.114 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:42:56.137 [INF] <<< RESPONSE: GET / | Status: 200 | 22ms | Client: ::1
+2025-12-12 23:42:56.141 [INF] HTTP GET / responded 200 in 28.7313 ms
+2025-12-12 23:42:56.150 [INF] <<< RESPONSE: GET / | Status: 200 | 41ms | Client: ::1
+2025-12-12 23:42:56.153 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:42:56.159 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:42:56.174 [INF] <<< RESPONSE: GET / | Status: 200 | 15ms | Client: ::1
+2025-12-12 23:42:56.178 [INF] HTTP GET / responded 200 in 20.0172 ms
+2025-12-12 23:42:56.188 [INF] <<< RESPONSE: GET / | Status: 200 | 34ms | Client: ::1
+2025-12-12 23:43:27.789 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:43:27.795 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:43:27.809 [INF] <<< RESPONSE: GET / | Status: 200 | 14ms | Client: ::1
+2025-12-12 23:43:27.813 [INF] HTTP GET / responded 200 in 20.0846 ms
+2025-12-12 23:43:27.822 [INF] <<< RESPONSE: GET / | Status: 200 | 32ms | Client: ::1
+2025-12-12 23:43:27.824 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:43:27.831 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:43:27.846 [INF] <<< RESPONSE: GET / | Status: 200 | 14ms | Client: ::1
+2025-12-12 23:43:27.849 [INF] HTTP GET / responded 200 in 18.9536 ms
+2025-12-12 23:43:27.863 [INF] <<< RESPONSE: GET / | Status: 200 | 38ms | Client: ::1
+2025-12-12 23:43:27.882 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:43:27.885 [INF] HTTP GET /css/site.css responded 304 in 0.3090 ms
+2025-12-12 23:43:27.895 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 13ms | Client: ::1
+2025-12-12 23:43:27.919 [INF] >>> REQUEST: GET /images/b4.png | Client: ::1
+2025-12-12 23:43:27.922 [INF] HTTP GET /images/b4.png responded 304 in 0.2931 ms
+2025-12-12 23:43:27.932 [INF] <<< RESPONSE: GET /images/b4.png | Status: 304 | 13ms | Client: ::1
+2025-12-12 23:43:28.503 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:43:28.508 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:43:28.525 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 16ms | Client: ::1
+2025-12-12 23:43:28.532 [INF] HTTP GET /Donation/Donate responded 200 in 25.7188 ms
+2025-12-12 23:43:28.549 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 46ms | Client: ::1
+2025-12-12 23:43:28.555 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:43:28.564 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:43:28.583 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 18ms | Client: ::1
+2025-12-12 23:43:28.590 [INF] HTTP GET /Donation/Donate responded 200 in 27.2194 ms
+2025-12-12 23:43:28.609 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 53ms | Client: ::1
+2025-12-12 23:43:30.750 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:43:30.755 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:43:30.767 [INF] <<< RESPONSE: GET / | Status: 200 | 11ms | Client: ::1
+2025-12-12 23:43:30.771 [INF] HTTP GET / responded 200 in 17.3020 ms
+2025-12-12 23:43:30.781 [INF] <<< RESPONSE: GET / | Status: 200 | 30ms | Client: ::1
+2025-12-12 23:43:30.782 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:43:30.791 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:43:30.804 [INF] <<< RESPONSE: GET / | Status: 200 | 12ms | Client: ::1
+2025-12-12 23:43:30.809 [INF] HTTP GET / responded 200 in 18.8057 ms
+2025-12-12 23:43:30.818 [INF] <<< RESPONSE: GET / | Status: 200 | 35ms | Client: ::1
+2025-12-12 23:44:10.919 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-12 23:44:10.924 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-12 23:44:10.940 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 15ms | Client: ::1
+2025-12-12 23:44:10.945 [INF] HTTP GET /Gallery responded 200 in 21.8395 ms
+2025-12-12 23:44:10.953 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 34ms | Client: ::1
+2025-12-12 23:44:10.973 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-12 23:44:10.980 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-12 23:44:10.992 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 11ms | Client: ::1
+2025-12-12 23:44:10.997 [INF] HTTP GET /Gallery responded 200 in 17.9633 ms
+2025-12-12 23:44:11.014 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 40ms | Client: ::1
+2025-12-12 23:44:11.034 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:44:11.039 [INF] HTTP GET /css/site.css responded 304 in 0.3031 ms
+2025-12-12 23:44:11.045 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-12 23:44:11.047 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 12ms | Client: ::1
+2025-12-12 23:44:11.051 [INF] HTTP GET /js/site.js responded 304 in 0.2837 ms
+2025-12-12 23:44:11.061 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 16ms | Client: ::1
+2025-12-12 23:44:13.717 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:44:13.723 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:44:13.743 [INF] <<< RESPONSE: GET / | Status: 200 | 19ms | Client: ::1
+2025-12-12 23:44:13.747 [INF] HTTP GET / responded 200 in 24.6298 ms
+2025-12-12 23:44:13.763 [INF] <<< RESPONSE: GET / | Status: 200 | 45ms | Client: ::1
+2025-12-12 23:44:39.541 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:44:39.548 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:44:39.562 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 13ms | Client: ::1
+2025-12-12 23:44:39.567 [INF] HTTP GET /Donation/Donate responded 200 in 20.1400 ms
+2025-12-12 23:44:39.576 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 34ms | Client: ::1
+2025-12-12 23:44:39.578 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:44:39.584 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:44:39.594 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 9ms | Client: ::1
+2025-12-12 23:44:39.598 [INF] HTTP GET /Donation/Donate responded 200 in 14.3101 ms
+2025-12-12 23:44:39.608 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 30ms | Client: ::1
+2025-12-12 23:44:39.642 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:44:39.648 [INF] HTTP GET /css/site.css responded 304 in 0.5407 ms
+2025-12-12 23:44:39.657 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 15ms | Client: ::1
+2025-12-12 23:44:48.782 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:44:48.878 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:44:51.419 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:44:51.525 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:44:52.124 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 599ms | Client: ::1
+2025-12-12 23:44:52.136 [INF] HTTP GET /Donation/Donate responded 200 in 701.2585 ms
+2025-12-12 23:44:52.144 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:44:52.158 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 753ms | Client: ::1
+2025-12-12 23:44:52.176 [INF] HTTP GET /css/site.css responded 200 in 16.8561 ms
+2025-12-12 23:44:52.184 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 39ms | Client: ::1
+2025-12-12 23:44:52.257 [INF] >>> REQUEST: GET /images/Nav-logo.png | Client: ::1
+2025-12-12 23:44:52.281 [INF] HTTP GET /images/Nav-logo.png responded 200 in 19.7556 ms
+2025-12-12 23:44:52.291 [INF] <<< RESPONSE: GET /images/Nav-logo.png | Status: 200 | 33ms | Client: ::1
+2025-12-12 23:44:56.073 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:44:56.087 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:44:56.349 [INF] <<< RESPONSE: GET / | Status: 200 | 261ms | Client: ::1
+2025-12-12 23:44:56.353 [INF] HTTP GET / responded 200 in 275.1994 ms
+2025-12-12 23:44:56.362 [INF] <<< RESPONSE: GET / | Status: 200 | 288ms | Client: ::1
+2025-12-12 23:44:56.371 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:44:56.408 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:44:56.435 [INF] <<< RESPONSE: GET / | Status: 200 | 27ms | Client: ::1
+2025-12-12 23:44:56.441 [INF] HTTP GET / responded 200 in 64.8485 ms
+2025-12-12 23:44:56.449 [INF] <<< RESPONSE: GET / | Status: 200 | 78ms | Client: ::1
+2025-12-12 23:44:56.471 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:44:56.472 [INF] >>> REQUEST: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Client: ::1
+2025-12-12 23:44:56.473 [INF] >>> REQUEST: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Client: ::1
+2025-12-12 23:44:56.476 [INF] HTTP GET /css/site.css responded 304 in 1.2592 ms
+2025-12-12 23:44:56.476 [INF] >>> REQUEST: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Client: ::1
+2025-12-12 23:44:56.476 [INF] >>> REQUEST: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Client: ::1
+2025-12-12 23:44:56.476 [INF] >>> REQUEST: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Client: ::1
+2025-12-12 23:44:56.482 [INF] >>> REQUEST: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Client: ::1
+2025-12-12 23:44:56.483 [INF] >>> REQUEST: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Client: ::1
+2025-12-12 23:44:56.483 [INF] >>> REQUEST: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Client: ::1
+2025-12-12 23:44:56.483 [INF] >>> REQUEST: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Client: ::1
+2025-12-12 23:44:56.488 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 16ms | Client: ::1
+2025-12-12 23:44:56.492 [INF] >>> REQUEST: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Client: ::1
+2025-12-12 23:44:56.493 [INF] HTTP GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png responded 200 in 16.4077 ms
+2025-12-12 23:44:56.495 [INF] HTTP GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png responded 200 in 0.9514 ms
+2025-12-12 23:44:56.498 [INF] HTTP GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png responded 200 in 7.3720 ms
+2025-12-12 23:44:56.505 [INF] >>> REQUEST: GET /images/flood.jpg | Client: ::1
+2025-12-12 23:44:56.507 [INF] >>> REQUEST: GET /images/orphans.jpg | Client: ::1
+2025-12-12 23:44:56.512 [INF] >>> REQUEST: GET /images/education.jpg | Client: ::1
+2025-12-12 23:44:56.517 [INF] >>> REQUEST: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Client: ::1
+2025-12-12 23:44:56.520 [INF] >>> REQUEST: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Client: ::1
+2025-12-12 23:44:56.526 [INF] >>> REQUEST: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Client: ::1
+2025-12-12 23:44:56.534 [INF] <<< RESPONSE: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Status: 200 | 61ms | Client: ::1
+2025-12-12 23:44:56.545 [INF] <<< RESPONSE: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Status: 200 | 68ms | Client: ::1
+2025-12-12 23:44:56.556 [INF] <<< RESPONSE: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Status: 200 | 80ms | Client: ::1
+2025-12-12 23:44:56.562 [INF] >>> REQUEST: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Client: ::1
+2025-12-12 23:44:56.588 [INF] HTTP GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png responded 200 in 90.8813 ms
+2025-12-12 23:44:56.613 [INF] HTTP GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png responded 200 in 110.6062 ms
+2025-12-12 23:44:56.629 [INF] >>> REQUEST: GET /images/b4.png | Client: ::1
+2025-12-12 23:44:56.631 [INF] <<< RESPONSE: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Status: 200 | 154ms | Client: ::1
+2025-12-12 23:44:56.644 [INF] <<< RESPONSE: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Status: 200 | 161ms | Client: ::1
+2025-12-12 23:44:56.729 [INF] HTTP GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png responded 200 in 249.5240 ms
+2025-12-12 23:44:56.739 [INF] <<< RESPONSE: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Status: 200 | 266ms | Client: ::1
+2025-12-12 23:44:56.761 [INF] HTTP GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png responded 200 in 254.8460 ms
+2025-12-12 23:44:56.776 [INF] <<< RESPONSE: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Status: 200 | 292ms | Client: ::1
+2025-12-12 23:44:56.835 [INF] HTTP GET /images/education.jpg responded 200 in 264.5623 ms
+2025-12-12 23:44:56.844 [INF] <<< RESPONSE: GET /images/education.jpg | Status: 200 | 332ms | Client: ::1
+2025-12-12 23:44:56.861 [INF] HTTP GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg responded 200 in 285.7921 ms
+2025-12-12 23:44:56.874 [INF] HTTP GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg responded 200 in 260.0716 ms
+2025-12-12 23:44:56.875 [INF] HTTP GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg responded 200 in 364.5685 ms
+2025-12-12 23:44:56.877 [INF] <<< RESPONSE: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Status: 200 | 360ms | Client: ::1
+2025-12-12 23:44:56.890 [INF] <<< RESPONSE: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Status: 200 | 327ms | Client: ::1
+2025-12-12 23:44:56.892 [INF] HTTP GET /images/flood.jpg responded 200 in 331.5479 ms
+2025-12-12 23:44:56.896 [INF] HTTP GET /images/orphans.jpg responded 200 in 330.7074 ms
+2025-12-12 23:44:56.896 [INF] HTTP GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg responded 200 in 380.9528 ms
+2025-12-12 23:44:56.921 [INF] HTTP GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg responded 200 in 326.1534 ms
+2025-12-12 23:44:56.925 [INF] <<< RESPONSE: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Status: 200 | 441ms | Client: ::1
+2025-12-12 23:44:56.933 [INF] HTTP GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg responded 200 in 354.1215 ms
+2025-12-12 23:44:56.935 [INF] HTTP GET /images/b4.png responded 200 in 289.2211 ms
+2025-12-12 23:44:56.943 [INF] <<< RESPONSE: GET /images/flood.jpg | Status: 200 | 437ms | Client: ::1
+2025-12-12 23:44:56.951 [INF] <<< RESPONSE: GET /images/orphans.jpg | Status: 200 | 443ms | Client: ::1
+2025-12-12 23:44:56.958 [INF] <<< RESPONSE: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Status: 200 | 474ms | Client: ::1
+2025-12-12 23:44:56.965 [INF] <<< RESPONSE: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Status: 200 | 439ms | Client: ::1
+2025-12-12 23:44:56.977 [INF] <<< RESPONSE: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Status: 200 | 456ms | Client: ::1
+2025-12-12 23:44:56.987 [INF] <<< RESPONSE: GET /images/b4.png | Status: 200 | 357ms | Client: ::1
+2025-12-12 23:44:57.080 [INF] HTTP GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg responded 200 in 555.1796 ms
+2025-12-12 23:44:57.087 [INF] <<< RESPONSE: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Status: 200 | 594ms | Client: ::1
+2025-12-12 23:44:58.811 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:44:58.829 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:44:58.855 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 25ms | Client: ::1
+2025-12-12 23:44:58.859 [INF] HTTP GET /Donation/Donate responded 200 in 42.9671 ms
+2025-12-12 23:44:58.869 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 57ms | Client: ::1
+2025-12-12 23:44:58.872 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:44:58.882 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-12 23:44:58.907 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 25ms | Client: ::1
+2025-12-12 23:44:58.911 [INF] HTTP GET /Donation/Donate responded 200 in 34.6149 ms
+2025-12-12 23:44:58.922 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 49ms | Client: ::1
+2025-12-12 23:44:58.943 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:44:58.948 [INF] HTTP GET /css/site.css responded 304 in 0.7008 ms
+2025-12-12 23:44:58.958 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 14ms | Client: ::1
+2025-12-12 23:45:00.347 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:45:00.354 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:45:00.380 [INF] <<< RESPONSE: GET / | Status: 200 | 26ms | Client: ::1
+2025-12-12 23:45:00.385 [INF] HTTP GET / responded 200 in 31.8661 ms
+2025-12-12 23:45:00.394 [INF] <<< RESPONSE: GET / | Status: 200 | 46ms | Client: ::1
+2025-12-12 23:45:00.395 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:45:00.403 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:45:00.422 [INF] <<< RESPONSE: GET / | Status: 200 | 18ms | Client: ::1
+2025-12-12 23:45:00.426 [INF] HTTP GET / responded 200 in 23.8307 ms
+2025-12-12 23:45:00.438 [INF] <<< RESPONSE: GET / | Status: 200 | 42ms | Client: ::1
+2025-12-12 23:45:00.462 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:45:00.468 [INF] HTTP GET /css/site.css responded 304 in 1.9079 ms
+2025-12-12 23:45:00.476 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 14ms | Client: ::1
+2025-12-12 23:45:26.529 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:45:26.535 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:45:26.563 [INF] <<< RESPONSE: GET / | Status: 200 | 27ms | Client: ::1
+2025-12-12 23:45:26.567 [INF] HTTP GET / responded 200 in 33.4479 ms
+2025-12-12 23:45:26.578 [INF] <<< RESPONSE: GET / | Status: 200 | 49ms | Client: ::1
+2025-12-12 23:45:26.601 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:45:26.605 [INF] HTTP GET /css/site.css responded 304 in 0.3380 ms
+2025-12-12 23:45:26.617 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 16ms | Client: ::1
+2025-12-12 23:45:30.764 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:45:30.770 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:45:30.783 [INF] <<< RESPONSE: GET / | Status: 200 | 13ms | Client: ::1
+2025-12-12 23:45:30.788 [INF] HTTP GET / responded 200 in 19.0051 ms
+2025-12-12 23:45:30.798 [INF] <<< RESPONSE: GET / | Status: 200 | 34ms | Client: ::1
+2025-12-12 23:45:30.829 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:45:30.834 [INF] HTTP GET /css/site.css responded 304 in 0.7996 ms
+2025-12-12 23:45:30.847 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 18ms | Client: ::1
+2025-12-12 23:46:34.632 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:46:34.638 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:46:34.664 [INF] <<< RESPONSE: GET / | Status: 200 | 25ms | Client: ::1
+2025-12-12 23:46:34.669 [INF] HTTP GET / responded 200 in 33.3381 ms
+2025-12-12 23:46:34.678 [INF] <<< RESPONSE: GET / | Status: 200 | 46ms | Client: ::1
+2025-12-12 23:46:34.714 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:46:34.714 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-12 23:46:34.720 [INF] HTTP GET /css/site.css responded 304 in 0.5514 ms
+2025-12-12 23:46:34.723 [INF] HTTP GET /js/site.js responded 304 in 0.2489 ms
+2025-12-12 23:46:34.729 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 15ms | Client: ::1
+2025-12-12 23:46:34.737 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 22ms | Client: ::1
+2025-12-12 23:46:52.768 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:46:52.861 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:46:55.519 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:46:55.610 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:46:56.135 [INF] <<< RESPONSE: GET / | Status: 200 | 524ms | Client: ::1
+2025-12-12 23:46:56.148 [INF] HTTP GET / responded 200 in 614.6439 ms
+2025-12-12 23:46:56.170 [INF] <<< RESPONSE: GET / | Status: 200 | 660ms | Client: ::1
+2025-12-12 23:46:56.178 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:46:56.193 [INF] HTTP GET /css/site.css responded 304 in 7.9505 ms
+2025-12-12 23:46:56.203 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 25ms | Client: ::1
+2025-12-12 23:48:10.161 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:48:10.179 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:48:10.353 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:48:10.356 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:48:10.364 [INF] HTTP GET /css/site.css responded 200 in 6.1098 ms
+2025-12-12 23:48:10.381 [INF] HTTP GET /css/site.css responded 200 in 18.1763 ms
+2025-12-12 23:48:10.382 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 28ms | Client: ::1
+2025-12-12 23:48:10.387 [INF] <<< RESPONSE: GET / | Status: 200 | 207ms | Client: ::1
+2025-12-12 23:48:10.397 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 40ms | Client: ::1
+2025-12-12 23:48:10.412 [INF] HTTP GET / responded 200 in 245.4639 ms
+2025-12-12 23:48:10.427 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:48:10.454 [INF] <<< RESPONSE: GET / | Status: 200 | 292ms | Client: ::1
+2025-12-12 23:48:10.462 [INF] HTTP GET /css/site.css responded 200 in 3.2629 ms
+2025-12-12 23:48:10.470 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 42ms | Client: ::1
+2025-12-12 23:48:10.537 [INF] >>> REQUEST: GET /images/Nav-logo.png | Client: ::1
+2025-12-12 23:48:10.562 [INF] HTTP GET /images/Nav-logo.png responded 200 in 19.4951 ms
+2025-12-12 23:48:10.570 [INF] <<< RESPONSE: GET /images/Nav-logo.png | Status: 200 | 33ms | Client: ::1
+2025-12-12 23:48:24.152 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:48:24.243 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:48:27.116 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:48:27.217 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:48:27.795 [INF] <<< RESPONSE: GET / | Status: 200 | 578ms | Client: ::1
+2025-12-12 23:48:27.808 [INF] HTTP GET / responded 200 in 674.5620 ms
+2025-12-12 23:48:27.820 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:48:27.835 [INF] <<< RESPONSE: GET / | Status: 200 | 734ms | Client: ::1
+2025-12-12 23:48:27.840 [INF] HTTP GET /css/site.css responded 304 in 4.6442 ms
+2025-12-12 23:48:27.850 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 30ms | Client: ::1
+2025-12-12 23:48:53.698 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:48:53.802 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:48:56.383 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:48:56.479 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:48:57.099 [INF] <<< RESPONSE: GET / | Status: 200 | 619ms | Client: ::1
+2025-12-12 23:48:57.109 [INF] HTTP GET / responded 200 in 712.6408 ms
+2025-12-12 23:48:57.119 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:48:57.126 [INF] <<< RESPONSE: GET / | Status: 200 | 752ms | Client: ::1
+2025-12-12 23:48:57.145 [INF] HTTP GET /css/site.css responded 200 in 18.8812 ms
+2025-12-12 23:48:57.156 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 36ms | Client: ::1
+2025-12-12 23:49:56.346 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:49:56.381 [INF] HTTP GET /css/site.css responded 200 in 30.9646 ms
+2025-12-12 23:49:56.390 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 43ms | Client: ::1
+2025-12-12 23:50:00.670 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:50:00.756 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:50:03.103 [INF] >>> REQUEST: GET /images/Nav-logo.png | Client: ::1
+2025-12-12 23:50:03.172 [INF] HTTP GET /images/Nav-logo.png responded 200 in 50.8010 ms
+2025-12-12 23:50:03.192 [INF] <<< RESPONSE: GET /images/Nav-logo.png | Status: 200 | 109ms | Client: ::1
+2025-12-12 23:50:03.213 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:50:03.304 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:50:03.835 [INF] <<< RESPONSE: GET / | Status: 200 | 531ms | Client: ::1
+2025-12-12 23:50:03.842 [INF] HTTP GET / responded 200 in 624.5502 ms
+2025-12-12 23:50:03.853 [INF] <<< RESPONSE: GET / | Status: 200 | 640ms | Client: ::1
+2025-12-12 23:50:03.858 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-12 23:50:03.858 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:50:03.866 [INF] HTTP GET /js/site.js responded 304 in 3.3463 ms
+2025-12-12 23:50:03.874 [INF] HTTP GET /css/site.css responded 200 in 3.4328 ms
+2025-12-12 23:50:03.879 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 21ms | Client: ::1
+2025-12-12 23:50:03.888 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 29ms | Client: ::1
+2025-12-12 23:50:03.925 [INF] >>> REQUEST: GET /images/b4.png | Client: ::1
+2025-12-12 23:50:03.929 [INF] HTTP GET /images/b4.png responded 304 in 0.3346 ms
+2025-12-12 23:50:03.939 [INF] <<< RESPONSE: GET /images/b4.png | Status: 304 | 13ms | Client: ::1
+2025-12-12 23:50:31.082 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:50:31.129 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:50:31.187 [INF] <<< RESPONSE: GET / | Status: 200 | 58ms | Client: ::1
+2025-12-12 23:50:31.192 [INF] HTTP GET / responded 200 in 105.2660 ms
+2025-12-12 23:50:31.202 [INF] <<< RESPONSE: GET / | Status: 200 | 119ms | Client: ::1
+2025-12-12 23:50:31.218 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:50:31.222 [INF] HTTP GET /css/site.css responded 304 in 0.3649 ms
+2025-12-12 23:50:31.233 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 15ms | Client: ::1
+2025-12-12 23:50:33.359 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:50:33.396 [INF] HTTP GET /css/site.css responded 200 in 32.1102 ms
+2025-12-12 23:50:33.405 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 46ms | Client: ::1
+2025-12-12 23:50:38.205 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:50:38.301 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:50:41.226 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:50:41.323 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:50:41.877 [INF] <<< RESPONSE: GET / | Status: 200 | 554ms | Client: ::1
+2025-12-12 23:50:41.889 [INF] HTTP GET / responded 200 in 647.5830 ms
+2025-12-12 23:50:41.901 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:50:41.910 [INF] <<< RESPONSE: GET / | Status: 200 | 697ms | Client: ::1
+2025-12-12 23:50:41.935 [INF] HTTP GET /css/site.css responded 200 in 24.4350 ms
+2025-12-12 23:50:41.946 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 44ms | Client: ::1
+2025-12-12 23:50:44.422 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:50:44.452 [INF] HTTP GET /css/site.css responded 200 in 25.0618 ms
+2025-12-12 23:50:44.461 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 39ms | Client: ::1
+2025-12-12 23:50:49.798 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:50:49.892 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:50:52.754 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:50:52.850 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:50:53.404 [INF] <<< RESPONSE: GET / | Status: 200 | 554ms | Client: ::1
+2025-12-12 23:50:53.415 [INF] HTTP GET / responded 200 in 644.3608 ms
+2025-12-12 23:50:53.426 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:50:53.432 [INF] <<< RESPONSE: GET / | Status: 200 | 693ms | Client: ::1
+2025-12-12 23:50:53.450 [INF] HTTP GET /css/site.css responded 200 in 18.0487 ms
+2025-12-12 23:50:53.459 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 32ms | Client: ::1
+2025-12-12 23:51:19.624 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:51:19.640 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:51:19.699 [INF] <<< RESPONSE: GET / | Status: 200 | 58ms | Client: ::1
+2025-12-12 23:51:19.705 [INF] HTTP GET / responded 200 in 75.3280 ms
+2025-12-12 23:51:19.715 [INF] <<< RESPONSE: GET / | Status: 200 | 90ms | Client: ::1
+2025-12-12 23:51:19.734 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:51:19.741 [INF] HTTP GET /css/site.css responded 304 in 2.4091 ms
+2025-12-12 23:51:19.750 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 16ms | Client: ::1
+2025-12-12 23:51:23.844 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:51:23.885 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:51:23.911 [INF] <<< RESPONSE: GET / | Status: 200 | 26ms | Client: ::1
+2025-12-12 23:51:23.916 [INF] HTTP GET / responded 200 in 67.1293 ms
+2025-12-12 23:51:23.925 [INF] <<< RESPONSE: GET / | Status: 200 | 81ms | Client: ::1
+2025-12-12 23:51:23.947 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:51:23.952 [INF] HTTP GET /css/site.css responded 304 in 0.5587 ms
+2025-12-12 23:51:23.960 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 13ms | Client: ::1
+2025-12-12 23:51:32.737 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:51:32.828 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-12 23:51:37.034 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:51:37.230 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-12 23:51:38.587 [INF] <<< RESPONSE: GET / | Status: 200 | 1356ms | Client: ::1
+2025-12-12 23:51:38.601 [INF] HTTP GET / responded 200 in 1538.5263 ms
+2025-12-12 23:51:38.620 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-12 23:51:38.620 [INF] >>> REQUEST: GET /images/logo.png | Client: ::1
+2025-12-12 23:51:38.620 [INF] >>> REQUEST: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Client: ::1
+2025-12-12 23:51:38.620 [INF] >>> REQUEST: GET /lib/bootstrap/dist/css/bootstrap.min.css | Client: ::1
+2025-12-12 23:51:38.624 [INF] <<< RESPONSE: GET / | Status: 200 | 1627ms | Client: ::1
+2025-12-12 23:51:38.648 [INF] HTTP GET /css/site.css responded 200 in 23.6710 ms
+2025-12-12 23:51:38.648 [INF] HTTP GET /images/logo.png responded 200 in 21.1019 ms
+2025-12-12 23:51:38.650 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 16.6496 ms
+2025-12-12 23:51:38.650 [INF] HTTP GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png responded 200 in 20.1715 ms
+2025-12-12 23:51:38.659 [INF] >>> REQUEST: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Client: ::1
+2025-12-12 23:51:38.660 [INF] >>> REQUEST: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Client: ::1
+2025-12-12 23:51:38.660 [INF] >>> REQUEST: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Client: ::1
+2025-12-12 23:51:38.663 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 42ms | Client: ::1
+2025-12-12 23:51:38.665 [INF] >>> REQUEST: GET /lib/jquery/dist/jquery.min.js | Client: ::1
+2025-12-12 23:51:38.673 [INF] <<< RESPONSE: GET /images/logo.png | Status: 200 | 53ms | Client: ::1
+2025-12-12 23:51:38.680 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/css/bootstrap.min.css | Status: 200 | 60ms | Client: ::1
+2025-12-12 23:51:38.690 [INF] <<< RESPONSE: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Status: 200 | 69ms | Client: ::1
+2025-12-12 23:51:38.695 [INF] >>> REQUEST: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Client: ::1
+2025-12-12 23:51:38.704 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-12 23:51:38.714 [INF] >>> REQUEST: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Client: ::1
+2025-12-12 23:51:38.714 [INF] >>> REQUEST: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Client: ::1
+2025-12-12 23:51:38.715 [INF] >>> REQUEST: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Client: ::1
+2025-12-12 23:51:38.717 [INF] >>> REQUEST: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Client: ::1
+2025-12-12 23:51:38.723 [INF] >>> REQUEST: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Client: ::1
+2025-12-12 23:51:38.727 [INF] >>> REQUEST: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Client: ::1
+2025-12-12 23:51:38.731 [INF] >>> REQUEST: GET /images/flood.jpg | Client: ::1
+2025-12-12 23:51:38.735 [INF] >>> REQUEST: GET /images/orphans.jpg | Client: ::1
+2025-12-12 23:51:38.738 [INF] HTTP GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png responded 200 in 1.8462 ms
+2025-12-12 23:51:38.744 [INF] >>> REQUEST: GET /images/education.jpg | Client: ::1
+2025-12-12 23:51:38.748 [INF] >>> REQUEST: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Client: ::1
+2025-12-12 23:51:38.752 [INF] >>> REQUEST: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Client: ::1
+2025-12-12 23:51:38.757 [INF] >>> REQUEST: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Client: ::1
+2025-12-12 23:51:38.763 [INF] >>> REQUEST: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Client: ::1
+2025-12-12 23:51:38.774 [INF] <<< RESPONSE: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Status: 200 | 60ms | Client: ::1
+2025-12-12 23:51:38.778 [INF] HTTP GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png responded 200 in 77.4132 ms
+2025-12-12 23:51:38.803 [INF] HTTP GET /js/site.js responded 200 in 69.1698 ms
+2025-12-12 23:51:38.834 [INF] HTTP GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png responded 200 in 137.0377 ms
+2025-12-12 23:51:38.864 [INF] >>> REQUEST: GET /images/b4.png | Client: ::1
+2025-12-12 23:51:38.870 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 139.3396 ms
+2025-12-12 23:51:38.875 [INF] HTTP GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png responded 200 in 132.3478 ms
+2025-12-12 23:51:38.882 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 168.8669 ms
+2025-12-12 23:51:38.890 [INF] <<< RESPONSE: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Status: 200 | 229ms | Client: ::1
+2025-12-12 23:51:38.898 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 194ms | Client: ::1
+2025-12-12 23:51:38.911 [INF] <<< RESPONSE: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Status: 200 | 251ms | Client: ::1
+2025-12-12 23:51:38.930 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Status: 200 | 234ms | Client: ::1
+2025-12-12 23:51:38.940 [INF] <<< RESPONSE: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Status: 200 | 225ms | Client: ::1
+2025-12-12 23:51:38.948 [INF] <<< RESPONSE: GET /lib/jquery/dist/jquery.min.js | Status: 200 | 282ms | Client: ::1
+2025-12-12 23:51:39.030 [INF] HTTP GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png responded 200 in 336.0851 ms
+2025-12-12 23:51:39.075 [INF] HTTP GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png responded 200 in 328.8984 ms
+2025-12-12 23:51:39.081 [INF] <<< RESPONSE: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Status: 200 | 422ms | Client: ::1
+2025-12-12 23:51:39.140 [INF] <<< RESPONSE: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Status: 200 | 425ms | Client: ::1
+2025-12-12 23:51:39.233 [INF] HTTP GET /images/education.jpg responded 200 in 455.4554 ms
+2025-12-12 23:51:39.263 [INF] HTTP GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg responded 200 in 480.5259 ms
+2025-12-12 23:51:39.292 [INF] HTTP GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg responded 200 in 426.2735 ms
+2025-12-12 23:51:39.294 [INF] HTTP GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg responded 200 in 540.9765 ms
+2025-12-12 23:51:39.303 [INF] <<< RESPONSE: GET /images/education.jpg | Status: 200 | 559ms | Client: ::1
+2025-12-12 23:51:39.312 [INF] <<< RESPONSE: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Status: 200 | 564ms | Client: ::1
+2025-12-12 23:51:39.317 [INF] HTTP GET /images/flood.jpg responded 200 in 555.4722 ms
+2025-12-12 23:51:39.325 [INF] HTTP GET /images/orphans.jpg responded 200 in 560.7111 ms
+2025-12-12 23:51:39.327 [INF] HTTP GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg responded 200 in 576.7716 ms
+2025-12-12 23:51:39.329 [INF] <<< RESPONSE: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Status: 200 | 566ms | Client: ::1
+2025-12-12 23:51:39.366 [INF] <<< RESPONSE: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Status: 200 | 643ms | Client: ::1
+2025-12-12 23:51:39.373 [INF] HTTP GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg responded 200 in 521.0581 ms
+2025-12-12 23:51:39.380 [INF] HTTP GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg responded 200 in 571.8202 ms
+2025-12-12 23:51:39.381 [INF] HTTP GET /images/b4.png responded 200 in 466.8887 ms
+2025-12-12 23:51:39.398 [INF] <<< RESPONSE: GET /images/flood.jpg | Status: 200 | 666ms | Client: ::1
+2025-12-12 23:51:39.414 [INF] <<< RESPONSE: GET /images/orphans.jpg | Status: 200 | 678ms | Client: ::1
+2025-12-12 23:51:39.426 [INF] <<< RESPONSE: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Status: 200 | 709ms | Client: ::1
+2025-12-12 23:51:39.449 [INF] <<< RESPONSE: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Status: 200 | 691ms | Client: ::1
+2025-12-12 23:51:39.463 [INF] <<< RESPONSE: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Status: 200 | 710ms | Client: ::1
+2025-12-12 23:51:39.471 [INF] <<< RESPONSE: GET /images/b4.png | Status: 200 | 606ms | Client: ::1
+2025-12-12 23:51:39.528 [INF] HTTP GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg responded 200 in 769.1929 ms
+2025-12-12 23:51:39.539 [INF] <<< RESPONSE: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Status: 200 | 811ms | Client: ::1
+2025-12-12 23:58:10.288 [INF] >>> REQUEST: GET /images/hero5.png | Client: ::1
+2025-12-12 23:58:10.420 [INF] HTTP GET /images/hero5.png responded 200 in 125.9971 ms
+2025-12-12 23:58:10.430 [INF] <<< RESPONSE: GET /images/hero5.png | Status: 200 | 141ms | Client: ::1

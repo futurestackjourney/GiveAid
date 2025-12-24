@@ -1,0 +1,1004 @@
+2025-12-19 10:37:18.710 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 10:37:18.753 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 10:37:21.292 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 10:37:21.334 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 10:37:21.756 [INF] <<< RESPONSE: GET / | Status: 200 | 422ms | Client: ::1
+2025-12-19 10:37:21.763 [INF] HTTP GET / responded 200 in 463.2503 ms
+2025-12-19 10:37:21.774 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-19 10:37:21.776 [INF] <<< RESPONSE: GET / | Status: 200 | 493ms | Client: ::1
+2025-12-19 10:37:21.779 [INF] HTTP GET /css/site.css responded 304 in 2.8679 ms
+2025-12-19 10:37:21.783 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 9ms | Client: ::1
+2025-12-19 10:37:21.795 [INF] >>> REQUEST: GET /partner-company/7421d47b-9208-4b0a-a091-4de00d2d406c.png | Client: ::1
+2025-12-19 10:37:21.796 [INF] >>> REQUEST: GET /partner-company/e8142962-67a5-4281-9554-2498616a0749.png | Client: ::1
+2025-12-19 10:37:21.796 [INF] >>> REQUEST: GET /partner-company/a4757db0-0924-4fc5-9a3d-c1b91b12ad43.png | Client: ::1
+2025-12-19 10:37:21.797 [INF] >>> REQUEST: GET /partner-company/c043133c-e5f7-42ef-b447-3064067c94ba.png | Client: ::1
+2025-12-19 10:37:21.798 [INF] >>> REQUEST: GET /partner-company/fa519066-13a6-45a3-92ae-6c655b831dc7.png | Client: ::1
+2025-12-19 10:37:21.800 [INF] >>> REQUEST: GET /partner-company/45bc65b7-beb7-4a65-a686-416e565a0180.png | Client: ::1
+2025-12-19 10:37:21.800 [INF] HTTP GET /partner-company/7421d47b-9208-4b0a-a091-4de00d2d406c.png responded 304 in 0.7589 ms
+2025-12-19 10:37:21.801 [INF] >>> REQUEST: GET /partner-company/98b056af-2c3a-4f11-8aac-fa46f1677ded.png | Client: ::1
+2025-12-19 10:37:21.802 [INF] HTTP GET /partner-company/e8142962-67a5-4281-9554-2498616a0749.png responded 304 in 0.6951 ms
+2025-12-19 10:37:21.811 [INF] HTTP GET /partner-company/a4757db0-0924-4fc5-9a3d-c1b91b12ad43.png responded 304 in 1.0159 ms
+2025-12-19 10:37:21.813 [INF] HTTP GET /partner-company/c043133c-e5f7-42ef-b447-3064067c94ba.png responded 304 in 0.2787 ms
+2025-12-19 10:37:21.814 [INF] HTTP GET /partner-company/fa519066-13a6-45a3-92ae-6c655b831dc7.png responded 304 in 0.2359 ms
+2025-12-19 10:37:21.816 [INF] HTTP GET /partner-company/45bc65b7-beb7-4a65-a686-416e565a0180.png responded 304 in 0.2249 ms
+2025-12-19 10:37:21.820 [INF] >>> REQUEST: GET /images/footerlogo.png | Client: ::1
+2025-12-19 10:37:21.825 [INF] <<< RESPONSE: GET /partner-company/7421d47b-9208-4b0a-a091-4de00d2d406c.png | Status: 304 | 30ms | Client: ::1
+2025-12-19 10:37:21.829 [INF] HTTP GET /partner-company/98b056af-2c3a-4f11-8aac-fa46f1677ded.png responded 304 in 0.3256 ms
+2025-12-19 10:37:21.840 [INF] <<< RESPONSE: GET /partner-company/e8142962-67a5-4281-9554-2498616a0749.png | Status: 304 | 44ms | Client: ::1
+2025-12-19 10:37:21.849 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-19 10:37:21.851 [INF] <<< RESPONSE: GET /partner-company/a4757db0-0924-4fc5-9a3d-c1b91b12ad43.png | Status: 304 | 54ms | Client: ::1
+2025-12-19 10:37:21.859 [INF] <<< RESPONSE: GET /partner-company/c043133c-e5f7-42ef-b447-3064067c94ba.png | Status: 304 | 62ms | Client: ::1
+2025-12-19 10:37:21.863 [INF] <<< RESPONSE: GET /partner-company/fa519066-13a6-45a3-92ae-6c655b831dc7.png | Status: 304 | 64ms | Client: ::1
+2025-12-19 10:37:21.871 [INF] <<< RESPONSE: GET /partner-company/45bc65b7-beb7-4a65-a686-416e565a0180.png | Status: 304 | 70ms | Client: ::1
+2025-12-19 10:37:21.874 [INF] HTTP GET /images/footerlogo.png responded 304 in 0.2190 ms
+2025-12-19 10:37:21.883 [INF] <<< RESPONSE: GET /partner-company/98b056af-2c3a-4f11-8aac-fa46f1677ded.png | Status: 304 | 81ms | Client: ::1
+2025-12-19 10:37:21.886 [INF] >>> REQUEST: GET /images/hero-bg.png | Client: ::1
+2025-12-19 10:37:21.893 [INF] HTTP GET /js/site.js responded 304 in 0.4116 ms
+2025-12-19 10:37:21.932 [INF] <<< RESPONSE: GET /images/footerlogo.png | Status: 304 | 111ms | Client: ::1
+2025-12-19 10:37:21.938 [INF] HTTP GET /images/hero-bg.png responded 304 in 0.4574 ms
+2025-12-19 10:37:21.947 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 98ms | Client: ::1
+2025-12-19 10:37:21.965 [INF] <<< RESPONSE: GET /images/hero-bg.png | Status: 304 | 78ms | Client: ::1
+2025-12-19 10:47:23.409 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 10:47:23.452 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 10:47:25.168 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 10:47:25.230 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 10:47:25.498 [INF] <<< RESPONSE: GET / | Status: 200 | 267ms | Client: ::1
+2025-12-19 10:47:25.506 [INF] HTTP GET / responded 200 in 328.3816 ms
+2025-12-19 10:47:25.522 [INF] <<< RESPONSE: GET / | Status: 200 | 360ms | Client: ::1
+2025-12-19 10:47:36.097 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-19 10:47:36.108 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-19 10:47:36.188 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 80ms | Client: ::1
+2025-12-19 10:47:36.191 [INF] HTTP GET /Auth/Register responded 200 in 89.4357 ms
+2025-12-19 10:47:36.196 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 99ms | Client: ::1
+2025-12-19 10:47:36.202 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-19 10:47:36.209 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-19 10:47:36.228 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 19ms | Client: ::1
+2025-12-19 10:47:36.231 [INF] HTTP GET /Auth/Register responded 200 in 26.5975 ms
+2025-12-19 10:47:36.238 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 35ms | Client: ::1
+2025-12-19 10:47:36.275 [INF] >>> REQUEST: GET /images/authbg.jpg | Client: ::1
+2025-12-19 10:47:36.279 [INF] HTTP GET /images/authbg.jpg responded 304 in 2.3037 ms
+2025-12-19 10:47:36.285 [INF] <<< RESPONSE: GET /images/authbg.jpg | Status: 304 | 10ms | Client: ::1
+2025-12-19 10:47:38.331 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-19 10:47:38.333 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-19 10:47:38.342 [INF] Login page visited.
+2025-12-19 10:47:38.362 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 28ms | Client: ::1
+2025-12-19 10:47:38.365 [INF] HTTP GET /Auth/Login responded 200 in 31.3154 ms
+2025-12-19 10:47:38.371 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 39ms | Client: ::1
+2025-12-19 10:47:38.372 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-19 10:47:38.375 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-19 10:47:38.377 [INF] Login page visited.
+2025-12-19 10:47:38.384 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 9ms | Client: ::1
+2025-12-19 10:47:38.387 [INF] HTTP GET /Auth/Login responded 200 in 12.6320 ms
+2025-12-19 10:47:38.392 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 19ms | Client: ::1
+2025-12-19 10:47:49.474 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-19 10:47:49.477 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-19 10:47:49.736 [INF] Admin Login Successful email: admin@giveaid.com
+2025-12-19 10:47:49.742 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 265ms | Client: ::1
+2025-12-19 10:47:49.744 [INF] HTTP POST /Auth/Login responded 302 in 268.1307 ms
+2025-12-19 10:47:49.749 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 274ms | Client: ::1
+2025-12-19 10:47:49.756 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-19 10:47:49.764 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-19 10:47:49.953 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 189ms | Client: ::1
+2025-12-19 10:47:49.956 [INF] HTTP GET /Admin/Dashboard responded 200 in 197.0646 ms
+2025-12-19 10:47:49.962 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 205ms | Client: ::1
+2025-12-19 10:47:49.977 [INF] >>> REQUEST: GET /css/dashboard.css | Client: ::1
+2025-12-19 10:47:49.978 [INF] >>> REQUEST: GET /GiveAid.Web.styles.css | Client: ::1
+2025-12-19 10:47:49.979 [INF] HTTP GET /css/dashboard.css responded 304 in 0.4850 ms
+2025-12-19 10:47:49.981 [INF] HTTP GET /GiveAid.Web.styles.css responded 304 in 0.2967 ms
+2025-12-19 10:47:49.985 [INF] <<< RESPONSE: GET /css/dashboard.css | Status: 304 | 7ms | Client: ::1
+2025-12-19 10:47:49.990 [INF] <<< RESPONSE: GET /GiveAid.Web.styles.css | Status: 304 | 11ms | Client: ::1
+2025-12-19 10:47:53.052 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:47:53.064 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:47:53.145 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 81ms | Client: ::1
+2025-12-19 10:47:53.147 [INF] HTTP GET /Admin/Donation responded 200 in 93.0706 ms
+2025-12-19 10:47:53.153 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 100ms | Client: ::1
+2025-12-19 10:47:58.607 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:47:58.619 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:47:58.653 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 33ms | Client: ::1
+2025-12-19 10:47:58.655 [INF] HTTP GET /Admin/Donation responded 200 in 46.2773 ms
+2025-12-19 10:47:58.660 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 53ms | Client: ::1
+2025-12-19 10:48:05.285 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:48:05.293 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:48:05.306 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 13ms | Client: ::1
+2025-12-19 10:48:05.310 [INF] HTTP GET /Admin/Donation responded 200 in 22.7785 ms
+2025-12-19 10:48:05.317 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 31ms | Client: ::1
+2025-12-19 10:48:06.182 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:48:06.185 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:48:06.205 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 19ms | Client: ::1
+2025-12-19 10:48:06.207 [INF] HTTP GET /Admin/Donation responded 200 in 23.2473 ms
+2025-12-19 10:48:06.216 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 33ms | Client: ::1
+2025-12-19 10:48:10.978 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:48:10.983 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:48:11.004 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 20ms | Client: ::1
+2025-12-19 10:48:11.006 [INF] HTTP GET /Admin/Donation responded 200 in 25.7655 ms
+2025-12-19 10:48:11.013 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 34ms | Client: ::1
+2025-12-19 10:48:20.870 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:48:20.874 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:48:20.886 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 12ms | Client: ::1
+2025-12-19 10:48:20.888 [INF] HTTP GET /Admin/Donation responded 200 in 15.6028 ms
+2025-12-19 10:48:20.892 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 21ms | Client: ::1
+2025-12-19 10:48:25.956 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:48:25.960 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:48:25.969 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 9ms | Client: ::1
+2025-12-19 10:48:25.971 [INF] HTTP GET /Admin/Donation responded 200 in 12.4698 ms
+2025-12-19 10:48:25.982 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 26ms | Client: ::1
+2025-12-19 10:49:33.493 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:49:33.497 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:49:33.529 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 32ms | Client: ::1
+2025-12-19 10:49:33.532 [INF] HTTP GET /Admin/Donation responded 200 in 36.3503 ms
+2025-12-19 10:49:33.538 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 44ms | Client: ::1
+2025-12-19 10:49:38.956 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 10:49:39.006 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 10:49:40.645 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:49:40.695 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:49:40.982 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 286ms | Client: ::1
+2025-12-19 10:49:40.988 [INF] HTTP GET /Admin/Donation responded 200 in 334.0032 ms
+2025-12-19 10:49:41.000 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 362ms | Client: ::1
+2025-12-19 10:49:45.547 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:49:45.559 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:49:45.599 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 39ms | Client: ::1
+2025-12-19 10:49:45.601 [INF] HTTP GET /Admin/Donation responded 200 in 51.5009 ms
+2025-12-19 10:49:45.608 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 60ms | Client: ::1
+2025-12-19 10:49:53.963 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:49:53.983 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:49:54.014 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 30ms | Client: ::1
+2025-12-19 10:49:54.017 [INF] HTTP GET /Admin/Donation responded 200 in 50.5402 ms
+2025-12-19 10:49:54.022 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 59ms | Client: ::1
+2025-12-19 10:49:56.048 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:49:56.053 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:49:56.060 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 6ms | Client: ::1
+2025-12-19 10:49:56.062 [INF] HTTP GET /Admin/Donation responded 200 in 10.7195 ms
+2025-12-19 10:49:56.067 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 19ms | Client: ::1
+2025-12-19 10:49:59.541 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:49:59.546 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:49:59.558 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 11ms | Client: ::1
+2025-12-19 10:49:59.560 [INF] HTTP GET /Admin/Donation responded 200 in 15.9266 ms
+2025-12-19 10:49:59.566 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 24ms | Client: ::1
+2025-12-19 10:50:10.266 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:50:10.272 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:50:10.282 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 10ms | Client: ::1
+2025-12-19 10:50:10.284 [INF] HTTP GET /Admin/Donation responded 200 in 15.3634 ms
+2025-12-19 10:50:10.294 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 28ms | Client: ::1
+2025-12-19 10:50:14.647 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:50:14.652 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:50:14.667 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 15ms | Client: ::1
+2025-12-19 10:50:14.670 [INF] HTTP GET /Admin/Donation responded 200 in 19.9194 ms
+2025-12-19 10:50:14.677 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 30ms | Client: ::1
+2025-12-19 10:51:38.019 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:51:38.023 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:51:38.031 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 8ms | Client: ::1
+2025-12-19 10:51:38.035 [INF] HTTP GET /Admin/Donation responded 200 in 13.1584 ms
+2025-12-19 10:51:38.044 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 25ms | Client: ::1
+2025-12-19 10:52:15.388 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:52:15.394 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 10:52:15.409 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 14ms | Client: ::1
+2025-12-19 10:52:15.413 [INF] HTTP GET /Admin/Donation responded 200 in 21.5770 ms
+2025-12-19 10:52:15.418 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 29ms | Client: ::1
+2025-12-19 11:13:20.471 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 11:13:20.561 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 11:13:22.926 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 11:13:23.032 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 11:13:23.639 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 607ms | Client: ::1
+2025-12-19 11:13:23.652 [INF] HTTP GET /Admin/Donation responded 200 in 708.7125 ms
+2025-12-19 11:13:23.672 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 762ms | Client: ::1
+2025-12-19 11:14:22.144 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 11:14:22.253 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 11:14:24.459 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 11:14:24.566 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 11:14:25.173 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 606ms | Client: ::1
+2025-12-19 11:14:25.185 [INF] HTTP GET /Admin/Donation responded 200 in 708.9320 ms
+2025-12-19 11:14:25.209 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 765ms | Client: ::1
+2025-12-19 11:14:42.310 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 11:14:42.401 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 11:14:44.872 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 11:14:44.978 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 11:14:45.561 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 583ms | Client: ::1
+2025-12-19 11:14:45.570 [INF] HTTP GET /Admin/Donation responded 200 in 683.9348 ms
+2025-12-19 11:14:45.587 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 732ms | Client: ::1
+2025-12-19 11:14:50.992 [INF] >>> REQUEST: GET /Admin/Ngo | Client: ::1
+2025-12-19 11:14:51.016 [INF] >>> REQUEST: GET /Admin/Ngo | Client: ::1
+2025-12-19 11:14:51.131 [INF] <<< RESPONSE: GET /Admin/Ngo | Status: 200 | 114ms | Client: ::1
+2025-12-19 11:14:51.137 [INF] HTTP GET /Admin/Ngo responded 200 in 138.9038 ms
+2025-12-19 11:14:51.146 [INF] <<< RESPONSE: GET /Admin/Ngo | Status: 200 | 154ms | Client: ::1
+2025-12-19 11:14:51.169 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:14:51.175 [INF] >>> REQUEST: GET /ngo-images/bf1fa13f-7d35-41b0-a769-53149564e1be.jpg | Client: ::1
+2025-12-19 11:14:51.181 [INF] >>> REQUEST: GET /ngo-images/2f3ceae2-229e-49e5-b834-e9232086fc9c.png | Client: ::1
+2025-12-19 11:14:51.181 [INF] >>> REQUEST: GET /ngo-images/0e17abaa-4f4b-4df0-8b20-c5cb1a8b2ddb.png | Client: ::1
+2025-12-19 11:14:51.182 [INF] >>> REQUEST: GET /ngo-images/c61e286d-b169-4ee6-b17d-4a6f36962d96.png | Client: ::1
+2025-12-19 11:14:51.182 [INF] >>> REQUEST: GET /ngo-images/6511fff4-c73c-4f71-8510-81cb592d85da.png | Client: ::1
+2025-12-19 11:14:51.183 [INF] >>> REQUEST: GET /ngo-images/a2b9e147-fa42-4f92-a58e-36752e0058f8.png | Client: ::1
+2025-12-19 11:14:51.183 [INF] >>> REQUEST: GET /ngo-images/768addbd-3904-46b2-aab4-613c1e7b1f09.png | Client: ::1
+2025-12-19 11:14:51.191 [INF] HTTP GET /ngo-images/bf1fa13f-7d35-41b0-a769-53149564e1be.jpg responded 304 in 6.5775 ms
+2025-12-19 11:14:51.191 [INF] HTTP GET /ngo-images/2f3ceae2-229e-49e5-b834-e9232086fc9c.png responded 304 in 3.8313 ms
+2025-12-19 11:14:51.191 [INF] HTTP GET /ngo-images/0e17abaa-4f4b-4df0-8b20-c5cb1a8b2ddb.png responded 304 in 0.5285 ms
+2025-12-19 11:14:51.195 [INF] HTTP GET /ngo-images/c61e286d-b169-4ee6-b17d-4a6f36962d96.png responded 304 in 0.3326 ms
+2025-12-19 11:14:51.198 [INF] HTTP GET /ngo-images/6511fff4-c73c-4f71-8510-81cb592d85da.png responded 304 in 0.2793 ms
+2025-12-19 11:14:51.202 [INF] HTTP GET /ngo-images/a2b9e147-fa42-4f92-a58e-36752e0058f8.png responded 304 in 0.2990 ms
+2025-12-19 11:14:51.205 [INF] HTTP GET /ngo-images/768addbd-3904-46b2-aab4-613c1e7b1f09.png responded 304 in 0.5292 ms
+2025-12-19 11:14:51.215 [INF] <<< RESPONSE: GET /ngo-images/bf1fa13f-7d35-41b0-a769-53149564e1be.jpg | Status: 304 | 39ms | Client: ::1
+2025-12-19 11:14:51.220 [INF] <<< RESPONSE: GET /ngo-images/2f3ceae2-229e-49e5-b834-e9232086fc9c.png | Status: 304 | 39ms | Client: ::1
+2025-12-19 11:14:51.228 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:14:51.228 [INF] <<< RESPONSE: GET /ngo-images/0e17abaa-4f4b-4df0-8b20-c5cb1a8b2ddb.png | Status: 304 | 47ms | Client: ::1
+2025-12-19 11:14:51.235 [INF] <<< RESPONSE: GET /ngo-images/c61e286d-b169-4ee6-b17d-4a6f36962d96.png | Status: 304 | 53ms | Client: ::1
+2025-12-19 11:14:51.245 [INF] <<< RESPONSE: GET /ngo-images/6511fff4-c73c-4f71-8510-81cb592d85da.png | Status: 304 | 62ms | Client: ::1
+2025-12-19 11:14:51.255 [INF] <<< RESPONSE: GET /ngo-images/a2b9e147-fa42-4f92-a58e-36752e0058f8.png | Status: 304 | 72ms | Client: ::1
+2025-12-19 11:14:51.266 [INF] <<< RESPONSE: GET /ngo-images/768addbd-3904-46b2-aab4-613c1e7b1f09.png | Status: 304 | 82ms | Client: ::1
+2025-12-19 11:14:51.277 [INF] >>> REQUEST: GET /ngo-images/c2b36084-1ad2-4808-a6be-14b395f984f7.png | Client: ::1
+2025-12-19 11:14:51.285 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 56ms | Client: ::1
+2025-12-19 11:14:51.322 [INF] HTTP GET /ngo-images/c2b36084-1ad2-4808-a6be-14b395f984f7.png responded 304 in 0.3811 ms
+2025-12-19 11:14:51.334 [INF] HTTP GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif responded 404 in 160.5013 ms
+2025-12-19 11:14:51.351 [INF] <<< RESPONSE: GET /ngo-images/c2b36084-1ad2-4808-a6be-14b395f984f7.png | Status: 304 | 73ms | Client: ::1
+2025-12-19 11:14:51.366 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 196ms | Client: ::1
+2025-12-19 11:14:53.371 [INF] >>> REQUEST: GET /Admin/Ngo/Create | Client: ::1
+2025-12-19 11:14:53.384 [INF] >>> REQUEST: GET /Admin/Ngo/Create | Client: ::1
+2025-12-19 11:14:53.481 [INF] <<< RESPONSE: GET /Admin/Ngo/Create | Status: 200 | 97ms | Client: ::1
+2025-12-19 11:14:53.487 [INF] HTTP GET /Admin/Ngo/Create responded 200 in 109.8927 ms
+2025-12-19 11:14:53.498 [INF] <<< RESPONSE: GET /Admin/Ngo/Create | Status: 200 | 127ms | Client: ::1
+2025-12-19 11:15:05.283 [INF] >>> REQUEST: POST /Admin/Ngo/Create | Client: ::1
+2025-12-19 11:15:05.304 [INF] >>> REQUEST: POST /Admin/Ngo/Create | Client: ::1
+2025-12-19 11:15:06.094 [INF] <<< RESPONSE: POST /Admin/Ngo/Create | Status: 302 | 789ms | Client: ::1
+2025-12-19 11:15:06.099 [INF] HTTP POST /Admin/Ngo/Create responded 302 in 806.4229 ms
+2025-12-19 11:15:06.110 [INF] <<< RESPONSE: POST /Admin/Ngo/Create | Status: 302 | 826ms | Client: ::1
+2025-12-19 11:15:06.123 [INF] >>> REQUEST: GET /Admin/Ngo | Client: ::1
+2025-12-19 11:15:06.129 [INF] >>> REQUEST: GET /Admin/Ngo | Client: ::1
+2025-12-19 11:15:06.147 [INF] <<< RESPONSE: GET /Admin/Ngo | Status: 200 | 17ms | Client: ::1
+2025-12-19 11:15:06.152 [INF] HTTP GET /Admin/Ngo responded 200 in 24.7740 ms
+2025-12-19 11:15:06.167 [INF] <<< RESPONSE: GET /Admin/Ngo | Status: 200 | 43ms | Client: ::1
+2025-12-19 11:15:06.211 [INF] >>> REQUEST: GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg | Client: ::1
+2025-12-19 11:15:06.211 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:15:06.222 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:15:06.239 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 17ms | Client: ::1
+2025-12-19 11:15:06.242 [INF] HTTP GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif responded 404 in 24.7210 ms
+2025-12-19 11:15:06.374 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 163ms | Client: ::1
+2025-12-19 11:15:06.488 [INF] HTTP GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg responded 200 in 273.8476 ms
+2025-12-19 11:15:06.496 [INF] <<< RESPONSE: GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg | Status: 200 | 285ms | Client: ::1
+2025-12-19 11:15:39.430 [INF] >>> REQUEST: GET /Admin/Ngo/Delete/15 | Client: ::1
+2025-12-19 11:15:39.439 [INF] >>> REQUEST: GET /Admin/Ngo/Delete/15 | Client: ::1
+2025-12-19 11:15:39.514 [INF] <<< RESPONSE: GET /Admin/Ngo/Delete/15 | Status: 200 | 75ms | Client: ::1
+2025-12-19 11:15:39.518 [INF] HTTP GET /Admin/Ngo/Delete/15 responded 200 in 81.3321 ms
+2025-12-19 11:15:39.529 [INF] <<< RESPONSE: GET /Admin/Ngo/Delete/15 | Status: 200 | 99ms | Client: ::1
+2025-12-19 11:15:40.763 [INF] >>> REQUEST: POST /Admin/Ngo/DeleteConfirmed | Client: ::1
+2025-12-19 11:15:40.768 [INF] >>> REQUEST: POST /Admin/Ngo/DeleteConfirmed | Client: ::1
+2025-12-19 11:15:40.773 [INF] <<< RESPONSE: POST /Admin/Ngo/DeleteConfirmed | Status: 404 | 5ms | Client: ::1
+2025-12-19 11:15:40.778 [INF] HTTP POST /Admin/Ngo/DeleteConfirmed responded 404 in 11.4523 ms
+2025-12-19 11:15:40.791 [INF] <<< RESPONSE: POST /Admin/Ngo/DeleteConfirmed | Status: 404 | 27ms | Client: ::1
+2025-12-19 11:15:42.620 [INF] >>> REQUEST: GET /Admin/Ngo/Delete/15 | Client: ::1
+2025-12-19 11:15:42.628 [INF] >>> REQUEST: GET /Admin/Ngo/Delete/15 | Client: ::1
+2025-12-19 11:15:42.645 [INF] <<< RESPONSE: GET /Admin/Ngo/Delete/15 | Status: 200 | 17ms | Client: ::1
+2025-12-19 11:15:42.648 [INF] HTTP GET /Admin/Ngo/Delete/15 responded 200 in 23.3957 ms
+2025-12-19 11:15:42.659 [INF] <<< RESPONSE: GET /Admin/Ngo/Delete/15 | Status: 200 | 38ms | Client: ::1
+2025-12-19 11:15:43.797 [INF] >>> REQUEST: GET /Admin/Ngo | Client: ::1
+2025-12-19 11:15:43.805 [INF] >>> REQUEST: GET /Admin/Ngo | Client: ::1
+2025-12-19 11:15:43.825 [INF] <<< RESPONSE: GET /Admin/Ngo | Status: 200 | 20ms | Client: ::1
+2025-12-19 11:15:43.830 [INF] HTTP GET /Admin/Ngo responded 200 in 28.3430 ms
+2025-12-19 11:15:43.841 [INF] <<< RESPONSE: GET /Admin/Ngo | Status: 200 | 43ms | Client: ::1
+2025-12-19 11:15:43.879 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:15:43.886 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:15:43.889 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 3ms | Client: ::1
+2025-12-19 11:15:43.892 [INF] HTTP GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif responded 404 in 9.2022 ms
+2025-12-19 11:15:43.897 [INF] >>> REQUEST: GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg | Client: ::1
+2025-12-19 11:15:43.903 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 24ms | Client: ::1
+2025-12-19 11:15:43.907 [INF] HTTP GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg responded 304 in 1.4199 ms
+2025-12-19 11:15:43.915 [INF] <<< RESPONSE: GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg | Status: 304 | 18ms | Client: ::1
+2025-12-19 11:16:23.067 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 11:16:23.148 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 11:16:25.858 [INF] >>> REQUEST: GET /Admin/Ngo | Client: ::1
+2025-12-19 11:16:25.983 [INF] >>> REQUEST: GET /Admin/Ngo | Client: ::1
+2025-12-19 11:16:26.401 [INF] <<< RESPONSE: GET /Admin/Ngo | Status: 200 | 418ms | Client: ::1
+2025-12-19 11:16:26.414 [INF] HTTP GET /Admin/Ngo responded 200 in 537.0396 ms
+2025-12-19 11:16:26.426 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:16:26.430 [INF] >>> REQUEST: GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg | Client: ::1
+2025-12-19 11:16:26.435 [INF] <<< RESPONSE: GET /Admin/Ngo | Status: 200 | 601ms | Client: ::1
+2025-12-19 11:16:26.456 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:16:26.460 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 3ms | Client: ::1
+2025-12-19 11:16:26.463 [INF] HTTP GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg responded 304 in 26.1189 ms
+2025-12-19 11:16:26.465 [INF] HTTP GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif responded 404 in 29.8476 ms
+2025-12-19 11:16:26.473 [INF] <<< RESPONSE: GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg | Status: 304 | 43ms | Client: ::1
+2025-12-19 11:16:26.481 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 55ms | Client: ::1
+2025-12-19 11:16:40.122 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 11:16:40.218 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 11:16:42.673 [INF] >>> REQUEST: GET /Admin/Ngo | Client: ::1
+2025-12-19 11:16:42.774 [INF] >>> REQUEST: GET /Admin/Ngo | Client: ::1
+2025-12-19 11:16:43.148 [INF] <<< RESPONSE: GET /Admin/Ngo | Status: 200 | 374ms | Client: ::1
+2025-12-19 11:16:43.159 [INF] HTTP GET /Admin/Ngo responded 200 in 470.5620 ms
+2025-12-19 11:16:43.178 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:16:43.178 [INF] >>> REQUEST: GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg | Client: ::1
+2025-12-19 11:16:43.181 [INF] <<< RESPONSE: GET /Admin/Ngo | Status: 200 | 522ms | Client: ::1
+2025-12-19 11:16:43.195 [INF] HTTP GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg responded 304 in 8.1573 ms
+2025-12-19 11:16:43.205 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:16:43.210 [INF] <<< RESPONSE: GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg | Status: 304 | 32ms | Client: ::1
+2025-12-19 11:16:43.214 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 8ms | Client: ::1
+2025-12-19 11:16:43.221 [INF] HTTP GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif responded 404 in 37.8731 ms
+2025-12-19 11:16:43.229 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 51ms | Client: ::1
+2025-12-19 11:18:09.342 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 11:18:09.445 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 11:18:11.984 [INF] >>> REQUEST: GET /Admin/Ngo | Client: ::1
+2025-12-19 11:18:12.386 [INF] >>> REQUEST: GET /Admin/Ngo | Client: ::1
+2025-12-19 11:18:12.646 [INF] <<< RESPONSE: GET /Admin/Ngo | Status: 200 | 260ms | Client: ::1
+2025-12-19 11:18:12.657 [INF] HTTP GET /Admin/Ngo responded 200 in 658.2787 ms
+2025-12-19 11:18:12.669 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:18:12.669 [INF] >>> REQUEST: GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg | Client: ::1
+2025-12-19 11:18:12.680 [INF] <<< RESPONSE: GET /Admin/Ngo | Status: 200 | 710ms | Client: ::1
+2025-12-19 11:18:12.707 [INF] HTTP GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg responded 304 in 23.5556 ms
+2025-12-19 11:18:12.714 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:18:12.718 [INF] <<< RESPONSE: GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg | Status: 304 | 48ms | Client: ::1
+2025-12-19 11:18:12.722 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 8ms | Client: ::1
+2025-12-19 11:18:12.728 [INF] HTTP GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif responded 404 in 46.7616 ms
+2025-12-19 11:18:12.736 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 66ms | Client: ::1
+2025-12-19 11:18:15.419 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 11:18:15.476 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 11:18:15.810 [INF] <<< RESPONSE: GET / | Status: 200 | 334ms | Client: ::1
+2025-12-19 11:18:15.815 [INF] HTTP GET / responded 200 in 391.2237 ms
+2025-12-19 11:18:15.826 [INF] <<< RESPONSE: GET / | Status: 200 | 407ms | Client: ::1
+2025-12-19 11:18:53.522 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 11:18:53.532 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 11:18:53.560 [INF] <<< RESPONSE: GET / | Status: 200 | 28ms | Client: ::1
+2025-12-19 11:18:53.565 [INF] HTTP GET / responded 200 in 36.3013 ms
+2025-12-19 11:18:53.576 [INF] <<< RESPONSE: GET / | Status: 200 | 54ms | Client: ::1
+2025-12-19 11:25:03.248 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 11:25:03.319 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 11:25:05.653 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 11:25:05.742 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 11:25:06.310 [INF] <<< RESPONSE: GET / | Status: 200 | 568ms | Client: ::1
+2025-12-19 11:25:06.322 [INF] HTTP GET / responded 200 in 653.1687 ms
+2025-12-19 11:25:06.339 [INF] <<< RESPONSE: GET / | Status: 200 | 700ms | Client: ::1
+2025-12-19 11:25:06.376 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:25:06.393 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:25:06.398 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 4ms | Client: ::1
+2025-12-19 11:25:06.402 [INF] HTTP GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif responded 404 in 22.0567 ms
+2025-12-19 11:25:06.409 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 33ms | Client: ::1
+2025-12-19 11:38:04.658 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 11:38:04.719 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 11:38:04.809 [INF] <<< RESPONSE: GET / | Status: 200 | 89ms | Client: ::1
+2025-12-19 11:38:04.815 [INF] HTTP GET / responded 200 in 149.8501 ms
+2025-12-19 11:38:04.825 [INF] <<< RESPONSE: GET / | Status: 200 | 166ms | Client: ::1
+2025-12-19 11:38:04.849 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:38:04.861 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:38:04.870 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 9ms | Client: ::1
+2025-12-19 11:38:04.874 [INF] HTTP GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif responded 404 in 20.9347 ms
+2025-12-19 11:38:04.883 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 33ms | Client: ::1
+2025-12-19 11:41:30.395 [INF] >>> REQUEST: GET /Admin/Ngo | Client: ::1
+2025-12-19 11:41:30.420 [INF] >>> REQUEST: GET /Admin/Ngo | Client: ::1
+2025-12-19 11:41:30.574 [INF] <<< RESPONSE: GET /Admin/Ngo | Status: 200 | 153ms | Client: ::1
+2025-12-19 11:41:30.579 [INF] HTTP GET /Admin/Ngo responded 200 in 177.4171 ms
+2025-12-19 11:41:30.588 [INF] <<< RESPONSE: GET /Admin/Ngo | Status: 200 | 193ms | Client: ::1
+2025-12-19 11:41:30.618 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:41:30.619 [INF] >>> REQUEST: GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg | Client: ::1
+2025-12-19 11:41:30.626 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:41:30.632 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 5ms | Client: ::1
+2025-12-19 11:41:30.634 [INF] HTTP GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg responded 304 in 7.1814 ms
+2025-12-19 11:41:30.637 [INF] HTTP GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif responded 404 in 12.5380 ms
+2025-12-19 11:41:30.645 [INF] <<< RESPONSE: GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg | Status: 304 | 25ms | Client: ::1
+2025-12-19 11:41:30.654 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 36ms | Client: ::1
+2025-12-19 11:41:35.093 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 11:41:35.122 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 11:41:35.394 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 271ms | Client: ::1
+2025-12-19 11:41:35.399 [INF] HTTP GET /Admin/Donation responded 200 in 297.2494 ms
+2025-12-19 11:41:35.410 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 316ms | Client: ::1
+2025-12-19 11:41:41.083 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 11:41:41.092 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 11:41:41.151 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 59ms | Client: ::1
+2025-12-19 11:41:41.157 [INF] HTTP GET /Admin/Donation responded 200 in 70.2037 ms
+2025-12-19 11:41:41.166 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 83ms | Client: ::1
+2025-12-19 11:47:29.205 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 11:47:29.303 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 11:47:32.113 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 11:47:32.215 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 11:47:32.805 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 590ms | Client: ::1
+2025-12-19 11:47:32.818 [INF] HTTP GET /Admin/Donation responded 200 in 688.9204 ms
+2025-12-19 11:47:32.841 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 742ms | Client: ::1
+2025-12-19 11:47:56.790 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 11:47:56.812 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 11:47:57.337 [INF] <<< RESPONSE: GET / | Status: 200 | 525ms | Client: ::1
+2025-12-19 11:47:57.342 [INF] HTTP GET / responded 200 in 544.0434 ms
+2025-12-19 11:47:57.350 [INF] <<< RESPONSE: GET / | Status: 200 | 560ms | Client: ::1
+2025-12-19 11:47:57.367 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:47:57.406 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:47:57.411 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 5ms | Client: ::1
+2025-12-19 11:47:57.415 [INF] HTTP GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif responded 404 in 43.6439 ms
+2025-12-19 11:47:57.423 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 55ms | Client: ::1
+2025-12-19 11:52:18.103 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 11:52:18.379 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 11:52:25.325 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 11:52:27.401 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 11:52:28.447 [INF] <<< RESPONSE: GET / | Status: 200 | 1045ms | Client: ::1
+2025-12-19 11:52:28.476 [INF] HTTP GET / responded 200 in 3095.4451 ms
+2025-12-19 11:52:28.485 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:52:28.515 [INF] <<< RESPONSE: GET / | Status: 200 | 3276ms | Client: ::1
+2025-12-19 11:52:28.528 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:52:28.531 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 3ms | Client: ::1
+2025-12-19 11:52:28.535 [INF] HTTP GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif responded 404 in 19.6598 ms
+2025-12-19 11:52:28.552 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 67ms | Client: ::1
+2025-12-19 11:59:40.379 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 11:59:40.465 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 11:59:42.762 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 11:59:42.858 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 11:59:43.442 [INF] <<< RESPONSE: GET / | Status: 200 | 584ms | Client: ::1
+2025-12-19 11:59:43.455 [INF] HTTP GET / responded 200 in 678.1545 ms
+2025-12-19 11:59:43.464 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:59:43.476 [INF] <<< RESPONSE: GET / | Status: 200 | 729ms | Client: ::1
+2025-12-19 11:59:43.488 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:59:43.491 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 2ms | Client: ::1
+2025-12-19 11:59:43.494 [INF] HTTP GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif responded 404 in 16.5797 ms
+2025-12-19 11:59:43.501 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 37ms | Client: ::1
+2025-12-19 11:59:52.195 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-19 11:59:52.250 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-19 11:59:52.721 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 470ms | Client: ::1
+2025-12-19 11:59:52.726 [INF] HTTP GET /Admin/Dashboard responded 200 in 525.9353 ms
+2025-12-19 11:59:52.734 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 539ms | Client: ::1
+2025-12-19 11:59:54.515 [INF] >>> REQUEST: GET /Admin/Ngo | Client: ::1
+2025-12-19 11:59:54.530 [INF] >>> REQUEST: GET /Admin/Ngo | Client: ::1
+2025-12-19 11:59:54.592 [INF] <<< RESPONSE: GET /Admin/Ngo | Status: 200 | 62ms | Client: ::1
+2025-12-19 11:59:54.598 [INF] HTTP GET /Admin/Ngo responded 200 in 77.6854 ms
+2025-12-19 11:59:54.608 [INF] <<< RESPONSE: GET /Admin/Ngo | Status: 200 | 93ms | Client: ::1
+2025-12-19 11:59:54.634 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:59:54.641 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 11:59:54.644 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 3ms | Client: ::1
+2025-12-19 11:59:54.648 [INF] HTTP GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif responded 404 in 9.1910 ms
+2025-12-19 11:59:54.649 [INF] >>> REQUEST: GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg | Client: ::1
+2025-12-19 11:59:54.656 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 21ms | Client: ::1
+2025-12-19 11:59:54.666 [INF] HTTP GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg responded 304 in 6.0646 ms
+2025-12-19 11:59:54.675 [INF] <<< RESPONSE: GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg | Status: 304 | 25ms | Client: ::1
+2025-12-19 11:59:55.359 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 11:59:55.367 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 11:59:55.626 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 259ms | Client: ::1
+2025-12-19 11:59:55.631 [INF] HTTP GET /Admin/Donation responded 200 in 267.8649 ms
+2025-12-19 11:59:55.642 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 282ms | Client: ::1
+2025-12-19 11:59:58.574 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 11:59:58.582 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 11:59:58.637 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 55ms | Client: ::1
+2025-12-19 11:59:58.638 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 11:59:58.643 [INF] HTTP GET /Admin/Donation/Index responded 200 in 63.9092 ms
+2025-12-19 11:59:58.648 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 11:59:58.658 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 83ms | Client: ::1
+2025-12-19 11:59:58.675 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 26ms | Client: ::1
+2025-12-19 11:59:58.679 [INF] HTTP GET /Admin/Donation/Index responded 200 in 31.5308 ms
+2025-12-19 11:59:58.689 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 51ms | Client: ::1
+2025-12-19 12:00:03.726 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:03.737 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:03.774 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 37ms | Client: ::1
+2025-12-19 12:00:03.779 [INF] HTTP GET /Admin/Donation/Index responded 200 in 44.0192 ms
+2025-12-19 12:00:03.790 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 63ms | Client: ::1
+2025-12-19 12:00:04.223 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:04.230 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:04.259 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 28ms | Client: ::1
+2025-12-19 12:00:04.263 [INF] HTTP GET /Admin/Donation/Index responded 200 in 35.2207 ms
+2025-12-19 12:00:04.265 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:04.275 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 52ms | Client: ::1
+2025-12-19 12:00:04.280 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:04.309 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:04.315 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 34ms | Client: ::1
+2025-12-19 12:00:04.315 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:04.320 [INF] HTTP GET /Admin/Donation/Index responded 200 in 40.5015 ms
+2025-12-19 12:00:04.333 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 18ms | Client: ::1
+2025-12-19 12:00:04.334 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 68ms | Client: ::1
+2025-12-19 12:00:04.338 [INF] HTTP GET /Admin/Donation/Index responded 200 in 24.9502 ms
+2025-12-19 12:00:04.345 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:04.354 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 45ms | Client: ::1
+2025-12-19 12:00:04.360 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:04.376 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 15ms | Client: ::1
+2025-12-19 12:00:04.380 [INF] HTTP GET /Admin/Donation/Index responded 200 in 20.9363 ms
+2025-12-19 12:00:04.391 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 45ms | Client: ::1
+2025-12-19 12:00:04.393 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:04.401 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:04.410 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 8ms | Client: ::1
+2025-12-19 12:00:04.414 [INF] HTTP GET /Admin/Donation/Index responded 200 in 15.5791 ms
+2025-12-19 12:00:04.425 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 31ms | Client: ::1
+2025-12-19 12:00:05.439 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:05.446 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:05.469 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 23ms | Client: ::1
+2025-12-19 12:00:05.473 [INF] HTTP GET /Admin/Donation/Index responded 200 in 29.2828 ms
+2025-12-19 12:00:05.484 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 44ms | Client: ::1
+2025-12-19 12:00:05.703 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:05.709 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:05.735 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 26ms | Client: ::1
+2025-12-19 12:00:05.738 [INF] HTTP GET /Admin/Donation/Index responded 200 in 30.5067 ms
+2025-12-19 12:00:05.748 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 44ms | Client: ::1
+2025-12-19 12:00:06.319 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:06.330 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:06.348 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 18ms | Client: ::1
+2025-12-19 12:00:06.352 [INF] HTTP GET /Admin/Donation/Index responded 200 in 25.3947 ms
+2025-12-19 12:00:06.361 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 41ms | Client: ::1
+2025-12-19 12:00:06.433 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:06.438 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:06.450 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 12ms | Client: ::1
+2025-12-19 12:00:06.453 [INF] HTTP GET /Admin/Donation/Index responded 200 in 16.6896 ms
+2025-12-19 12:00:06.462 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 29ms | Client: ::1
+2025-12-19 12:00:07.727 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:07.738 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:07.753 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 14ms | Client: ::1
+2025-12-19 12:00:07.756 [INF] HTTP GET /Admin/Donation/Index responded 200 in 20.9699 ms
+2025-12-19 12:00:07.765 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 37ms | Client: ::1
+2025-12-19 12:00:09.533 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:09.539 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:09.565 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 26ms | Client: ::1
+2025-12-19 12:00:09.568 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:09.569 [INF] HTTP GET /Admin/Donation/Index responded 200 in 32.6001 ms
+2025-12-19 12:00:09.575 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:09.584 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 51ms | Client: ::1
+2025-12-19 12:00:09.593 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 17ms | Client: ::1
+2025-12-19 12:00:09.597 [INF] HTTP GET /Admin/Donation/Index responded 200 in 23.4099 ms
+2025-12-19 12:00:09.608 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 40ms | Client: ::1
+2025-12-19 12:00:11.441 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:11.447 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:11.457 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 10ms | Client: ::1
+2025-12-19 12:00:11.461 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:11.462 [INF] HTTP GET /Admin/Donation/Index responded 200 in 16.8807 ms
+2025-12-19 12:00:11.467 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:11.476 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 34ms | Client: ::1
+2025-12-19 12:00:11.484 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 16ms | Client: ::1
+2025-12-19 12:00:11.488 [INF] HTTP GET /Admin/Donation/Index responded 200 in 21.6900 ms
+2025-12-19 12:00:11.498 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 37ms | Client: ::1
+2025-12-19 12:00:13.066 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:13.072 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:13.080 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 7ms | Client: ::1
+2025-12-19 12:00:13.083 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:13.084 [INF] HTTP GET /Admin/Donation/Index responded 200 in 14.2445 ms
+2025-12-19 12:00:13.090 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:13.099 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 32ms | Client: ::1
+2025-12-19 12:00:13.109 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 19ms | Client: ::1
+2025-12-19 12:00:13.113 [INF] HTTP GET /Admin/Donation/Index responded 200 in 24.2162 ms
+2025-12-19 12:00:13.123 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 40ms | Client: ::1
+2025-12-19 12:00:16.352 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:16.357 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:16.380 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 22ms | Client: ::1
+2025-12-19 12:00:16.385 [INF] HTTP GET /Admin/Donation/Index responded 200 in 28.5503 ms
+2025-12-19 12:00:16.395 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 43ms | Client: ::1
+2025-12-19 12:00:16.475 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:16.484 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:16.496 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 12ms | Client: ::1
+2025-12-19 12:00:16.503 [INF] HTTP GET /Admin/Donation/Index responded 200 in 20.9661 ms
+2025-12-19 12:00:16.515 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 40ms | Client: ::1
+2025-12-19 12:00:20.573 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:20.584 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:20.598 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 14ms | Client: ::1
+2025-12-19 12:00:20.601 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:20.603 [INF] HTTP GET /Admin/Donation/Index responded 200 in 20.9288 ms
+2025-12-19 12:00:20.608 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:20.617 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 43ms | Client: ::1
+2025-12-19 12:00:20.625 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 16ms | Client: ::1
+2025-12-19 12:00:20.629 [INF] HTTP GET /Admin/Donation/Index responded 200 in 21.1761 ms
+2025-12-19 12:00:20.637 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 36ms | Client: ::1
+2025-12-19 12:00:24.400 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:24.413 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:24.444 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 31ms | Client: ::1
+2025-12-19 12:00:24.447 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:24.448 [INF] HTTP GET /Admin/Donation/Index responded 200 in 37.4966 ms
+2025-12-19 12:00:24.453 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:24.463 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 62ms | Client: ::1
+2025-12-19 12:00:24.471 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 17ms | Client: ::1
+2025-12-19 12:00:24.476 [INF] HTTP GET /Admin/Donation/Index responded 200 in 23.4941 ms
+2025-12-19 12:00:24.485 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 38ms | Client: ::1
+2025-12-19 12:00:26.560 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:26.570 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:26.584 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 13ms | Client: ::1
+2025-12-19 12:00:26.586 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:26.588 [INF] HTTP GET /Admin/Donation/Index responded 200 in 19.5481 ms
+2025-12-19 12:00:26.594 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:26.603 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 42ms | Client: ::1
+2025-12-19 12:00:26.611 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 17ms | Client: ::1
+2025-12-19 12:00:26.617 [INF] HTTP GET /Admin/Donation/Index responded 200 in 24.3417 ms
+2025-12-19 12:00:26.627 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 40ms | Client: ::1
+2025-12-19 12:00:30.858 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 12:00:30.865 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 12:00:30.880 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 15ms | Client: ::1
+2025-12-19 12:00:30.885 [INF] HTTP GET /Admin/Donation responded 200 in 21.6621 ms
+2025-12-19 12:00:30.895 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 37ms | Client: ::1
+2025-12-19 12:00:41.939 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:41.951 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:41.976 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 24ms | Client: ::1
+2025-12-19 12:00:41.979 [INF] HTTP GET /Admin/Donation/Index responded 200 in 32.1997 ms
+2025-12-19 12:00:41.989 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 50ms | Client: ::1
+2025-12-19 12:00:42.231 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:42.238 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:42.247 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 9ms | Client: ::1
+2025-12-19 12:00:42.252 [INF] HTTP GET /Admin/Donation/Index responded 200 in 15.9259 ms
+2025-12-19 12:00:42.259 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 28ms | Client: ::1
+2025-12-19 12:00:42.478 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:42.484 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:42.493 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 9ms | Client: ::1
+2025-12-19 12:00:42.497 [INF] HTTP GET /Admin/Donation/Index responded 200 in 14.2376 ms
+2025-12-19 12:00:42.506 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 27ms | Client: ::1
+2025-12-19 12:00:42.588 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:42.592 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:42.603 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 11ms | Client: ::1
+2025-12-19 12:00:42.607 [INF] HTTP GET /Admin/Donation/Index responded 200 in 15.4155 ms
+2025-12-19 12:00:42.615 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 27ms | Client: ::1
+2025-12-19 12:00:42.749 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:42.754 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:42.763 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 9ms | Client: ::1
+2025-12-19 12:00:42.768 [INF] HTTP GET /Admin/Donation/Index responded 200 in 15.3263 ms
+2025-12-19 12:00:42.776 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 27ms | Client: ::1
+2025-12-19 12:00:45.787 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:45.797 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:45.812 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 14ms | Client: ::1
+2025-12-19 12:00:45.820 [INF] HTTP GET /Admin/Donation/Index responded 200 in 24.6403 ms
+2025-12-19 12:00:45.838 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 51ms | Client: ::1
+2025-12-19 12:00:45.976 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:45.987 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:46.001 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 14ms | Client: ::1
+2025-12-19 12:00:46.008 [INF] HTTP GET /Admin/Donation/Index responded 200 in 23.6124 ms
+2025-12-19 12:00:46.025 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 48ms | Client: ::1
+2025-12-19 12:00:46.148 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:46.158 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:46.171 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 12ms | Client: ::1
+2025-12-19 12:00:46.179 [INF] HTTP GET /Admin/Donation/Index responded 200 in 22.0358 ms
+2025-12-19 12:00:46.196 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 47ms | Client: ::1
+2025-12-19 12:00:46.308 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:46.320 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:46.335 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 14ms | Client: ::1
+2025-12-19 12:00:46.342 [INF] HTTP GET /Admin/Donation/Index responded 200 in 23.9390 ms
+2025-12-19 12:00:46.359 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 50ms | Client: ::1
+2025-12-19 12:00:46.464 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:46.474 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:00:46.487 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 13ms | Client: ::1
+2025-12-19 12:00:46.496 [INF] HTTP GET /Admin/Donation/Index responded 200 in 23.8521 ms
+2025-12-19 12:00:46.512 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 48ms | Client: ::1
+2025-12-19 12:26:21.660 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:26:21.730 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:26:21.748 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 17ms | Client: ::1
+2025-12-19 12:26:21.749 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:26:21.750 [INF] HTTP GET /Admin/Donation/Index responded 200 in 87.5797 ms
+2025-12-19 12:26:21.757 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 96ms | Client: ::1
+2025-12-19 12:26:21.758 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:26:21.762 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 4ms | Client: ::1
+2025-12-19 12:26:21.764 [INF] HTTP GET /Admin/Donation/Index responded 200 in 11.8678 ms
+2025-12-19 12:26:21.769 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 20ms | Client: ::1
+2025-12-19 12:27:48.025 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:48.028 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:48.056 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 27ms | Client: ::1
+2025-12-19 12:27:48.058 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:48.058 [INF] HTTP GET /Admin/Donation/Index responded 200 in 31.2688 ms
+2025-12-19 12:27:48.061 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:48.066 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 40ms | Client: ::1
+2025-12-19 12:27:48.069 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 8ms | Client: ::1
+2025-12-19 12:27:48.072 [INF] HTTP GET /Admin/Donation/Index responded 200 in 11.2664 ms
+2025-12-19 12:27:48.076 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 18ms | Client: ::1
+2025-12-19 12:27:50.164 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:50.167 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:50.171 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 4ms | Client: ::1
+2025-12-19 12:27:50.174 [INF] HTTP GET /Admin/Donation/Index responded 200 in 7.0888 ms
+2025-12-19 12:27:50.178 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 14ms | Client: ::1
+2025-12-19 12:27:50.566 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:50.571 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:50.578 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 6ms | Client: ::1
+2025-12-19 12:27:50.581 [INF] HTTP GET /Admin/Donation/Index responded 200 in 10.7388 ms
+2025-12-19 12:27:50.586 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 19ms | Client: ::1
+2025-12-19 12:27:51.348 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:51.351 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:51.355 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 4ms | Client: ::1
+2025-12-19 12:27:51.358 [INF] HTTP GET /Admin/Donation/Index responded 200 in 7.1915 ms
+2025-12-19 12:27:51.362 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 14ms | Client: ::1
+2025-12-19 12:27:51.557 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:51.560 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:51.566 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 5ms | Client: ::1
+2025-12-19 12:27:51.568 [INF] HTTP GET /Admin/Donation/Index responded 200 in 8.4350 ms
+2025-12-19 12:27:51.572 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 14ms | Client: ::1
+2025-12-19 12:27:52.632 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:52.634 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:52.638 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 3ms | Client: ::1
+2025-12-19 12:27:52.640 [INF] HTTP GET /Admin/Donation/Index responded 200 in 6.4058 ms
+2025-12-19 12:27:52.643 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 11ms | Client: ::1
+2025-12-19 12:27:52.941 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:52.944 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:52.949 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 5ms | Client: ::1
+2025-12-19 12:27:52.952 [INF] HTTP GET /Admin/Donation/Index responded 200 in 7.8651 ms
+2025-12-19 12:27:52.956 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 15ms | Client: ::1
+2025-12-19 12:27:53.244 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:53.247 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:53.252 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 4ms | Client: ::1
+2025-12-19 12:27:53.254 [INF] HTTP GET /Admin/Donation/Index responded 200 in 7.1043 ms
+2025-12-19 12:27:53.257 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 13ms | Client: ::1
+2025-12-19 12:27:53.785 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:53.788 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:53.794 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 5ms | Client: ::1
+2025-12-19 12:27:53.795 [INF] HTTP GET /Admin/Donation/Index responded 200 in 7.9948 ms
+2025-12-19 12:27:53.801 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 15ms | Client: ::1
+2025-12-19 12:27:55.427 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:55.430 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:55.435 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 5ms | Client: ::1
+2025-12-19 12:27:55.437 [INF] HTTP GET /Admin/Donation/Index responded 200 in 7.5899 ms
+2025-12-19 12:27:55.441 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 13ms | Client: ::1
+2025-12-19 12:27:55.595 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:55.598 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:55.604 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 5ms | Client: ::1
+2025-12-19 12:27:55.605 [INF] HTTP GET /Admin/Donation/Index responded 200 in 7.9959 ms
+2025-12-19 12:27:55.610 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 14ms | Client: ::1
+2025-12-19 12:27:56.314 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:56.317 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:56.321 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 4ms | Client: ::1
+2025-12-19 12:27:56.323 [INF] HTTP GET /Admin/Donation/Index responded 200 in 6.6511 ms
+2025-12-19 12:27:56.328 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 14ms | Client: ::1
+2025-12-19 12:27:56.500 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:56.503 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:56.508 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 5ms | Client: ::1
+2025-12-19 12:27:56.511 [INF] HTTP GET /Admin/Donation/Index responded 200 in 7.9002 ms
+2025-12-19 12:27:56.515 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 14ms | Client: ::1
+2025-12-19 12:27:56.660 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:56.663 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:56.667 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 3ms | Client: ::1
+2025-12-19 12:27:56.669 [INF] HTTP GET /Admin/Donation/Index responded 200 in 5.9182 ms
+2025-12-19 12:27:56.672 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 11ms | Client: ::1
+2025-12-19 12:27:59.517 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:59.523 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:27:59.532 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 8ms | Client: ::1
+2025-12-19 12:27:59.535 [INF] HTTP GET /Admin/Donation/Index responded 200 in 12.7578 ms
+2025-12-19 12:27:59.544 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 26ms | Client: ::1
+2025-12-19 12:27:59.633 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-19 12:27:59.637 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-19 12:27:59.681 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 43ms | Client: ::1
+2025-12-19 12:27:59.683 [INF] HTTP GET /Admin/User responded 200 in 47.3099 ms
+2025-12-19 12:27:59.689 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 55ms | Client: ::1
+2025-12-19 12:28:02.186 [INF] >>> REQUEST: GET /Admin/Ngo | Client: ::1
+2025-12-19 12:28:02.188 [INF] >>> REQUEST: GET /Admin/Ngo | Client: ::1
+2025-12-19 12:28:02.199 [INF] <<< RESPONSE: GET /Admin/Ngo | Status: 200 | 10ms | Client: ::1
+2025-12-19 12:28:02.202 [INF] HTTP GET /Admin/Ngo responded 200 in 13.7886 ms
+2025-12-19 12:28:02.208 [INF] <<< RESPONSE: GET /Admin/Ngo | Status: 200 | 21ms | Client: ::1
+2025-12-19 12:28:02.230 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 12:28:02.232 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 12:28:02.234 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 1ms | Client: ::1
+2025-12-19 12:28:02.237 [INF] HTTP GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif responded 404 in 5.0992 ms
+2025-12-19 12:28:02.241 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 11ms | Client: ::1
+2025-12-19 12:28:02.243 [INF] >>> REQUEST: GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg | Client: ::1
+2025-12-19 12:28:02.245 [INF] HTTP GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg responded 304 in 0.5444 ms
+2025-12-19 12:28:02.254 [INF] <<< RESPONSE: GET /ngo-images/77a867fe-6cac-4d07-8f9e-e76f658f1e96.jpg | Status: 304 | 10ms | Client: ::1
+2025-12-19 12:28:03.359 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 12:28:03.364 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 12:28:03.379 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 14ms | Client: ::1
+2025-12-19 12:28:03.381 [INF] HTTP GET /Admin/Donation responded 200 in 19.0659 ms
+2025-12-19 12:28:03.389 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 30ms | Client: ::1
+2025-12-19 12:28:06.561 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:28:06.570 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:28:06.586 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 16ms | Client: ::1
+2025-12-19 12:28:06.588 [INF] HTTP GET /Admin/Donation/Index responded 200 in 19.3436 ms
+2025-12-19 12:28:06.594 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 32ms | Client: ::1
+2025-12-19 12:28:08.069 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:28:08.072 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:28:08.077 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 4ms | Client: ::1
+2025-12-19 12:28:08.079 [INF] HTTP GET /Admin/Donation/Index responded 200 in 7.4585 ms
+2025-12-19 12:28:08.084 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 14ms | Client: ::1
+2025-12-19 12:28:08.189 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 12:28:08.193 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 12:28:08.202 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 9ms | Client: ::1
+2025-12-19 12:28:08.204 [INF] HTTP GET /Admin/Donation responded 200 in 12.1986 ms
+2025-12-19 12:28:08.208 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 19ms | Client: ::1
+2025-12-19 12:28:10.651 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:28:10.654 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:28:10.658 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 4ms | Client: ::1
+2025-12-19 12:28:10.660 [INF] HTTP GET /Admin/Donation/Index responded 200 in 6.3352 ms
+2025-12-19 12:28:10.665 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 13ms | Client: ::1
+2025-12-19 12:28:11.869 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:28:11.872 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 12:28:11.880 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 8ms | Client: ::1
+2025-12-19 12:28:11.887 [INF] HTTP GET /Admin/Donation/Index responded 200 in 16.0896 ms
+2025-12-19 12:28:11.892 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 200 | 22ms | Client: ::1
+2025-12-19 12:28:49.144 [INF] >>> REQUEST: GET /Account/Profile | Client: ::1
+2025-12-19 12:28:49.152 [INF] >>> REQUEST: GET /Account/Profile | Client: ::1
+2025-12-19 12:28:49.217 [INF] <<< RESPONSE: GET /Account/Profile | Status: 200 | 65ms | Client: ::1
+2025-12-19 12:28:49.219 [INF] HTTP GET /Account/Profile responded 200 in 71.1096 ms
+2025-12-19 12:28:49.224 [INF] <<< RESPONSE: GET /Account/Profile | Status: 200 | 79ms | Client: ::1
+2025-12-19 12:28:49.237 [INF] >>> REQUEST: GET /images/default-user.png | Client: ::1
+2025-12-19 12:28:49.239 [INF] HTTP GET /images/default-user.png responded 304 in 0.2372 ms
+2025-12-19 12:28:49.243 [INF] <<< RESPONSE: GET /images/default-user.png | Status: 304 | 6ms | Client: ::1
+2025-12-19 12:29:02.588 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 12:29:02.592 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 12:29:02.622 [INF] <<< RESPONSE: GET / | Status: 200 | 29ms | Client: ::1
+2025-12-19 12:29:02.624 [INF] HTTP GET / responded 200 in 32.7440 ms
+2025-12-19 12:29:02.629 [INF] <<< RESPONSE: GET / | Status: 200 | 40ms | Client: ::1
+2025-12-19 14:18:25.510 [INF] >>> REQUEST: GET /Contact | Client: ::1
+2025-12-19 14:18:25.698 [INF] >>> REQUEST: GET /Contact | Client: ::1
+2025-12-19 14:18:25.757 [INF] <<< RESPONSE: GET /Contact | Status: 200 | 58ms | Client: ::1
+2025-12-19 14:18:25.762 [INF] HTTP GET /Contact responded 200 in 246.7713 ms
+2025-12-19 14:18:25.772 [INF] <<< RESPONSE: GET /Contact | Status: 200 | 261ms | Client: ::1
+2025-12-19 14:18:25.786 [INF] >>> REQUEST: GET /Contact | Client: ::1
+2025-12-19 14:18:25.791 [INF] >>> REQUEST: GET /Contact | Client: ::1
+2025-12-19 14:18:25.803 [INF] <<< RESPONSE: GET /Contact | Status: 200 | 12ms | Client: ::1
+2025-12-19 14:18:25.809 [INF] HTTP GET /Contact responded 200 in 19.1848 ms
+2025-12-19 14:18:25.818 [INF] <<< RESPONSE: GET /Contact | Status: 200 | 32ms | Client: ::1
+2025-12-19 14:18:25.848 [INF] >>> REQUEST: GET /images/contact2.png | Client: ::1
+2025-12-19 14:18:25.849 [INF] >>> REQUEST: GET /images/contact3.png | Client: ::1
+2025-12-19 14:18:25.853 [INF] HTTP GET /images/contact2.png responded 304 in 0.5249 ms
+2025-12-19 14:18:25.857 [INF] HTTP GET /images/contact3.png responded 304 in 0.2428 ms
+2025-12-19 14:18:25.868 [INF] <<< RESPONSE: GET /images/contact2.png | Status: 304 | 19ms | Client: ::1
+2025-12-19 14:18:25.870 [INF] >>> REQUEST: GET /images/contact4.png | Client: ::1
+2025-12-19 14:18:25.875 [INF] <<< RESPONSE: GET /images/contact3.png | Status: 304 | 26ms | Client: ::1
+2025-12-19 14:18:25.882 [INF] HTTP GET /images/contact4.png responded 304 in 0.4664 ms
+2025-12-19 14:18:25.893 [INF] <<< RESPONSE: GET /images/contact4.png | Status: 304 | 22ms | Client: ::1
+2025-12-19 14:18:25.909 [INF] >>> REQUEST: GET /images/contactbg.png | Client: ::1
+2025-12-19 14:18:25.913 [INF] HTTP GET /images/contactbg.png responded 304 in 0.3248 ms
+2025-12-19 14:18:25.922 [INF] <<< RESPONSE: GET /images/contactbg.png | Status: 304 | 13ms | Client: ::1
+2025-12-19 14:18:27.629 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 14:18:27.635 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 14:18:27.688 [INF] <<< RESPONSE: GET / | Status: 200 | 53ms | Client: ::1
+2025-12-19 14:18:27.695 [INF] HTTP GET / responded 200 in 61.3723 ms
+2025-12-19 14:18:27.710 [INF] <<< RESPONSE: GET / | Status: 200 | 80ms | Client: ::1
+2025-12-19 14:18:27.718 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 14:18:27.726 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 14:18:27.741 [INF] <<< RESPONSE: GET / | Status: 200 | 14ms | Client: ::1
+2025-12-19 14:18:27.750 [INF] HTTP GET / responded 200 in 24.8848 ms
+2025-12-19 14:18:27.773 [INF] <<< RESPONSE: GET / | Status: 200 | 54ms | Client: ::1
+2025-12-19 14:18:27.820 [INF] >>> REQUEST: GET /partner-company/e8142962-67a5-4281-9554-2498616a0749.png | Client: ::1
+2025-12-19 14:18:27.826 [INF] HTTP GET /partner-company/e8142962-67a5-4281-9554-2498616a0749.png responded 304 in 0.4800 ms
+2025-12-19 14:18:27.834 [INF] >>> REQUEST: GET /partner-company/a4757db0-0924-4fc5-9a3d-c1b91b12ad43.png | Client: ::1
+2025-12-19 14:18:27.835 [INF] <<< RESPONSE: GET /partner-company/e8142962-67a5-4281-9554-2498616a0749.png | Status: 304 | 15ms | Client: ::1
+2025-12-19 14:18:27.838 [INF] >>> REQUEST: GET /partner-company/c043133c-e5f7-42ef-b447-3064067c94ba.png | Client: ::1
+2025-12-19 14:18:27.844 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 14:18:27.840 [INF] >>> REQUEST: GET /partner-company/fa519066-13a6-45a3-92ae-6c655b831dc7.png | Client: ::1
+2025-12-19 14:18:27.840 [INF] >>> REQUEST: GET /partner-company/45bc65b7-beb7-4a65-a686-416e565a0180.png | Client: ::1
+2025-12-19 14:18:27.840 [INF] >>> REQUEST: GET /partner-company/98b056af-2c3a-4f11-8aac-fa46f1677ded.png | Client: ::1
+2025-12-19 14:18:27.839 [INF] HTTP GET /partner-company/a4757db0-0924-4fc5-9a3d-c1b91b12ad43.png responded 304 in 0.2506 ms
+2025-12-19 14:18:27.845 [INF] HTTP GET /partner-company/c043133c-e5f7-42ef-b447-3064067c94ba.png responded 304 in 0.3536 ms
+2025-12-19 14:18:27.850 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 14:18:27.853 [INF] HTTP GET /partner-company/fa519066-13a6-45a3-92ae-6c655b831dc7.png responded 304 in 0.2230 ms
+2025-12-19 14:18:27.857 [INF] HTTP GET /partner-company/45bc65b7-beb7-4a65-a686-416e565a0180.png responded 304 in 0.2452 ms
+2025-12-19 14:18:27.860 [INF] HTTP GET /partner-company/98b056af-2c3a-4f11-8aac-fa46f1677ded.png responded 304 in 0.2917 ms
+2025-12-19 14:18:27.867 [INF] <<< RESPONSE: GET /partner-company/a4757db0-0924-4fc5-9a3d-c1b91b12ad43.png | Status: 304 | 32ms | Client: ::1
+2025-12-19 14:18:27.873 [INF] <<< RESPONSE: GET /partner-company/c043133c-e5f7-42ef-b447-3064067c94ba.png | Status: 304 | 34ms | Client: ::1
+2025-12-19 14:18:27.876 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 26ms | Client: ::1
+2025-12-19 14:18:27.885 [INF] <<< RESPONSE: GET /partner-company/fa519066-13a6-45a3-92ae-6c655b831dc7.png | Status: 304 | 44ms | Client: ::1
+2025-12-19 14:18:27.892 [INF] <<< RESPONSE: GET /partner-company/45bc65b7-beb7-4a65-a686-416e565a0180.png | Status: 304 | 51ms | Client: ::1
+2025-12-19 14:18:27.901 [INF] <<< RESPONSE: GET /partner-company/98b056af-2c3a-4f11-8aac-fa46f1677ded.png | Status: 304 | 60ms | Client: ::1
+2025-12-19 14:18:27.911 [INF] HTTP GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif responded 404 in 62.0783 ms
+2025-12-19 14:18:27.934 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 90ms | Client: ::1
+2025-12-19 14:19:24.409 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 14:19:24.503 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-19 14:19:29.006 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 14:19:29.096 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 14:19:29.770 [INF] <<< RESPONSE: GET / | Status: 200 | 673ms | Client: ::1
+2025-12-19 14:19:29.783 [INF] HTTP GET / responded 200 in 759.4792 ms
+2025-12-19 14:19:29.801 [INF] <<< RESPONSE: GET / | Status: 200 | 809ms | Client: ::1
+2025-12-19 14:19:29.842 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 14:19:29.858 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 14:19:29.863 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 4ms | Client: ::1
+2025-12-19 14:19:29.869 [INF] HTTP GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif responded 404 in 22.3101 ms
+2025-12-19 14:19:29.878 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 36ms | Client: ::1
+2025-12-19 14:19:34.040 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-19 14:19:34.142 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-19 14:19:34.358 [WRN] No donation causes available.
+2025-12-19 14:19:34.500 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 357ms | Client: ::1
+2025-12-19 14:19:34.505 [INF] HTTP GET /Donation/Donate responded 200 in 456.1539 ms
+2025-12-19 14:19:34.514 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 474ms | Client: ::1
+2025-12-19 14:19:34.519 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-19 14:19:34.531 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-19 14:19:34.542 [WRN] No donation causes available.
+2025-12-19 14:19:34.558 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 27ms | Client: ::1
+2025-12-19 14:19:34.564 [INF] HTTP GET /Donation/Donate responded 200 in 40.1859 ms
+2025-12-19 14:19:34.572 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 52ms | Client: ::1
+2025-12-19 14:19:34.631 [INF] >>> REQUEST: GET /images/donation1.jpg | Client: ::1
+2025-12-19 14:19:34.640 [INF] HTTP GET /images/donation1.jpg responded 304 in 5.3482 ms
+2025-12-19 14:19:34.652 [INF] <<< RESPONSE: GET /images/donation1.jpg | Status: 304 | 21ms | Client: ::1
+2025-12-19 14:19:36.239 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 14:19:36.246 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 14:19:36.268 [INF] <<< RESPONSE: GET / | Status: 200 | 21ms | Client: ::1
+2025-12-19 14:19:36.273 [INF] HTTP GET / responded 200 in 28.9891 ms
+2025-12-19 14:19:36.285 [INF] <<< RESPONSE: GET / | Status: 200 | 45ms | Client: ::1
+2025-12-19 14:19:48.777 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-19 14:19:48.794 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-19 14:19:48.830 [INF] User Logout succesfull. email: 
+2025-12-19 14:19:48.852 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 58ms | Client: ::1
+2025-12-19 14:19:48.861 [INF] HTTP POST /Auth/Logout responded 302 in 69.6077 ms
+2025-12-19 14:19:48.879 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 102ms | Client: ::1
+2025-12-19 14:19:48.908 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-19 14:19:48.923 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-19 14:19:48.940 [INF] Login page visited.
+2025-12-19 14:19:49.022 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 99ms | Client: ::1
+2025-12-19 14:19:49.031 [INF] HTTP GET /Auth/Login responded 200 in 114.7131 ms
+2025-12-19 14:19:49.053 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 144ms | Client: ::1
+2025-12-19 14:20:03.499 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-19 14:20:03.503 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-19 14:20:03.509 [INF] Login page visited.
+2025-12-19 14:20:03.521 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 17ms | Client: ::1
+2025-12-19 14:20:03.526 [INF] HTTP GET /Auth/Login responded 200 in 23.0606 ms
+2025-12-19 14:20:03.533 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 34ms | Client: ::1
+2025-12-19 14:20:10.136 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-19 14:20:10.142 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-19 14:20:10.152 [INF] Login page visited.
+2025-12-19 14:20:10.310 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 168ms | Client: ::1
+2025-12-19 14:20:10.316 [INF] HTTP GET /Auth/Login responded 200 in 174.3474 ms
+2025-12-19 14:20:10.325 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 188ms | Client: ::1
+2025-12-19 14:20:14.729 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 14:20:14.735 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 14:20:14.769 [INF] <<< RESPONSE: GET / | Status: 200 | 34ms | Client: ::1
+2025-12-19 14:20:14.774 [INF] HTTP GET / responded 200 in 39.1617 ms
+2025-12-19 14:20:14.783 [INF] <<< RESPONSE: GET / | Status: 200 | 53ms | Client: ::1
+2025-12-19 14:20:14.786 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 14:20:14.791 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 14:20:14.800 [INF] <<< RESPONSE: GET / | Status: 200 | 8ms | Client: ::1
+2025-12-19 14:20:14.804 [INF] HTTP GET / responded 200 in 13.0433 ms
+2025-12-19 14:20:14.817 [INF] <<< RESPONSE: GET / | Status: 200 | 30ms | Client: ::1
+2025-12-19 14:20:14.868 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 14:20:14.878 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 14:20:14.881 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 2ms | Client: ::1
+2025-12-19 14:20:14.884 [INF] HTTP GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif responded 404 in 11.6073 ms
+2025-12-19 14:20:14.889 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 20ms | Client: ::1
+2025-12-19 14:20:39.106 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-19 14:20:39.133 [INF] HTTP GET /Donation/Donate responded 302 in 16.6028 ms
+2025-12-19 14:20:39.153 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 46ms | Client: ::1
+2025-12-19 14:20:39.170 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-19 14:20:39.182 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-19 14:20:39.192 [INF] Login page visited.
+2025-12-19 14:20:39.210 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 28ms | Client: ::1
+2025-12-19 14:20:39.219 [INF] HTTP GET /Auth/Login responded 200 in 40.6751 ms
+2025-12-19 14:20:39.237 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 67ms | Client: ::1
+2025-12-19 14:21:05.088 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-19 14:21:05.095 [INF] HTTP GET /Donation/Donate responded 302 in 1.2102 ms
+2025-12-19 14:21:05.106 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 17ms | Client: ::1
+2025-12-19 14:21:05.114 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-19 14:21:05.120 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-19 14:21:05.125 [INF] Login page visited.
+2025-12-19 14:21:05.131 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 11ms | Client: ::1
+2025-12-19 14:21:05.139 [INF] HTTP GET /Auth/Login responded 200 in 19.9662 ms
+2025-12-19 14:21:05.150 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 35ms | Client: ::1
+2025-12-19 14:32:56.018 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 14:32:56.046 [INF] HTTP GET /Admin/Donation/Index responded 401 in 19.7774 ms
+2025-12-19 14:32:56.064 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 401 | 45ms | Client: ::1
+2025-12-19 14:32:57.203 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 14:32:57.224 [INF] HTTP GET /Admin/Donation/Index responded 401 in 11.7381 ms
+2025-12-19 14:32:57.235 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 401 | 32ms | Client: ::1
+2025-12-19 14:32:58.360 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 14:32:58.370 [INF] HTTP GET /Admin/Donation/Index responded 401 in 0.7884 ms
+2025-12-19 14:32:58.387 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 401 | 27ms | Client: ::1
+2025-12-19 14:32:58.512 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 14:32:58.523 [INF] HTTP GET /Admin/Donation/Index responded 401 in 0.9761 ms
+2025-12-19 14:32:58.540 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 401 | 28ms | Client: ::1
+2025-12-19 14:32:58.611 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 14:32:58.621 [INF] HTTP GET /Admin/Donation/Index responded 401 in 0.6304 ms
+2025-12-19 14:32:58.638 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 401 | 27ms | Client: ::1
+2025-12-19 14:32:58.760 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 14:32:58.770 [INF] HTTP GET /Admin/Donation/Index responded 401 in 0.7121 ms
+2025-12-19 14:32:58.788 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 401 | 28ms | Client: ::1
+2025-12-19 14:32:59.925 [INF] >>> REQUEST: GET /Admin/Donation/Index | Client: ::1
+2025-12-19 14:32:59.931 [INF] HTTP GET /Admin/Donation/Index responded 401 in 1.4094 ms
+2025-12-19 14:32:59.940 [INF] <<< RESPONSE: GET /Admin/Donation/Index | Status: 401 | 14ms | Client: ::1
+2025-12-19 14:32:59.951 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-19 14:32:59.954 [INF] HTTP GET /Admin/Donation responded 302 in 0.6060 ms
+2025-12-19 14:32:59.964 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 302 | 13ms | Client: ::1
+2025-12-19 14:32:59.978 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-19 14:32:59.984 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-19 14:32:59.989 [INF] Login page visited.
+2025-12-19 14:32:59.998 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 14ms | Client: ::1
+2025-12-19 14:33:00.003 [INF] HTTP GET /Auth/Login responded 200 in 20.2286 ms
+2025-12-19 14:33:00.032 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 53ms | Client: ::1
+2025-12-19 14:47:58.314 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 14:47:58.319 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 14:47:58.500 [INF] <<< RESPONSE: GET / | Status: 200 | 181ms | Client: ::1
+2025-12-19 14:47:58.505 [INF] HTTP GET / responded 200 in 186.4279 ms
+2025-12-19 14:47:58.514 [INF] <<< RESPONSE: GET / | Status: 200 | 200ms | Client: ::1
+2025-12-19 14:47:58.525 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 14:47:58.530 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 14:47:58.540 [INF] <<< RESPONSE: GET / | Status: 200 | 9ms | Client: ::1
+2025-12-19 14:47:58.543 [INF] HTTP GET / responded 200 in 13.3101 ms
+2025-12-19 14:47:58.553 [INF] <<< RESPONSE: GET / | Status: 200 | 27ms | Client: ::1
+2025-12-19 14:47:58.637 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 14:47:58.640 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 14:47:58.644 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 4ms | Client: ::1
+2025-12-19 14:47:58.648 [INF] HTTP GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif responded 404 in 7.8344 ms
+2025-12-19 14:47:58.654 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 17ms | Client: ::1
+2025-12-19 14:47:59.872 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-19 14:47:59.883 [INF] HTTP GET /Donation/Donate responded 302 in 0.7914 ms
+2025-12-19 14:47:59.905 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 32ms | Client: ::1
+2025-12-19 14:47:59.929 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-19 14:47:59.939 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-19 14:47:59.950 [INF] Login page visited.
+2025-12-19 14:47:59.968 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 29ms | Client: ::1
+2025-12-19 14:47:59.978 [INF] HTTP GET /Auth/Login responded 200 in 39.7678 ms
+2025-12-19 14:47:59.992 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 62ms | Client: ::1
+2025-12-19 14:48:02.311 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 14:48:02.320 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-19 14:48:02.339 [INF] <<< RESPONSE: GET / | Status: 200 | 18ms | Client: ::1
+2025-12-19 14:48:02.349 [INF] HTTP GET / responded 200 in 29.2245 ms
+2025-12-19 14:48:02.369 [INF] <<< RESPONSE: GET / | Status: 200 | 57ms | Client: ::1
+2025-12-19 14:48:02.412 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 14:48:02.421 [INF] >>> REQUEST: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Client: ::1
+2025-12-19 14:48:02.424 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 3ms | Client: ::1
+2025-12-19 14:48:02.428 [INF] HTTP GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif responded 404 in 7.6493 ms
+2025-12-19 14:48:02.436 [INF] <<< RESPONSE: GET /ngo-images/46ffe3f0-c1e2-401e-9dba-67396ad3e413.avif | Status: 404 | 23ms | Client: ::1
+2025-12-19 14:48:03.635 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-19 14:48:03.646 [INF] HTTP GET /Donation/Donate responded 302 in 2.5401 ms
+2025-12-19 14:48:03.664 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 29ms | Client: ::1
+2025-12-19 14:48:03.681 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-19 14:48:03.690 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-19 14:48:03.699 [INF] Login page visited.
+2025-12-19 14:48:03.716 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 25ms | Client: ::1
+2025-12-19 14:48:03.724 [INF] HTTP GET /Auth/Login responded 200 in 34.1356 ms
+2025-12-19 14:48:03.742 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 61ms | Client: ::1

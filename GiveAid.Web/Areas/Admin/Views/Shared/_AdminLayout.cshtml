@@ -1,0 +1,137 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"] - Admin Dashboard</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="icon" type="image/x-icon" href="/images/Nav-logo.png">
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/dashboard.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/GiveAid.Web.styles.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" asp-append-version="true">
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar pt-5">
+        <a href="/Admin/Dashboard">Dashboard</a>
+        <a href="/Admin/User">Users</a>
+        <a href="/Admin/Ngo">NGOs</a>
+        <a href="/Admin/Donation">Donations</a>
+        <a href="/Admin/DonationCause">DonationCauses</a>
+        <a href="/Admin/PartnerCompany">Partner Company</a>
+        <a href="/Admin/ProgramEvent">Programs & Events</a>
+        <a href="/Admin/AboutSection">About Section</a>
+        <a href="/Admin/Gallery">Gallery</a>
+        <a href="/Admin/ContactMessage/AdminMessages">Contact </a>
+        <a href="/Admin/Query">Queries</a>
+    </div>
+
+    <!-- Navbar -->
+    <div class="navbar ">
+        <div class="nav-left">
+            <img src="~/images/logo.png" width="95" alt="GiveAid Logo">
+        </div>
+
+        <div class="nav-rigth">
+
+            <div>
+                <span class="User-Name">@User.Identity.Name</span>
+            </div>
+
+            <div class="ms-auto">
+                <span id="navbarClock" class="navbar-text fw-semibold"></span>
+            </div>
+
+            <div class="dropdown">
+                <div class="profile-icon">
+                    <i class="bi bi-person-circle"></i>
+                </div>
+                <ul class="dropdown-menu">
+                    <li class="profile-close-icon"><i class="bi bi-x-lg"></i></li>
+                    <li class="mt-1 d-flex"><a asp-area="" asp-controller="Account" asp-action="Profile">Profile</a></li>
+                    <li><a asp-area="" asp-controller="Query" asp-action="Index">Query Response</a></li>
+                    <li><a asp-area="" asp-controller="Account" asp-action="ChangePassword">Settings</a></li>
+                    @* <li><a asp-area="" asp-controller="InviteFriend" asp-action="Invite">Invite a Friend</a></li> *@
+                    <li>
+                        <form method="post" asp-area="" asp-controller="Auth" asp-action="Logout">
+                            <button class="btn bt-outline px-3 py-2">Logout</button>
+                        </form>
+                    </li>
+                </ul>
+            </div>
+
+            @* <form asp-controller="Auth" asp-action="Logout" asp-area="" method="post" class="d-inline">
+                <button type="submit" class="btn btn-danger btn-sm">Logout</button>
+            </form> *@
+        </div>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+        @RenderBody()
+    </div>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+
+            //==Profile Dropdown==//
+        const profileIcon = document.querySelector(".profile-icon");
+        const dropdownMenu = document.querySelector(".dropdown-menu");
+        const closeBtn = document.querySelector(".profile-close-icon");
+
+        const closeDropdown = () => {
+            if (!dropdownMenu) return;
+            dropdownMenu.classList.remove("show");
+            setTimeout(() => (dropdownMenu.style.display = "none"), 200);
+        };
+
+        profileIcon?.addEventListener("click", (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+
+            if (dropdownMenu.style.display === "block") {
+                closeDropdown();
+            } else {
+                dropdownMenu.style.display = "block";
+                requestAnimationFrame(() => dropdownMenu.classList.add("show"));
+            }
+        });
+
+        closeBtn?.addEventListener("click", (e) => {
+            e.stopPropagation();
+            closeDropdown();
+        });
+
+        dropdownMenu?.addEventListener("click", (e) => e.stopPropagation());
+
+        document.addEventListener("click", closeDropdown);
+
+
+        });
+
+
+        //==== Navbar Clock ====//
+                function updateNavbarClock() {
+            const clock = document.getElementById("navbarClock");
+
+            const now = new Date();
+
+            const hours = now.getHours().toString().padStart(2, '0');
+            const minutes = now.getMinutes().toString().padStart(2, '0');
+            const seconds = now.getSeconds().toString().padStart(2, '0');
+
+            clock.textContent = `${hours}:${minutes}:${seconds}`;
+        }
+
+        updateNavbarClock();
+        setInterval(updateNavbarClock, 1000);
+    </script>
+
+</body>
+</html>

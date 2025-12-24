@@ -1,0 +1,22 @@
+﻿@model IEnumerable<GiveAid.Application.DTOs.PartnerCompanyListDto>
+
+@{
+    ViewData["Title"] = "Partner Companies";
+}
+
+<div class="custom-container pb-5">
+    <h2 class="section-title pt-10 animate-on-scroll animate-left">Our Supporting Partners</h2>
+    <p class="section-title-second animate-on-scroll animate-left">Our trusted partners who stand with us in transforming lives.</p>
+
+<div class="custom-card-grid-4">
+    @foreach (var company in Model)
+    {
+            <div class="custom-card animate-on-scroll animate-bottom">
+                <img src="@company.LogoUrl" alt="@company.Name" class="animate-on-scroll animate-bottom">
+                <h3 class="animate-on-scroll animate-left">@company.Name</h3>
+                <p class="animate-on-scroll animate-bottom">@company.Description</p>
+                <a asp-action="Details" asp-route-id="@company.Id" class="btn-small btn-pri animate-on-scroll animate-bottom">View</a>
+    </div>
+    }
+</div>
+</div>

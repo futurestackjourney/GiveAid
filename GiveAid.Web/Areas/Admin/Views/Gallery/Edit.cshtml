@@ -1,0 +1,19 @@
+﻿@model GiveAid.Application.DTOs.GalleryUpdateDto
+
+<h2>Edit Image</h2>
+
+<form asp-action="Edit" method="post" enctype="multipart/form-data">
+    <input asp-for="Id" type="hidden" />
+
+    <div class="mb-3">
+        <label>New Image (optional)</label>
+        <input asp-for="Image" type="file" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Caption</label>
+        <input asp-for="Caption" class="form-control" />
+    </div>
+
+    <button class="btn btn-primary">Update</button>
+</form>

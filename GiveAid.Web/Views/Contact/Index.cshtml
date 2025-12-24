@@ -1,0 +1,209 @@
+﻿@model GiveAid.Application.DTOs.ContactMessageDto
+
+
+@{
+    ViewData["Title"] = "Contact Us";
+}
+
+@if (TempData["ModalMessage"] != null)
+{
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            openModal({
+                title: "@TempData["ModalTitle"]",
+                message: "@TempData["ModalMessage"]",
+                type: "@TempData["ModalType"]"
+            });
+        });
+    </script>
+}
+
+<style>
+    .contact-banner{
+        position: relative;
+        width: 100%;
+        height: 100vh;
+        background-image: url('/images/contactbg.png');
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        align-items: left;
+        justify-content: left;
+        padding-left: 40px;
+    }
+    .contact-content{
+        padding-left: 60px;
+        max-width: 440px;
+
+    }
+
+    .register-form {
+        color: black;
+        position: absolute;
+        top: 15px;
+        right: 5%;
+        border-radius: 30px;
+        margin: 40px auto;
+        background-color: #fff;
+        /* background-color: #fff; */
+        min-width: 240px;
+        max-width: 420px;
+        padding: 28px;
+        /* margin-bottom:80px; */
+    }
+
+    .form-group {
+        margin-bottom: 14px;
+    }
+
+    .form-input {
+        width: 100%;
+        padding: 10px 10px;
+        font-size: 16px;
+        background: #efefef;
+        border: 1.5px solid #d1d5db;
+        border-radius: 24px;
+        outline: none;
+        transition: 0.25s ease;
+    }
+
+        .form-input:focus {
+            border-color: #6366f1;
+            box-shadow: 0 0 8px #cfbade;
+        }
+
+    .form-label {
+        margin: 0 10px;
+        color: #6b7280;
+        font-size: 16px;
+    }
+
+    .form-btn-div {
+        display: flex;
+        justify-content: center;
+    }
+
+    .form-btn {
+        padding: 12px 50px;
+        border-radius: 30px;
+        background-color: #1ABC9C; /* Turquoise */
+        color: #fff;
+    }
+
+        .form-btn:hover {
+            background-color: #f1f1f1;
+            color: #1ABC9C;
+            border: 1px solid #1ABC9C;
+        }
+
+        .contact-card{
+            text-align:start;
+            display:flex;
+            justify-content:center;
+            align-items:start;
+            flex-direction:column;
+            /* padding-top:14px; */
+        }
+
+
+    .contact-card-img{
+         /* max-width:max-content; */
+    }
+
+        .contact-card-img img{
+            width:560px;
+            border-radius:7px;
+        }
+</style>
+<div class="contact-banner animate-on-scroll animate-right">
+    <div class="contact-content ">
+        <h2 class="section-title pt-10 animate-on-scroll animate-top">Contact Us</h2>
+        <h3 class="section-title-second animate-on-scroll animate-bottom">We’re Here to Support Your Giving Journey</h3>
+        <p class="animate-on-scroll animate-bottom sub-para">
+            Have a question, need assistance, or want to collaborate with us? We’re here to help. Use the contact form below to share your message, and our team will get back to you as soon as possible. Whether it’s general inquiries, support, feedback, or partnership opportunities, we value every message and are committed to providing clear and timely responses. Your communication helps us improve and serve you better.
+        </p>
+        @* <a class="bt btn-pri mb-3" href="contact">Contact Now</a> *@
+    </div>
+</div>
+
+<div class="custom-container">
+
+    <div class="text-center py-5">
+        <h1 class="section-title">Get in Touch with GiveAid</h1>
+        <p class="sub-para">
+            We’re here to support you every step of the way. Whether you have questions about donations, need help with our platform, or want to partner with GiveAid in making a positive impact, we’d love to hear from you. Reach out using the form below, and our team will respond promptly to ensure your concerns are addressed with care, clarity, and transparency.
+        </p>
+    </div>
+    <div class="custom-card-grid-2">
+
+    <div class="contact-card">
+        @* <h2 class="about-pri-title" style="font-size:24px;" >Get in Touch</h2>  *@
+            <h3 class="section-title-second" style="font-size:24px;">Reach Out Anytime</h3>
+        <p>Have a question about donations, causes, or your account? Our support team is dedicated to answering your queries and guiding you every step of the way. Simply fill out the contact form or send us a message—we’ll get back to you as soon as possible.</p>
+    </div>
+        <div class="contact-card-img">
+            <img src="~/images/contact2.png" alt="Alternate Text" />
+        </div>
+
+
+        <div class="contact-card-img">
+        <img src="~/images/contact3.png" alt="Alternate Text" />
+        </div>
+        <div class="contact-card">
+        <h2 class="about-pri-title" style="font-size:24px;">Partner With Us</h2>
+        <h3 class="section-title-second">Let’s Make a Difference Together</h3>
+        <p>If you're an organization or community initiative looking to collaborate, we’d love to hear from you. Together, we can amplify impact and create meaningful change for people in need.</p>
+    </div>
+        <div class="contact-card">
+        <h2 class="about-pri-title" style="font-size:24px;">Support & Assistance</h2>
+        <h3 class="section-title-second">Your Satisfaction Is Our Priority</h3>
+        <p>From technical issues to general inquiries, we’re committed to providing fast, friendly, and reliable support. No matter the question, we’re here to ensure your experience with GiveAid is smooth, secure, and positive.</p>
+    </div>
+        <div class="contact-card-img mb-4">
+        <img src="~/images/contact4.png" alt="Alternate Text" />
+    </div>
+    </div>
+
+        <div>
+            <h1 class="section-title">Contact Now</h1>
+        <p style="color:#3d7065;">
+            Find us at our office location or send us a message using the form below. We look forward to connecting with you!
+            </p>
+    <div style="position:relative; width:100%;">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14478.776773587095!2d67.04985542659377!3d24.874292046718892!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33e92f5ea5e45%3A0xab49a7001c560e00!2sPlot%20156%20K%2C%20Block%202%20PECHS%2C%20Karachi%2C%20Pakistan!5e0!3m2!1sen!2s!4v1765395240575!5m2!1sen!2s" width="1160" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+            <div class="register-form" id="contact">
+                <form asp-action="Submit" method="post">
+                    <div class="form-group">
+                        <label asp-for="FullName" class="form-label"></label>
+                        <input asp-for="FullName" class="form-input" required placeholder="John Doe" />
+                        <span asp-validation-for="FullName" class="error-msg"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label asp-for="Email" class="form-label"></label>
+                        <input asp-for="Email" type="email" class="form-input" required placeholder="example@mail.com" />
+                        <span asp-validation-for="Email" class="error-msg"></span>
+                    </div>
+
+                    <div class="">
+                        <label asp-for="Message" class="form-label"></label>
+                        <textarea asp-for="Message" class="form-input" rows="3" required placeholder="hi, feels free to ask...."></textarea>
+                        <span asp-validation-for="Message" class="error-msg"></span>
+                    </div>
+
+                    <div class="form-btn-div mb-2">
+                        <button type="submit" class="bt form-btn mt-4">Send Message</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,36 @@
+﻿@model IEnumerable<GiveAid.Application.DTOs.About.AboutSectionListDto>
+<h2>About Sections</h2>
+
+<a asp-action="Create" class="btn btn-primary mb-3">Create New Section</a>
+<a asp-action="Restore" class="btn btn-secondary mb-3 ms-2">Deleted Sections</a>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Key</th>
+            <th>Updated</th>
+            <th>Images</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var s in Model)
+        {
+            <tr>
+                <td>@s.Title</td>
+                <td>@s.Key</td>
+                <td>@s.UpdatedAt.ToString("yyyy-MM-dd")</td>
+                <td>@s.ImageCount</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@s.Id" class="btn btn-sm btn-info">Details</a>
+                    <a asp-action="Edit" asp-route-id="@s.Id" class="btn btn-sm btn-warning">Edit</a>
+                                    <a asp-action="Delete" asp-route-id="@s.Id" class="btn btn-sm btn-danger">Delete</a>
+                    @* <form asp-action="Delete" asp-route-id="@s.Id" method="post" class="d-inline">
+                        <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('Soft delete this section?')">Delete</button>
+                    </form> *@
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

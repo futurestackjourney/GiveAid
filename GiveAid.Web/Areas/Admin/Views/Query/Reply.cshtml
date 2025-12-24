@@ -1,0 +1,13 @@
+﻿@model GiveAid.Application.DTOs.Query.QueryReplyAdminDto
+
+<h2>Reply to Query</h2>
+
+<form method="post">
+    <div class="form-group">
+        <label>Admin Reply</label>
+        <textarea asp-for="AdminReply" class="form-control"></textarea>
+        <span asp-validation-for="AdminReply" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-success mt-2">Submit Reply</button>
+</form>

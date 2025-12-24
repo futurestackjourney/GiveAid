@@ -1,0 +1,28 @@
+﻿@model GiveAid.Application.DTOs.About.AboutSectionDetailDto
+
+<h2>@Model.Title</h2>
+
+<div class="mb-3">
+    <div>@Html.Raw(Model.Content)</div>
+</div>
+
+@if (Model.Images.Any())
+{
+    <div class="mb-3">
+        <h5>Images</h5>
+        <div class="d-flex gap-2 flex-wrap">
+            @foreach (var img in Model.Images)
+            {
+                <div class="card p-1" style="width:150px;">
+                    <img src="@img.ImageUrl" class="img-fluid" style="height:100px; object-fit:cover" />
+                    <div class="mt-1 text-center">
+                        <form asp-action="RemoveImage" method="post">
+                            <input type="hidden" name="imageId" value="@img.Id" />
+                            <button class="btn btn-sm btn-danger" type="submit" onclick="return confirm('Remove this image?')">Remove</button>
+                        </form>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+}

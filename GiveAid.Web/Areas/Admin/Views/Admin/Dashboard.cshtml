@@ -1,0 +1,189 @@
+﻿@model GiveAid.Application.ViewModels.AdminDashboardViewModel
+@using System.Text.Json
+@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<div class="container-fluid mt-4">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold">Admin Dashboard</h2>
+    </div>
+
+    <div class="row g-3">
+        <div class="col-md-3">
+            <div class="card shadow-sm p-3 h-100 dashboard-card">
+                <div class="d-flex align-items-center">
+                    <div class="icon-box users"><i class="fas fa-users"></i></div>
+                    <div class="ms-3">
+                        <h4 class="fw-bold">@Model.TotalUsers</h4>
+                        <p class="text-muted mb-0">Total Users</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow-sm p-3 h-100 dashboard-card">
+                <div class="d-flex align-items-center">
+                    <div class="icon-box ngos"><i class="fas fa-hand-holding-heart"></i></div>
+                    <div class="ms-3">
+                        <h4 class="fw-bold">@Model.TotalNGOs</h4>
+                        <p class="text-muted mb-0">Registered NGOs</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow-sm p-3 h-100 dashboard-card">
+                <div class="d-flex align-items-center">
+                    <div class="icon-box sponsors"><i class="fas fa-donate"></i></div>
+                    <div class="ms-3">
+                        <h4 class="fw-bold">@Model.TotalSponsors</h4>
+                        <p class="text-muted mb-0">Sponsors</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow-sm p-3 h-100 dashboard-card">
+                <div class="d-flex align-items-center">
+                    <div class="icon-box donations"><i class="fas fa-money-bill-wave"></i></div>
+                    <div class="ms-3">
+                        <h4 class="fw-bold">@Model.TotalDonationAmount.ToString("C")</h4>
+                        <p class="text-muted mb-0">Total Donations</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Charts + Upcoming events -->
+    <div class="row mt-4 g-3">
+        <div class="col-lg-8">
+            <div class="card shadow-sm p-3">
+                <h5 class="fw-bold mb-3">User Growth (Last 6 months)</h5>
+                <canvas id="usersChart" height="120"></canvas>
+            </div>
+
+            <div class="card shadow-sm p-3 mt-3">
+                <h5 class="fw-bold mb-3">Users by Country</h5>
+                <canvas id="countryChart" height="120"></canvas>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card shadow-sm p-3 mb-3">
+                <h5 class="fw-bold mb-3">Upcoming Events</h5>
+
+                @if (Model.UpcomingEvents != null && Model.UpcomingEvents.Any())
+                {
+                    foreach (var e in Model.UpcomingEvents)
+                    {
+                        <div class="event-item mb-3">
+                            <h6 class="fw-bold">@e.Title</h6>
+                            <p class="text-muted">@e.EventDate.ToString("dd MMM yyyy")</p>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <p class="text-muted">No upcoming events.</p>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+    // User growth chart
+    const userLabels = @Html.Raw(JsonSerializer.Serialize(Model.UserGrowthLabels));
+    const userData = @Html.Raw(JsonSerializer.Serialize(Model.UserGrowthMonthly));
+
+    const ctxUsers = document.getElementById('usersChart').getContext('2d');
+    new Chart(ctxUsers, {
+        type: 'line',
+        data: {
+            labels: userLabels,
+            datasets: [{
+                label: 'New users',
+                data: userData,
+                fill: true,
+                tension: 0.4,
+                borderWidth: 2
+            }]
+        }
+    });
+
+    // Country chart
+    const countryLabels = @Html.Raw(JsonSerializer.Serialize(Model.UsersByCountry.Select(x => x.Country)));
+    const countryData = @Html.Raw(JsonSerializer.Serialize(Model.UsersByCountry.Select(x => x.Count)));
+
+    const ctxCountry = document.getElementById('countryChart').getContext('2d');
+    new Chart(ctxCountry, {
+        type: 'bar',
+        data: {
+            labels: countryLabels,
+            datasets: [{
+                label: 'Users',
+                data: countryData,
+                borderWidth: 1
+            }]
+        },
+        options: {
+            indexAxis: 'y'
+        }
+    });
+</script>
+
+<style>
+    .dashboard-card {
+        border-radius: 12px;
+        transition: 0.2s ease-in-out;
+        background: #fff;
+    }
+
+        .dashboard-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+        }
+
+    .icon-box {
+        width: 55px;
+        height: 55px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-size: 22px;
+    }
+
+        .icon-box.users {
+            background: #36A2EB;
+        }
+
+        .icon-box.ngos {
+            background: #1ABC9C;
+        }
+
+        .icon-box.sponsors {
+            background: #FFCE56;
+            color: #000;
+        }
+
+        .icon-box.donations {
+            background: #FF6384;
+        }
+
+    .event-item {
+        background: #f8f9fa;
+        padding: 12px;
+        border-radius: 8px;
+    }
+</style>

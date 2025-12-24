@@ -1,0 +1,50 @@
+﻿@model IEnumerable<GiveAid.Domain.Models.ContactMessage>
+
+<h2>Contact Messages</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Message</th>
+            <th>Status</th>
+            <th>Respond</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var m in Model)
+        {
+            <tr>
+                <td>@m.FullName</td>
+                <td>@m.Email</td>
+                <td>@m.Message</td>
+                <td>
+                    @if (m.IsResponded)
+                    {
+                        <span class="badge bg-success">Responded</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-warning">Pending</span>
+                    }
+                </td>
+                <td>
+                    @if (!m.IsResponded)
+                    {
+                        <form asp-action="Respond" method="post">
+                            <input type="hidden" name="id" value="@m.Id" />
+                            <textarea name="response" class="form-control" required></textarea>
+                            <button class="btn btn-primary mt-2">Send Reply</button>
+                        </form>
+                    }
+                    else
+                    {
+                        @m.AdminResponse
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

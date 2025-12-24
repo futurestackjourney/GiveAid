@@ -1,0 +1,82 @@
+﻿@model GiveAid.Application.DTOs.Auth.LoginDto
+
+@{
+    ViewData["Title"] = "Login";
+}
+@* jonathan-ramalho-FG0-eeubikU-unsplash *@
+
+<div class="register-container py-10">
+    @* <div class="auth-overlay"><div> *@
+    <div class="auth-form-login my-5">
+
+   <div>
+       <div class="img-container">
+           @if (User.Identity.IsAuthenticated)
+           {
+           <img src="" alt="">
+           }else{
+           <div class="img-icon">
+               <i class="bi bi-person profile-icon"></i>
+           </div>
+           }
+       </div>
+
+        @* <h2 class="text-center">Login</h2> *@
+    @if (TempData["success"] != null)
+{
+    <div class="alert alert-success">@TempData["success"]</div>
+}
+    <!-- Validation Summary -->
+    @if (!ViewData.ModelState.IsValid)
+    {
+        <div class="alert alert-danger">
+            @Html.ValidationSummary(false)
+        </div>
+    }
+
+    <form asp-action="Login" method="post">
+        @Html.AntiForgeryToken()
+
+        <!-- Email -->
+        <div class="auth-group mb-3 mt-5">
+            <label asp-for="Email" class="auth-label"></label>
+            <input asp-for="Email" class="auth-input" placeholder="Enter your email" />
+            <span class="error-msg" asp-validation-for="Email"></span>
+        </div>
+
+        <!-- Password -->
+            <div class="auth-group mb-3">
+            <div class="password-field">
+            <label asp-for="Password" class="auth-label"></label> 
+            <input asp-for="Password" id="password" class="auth-input" placeholder="Enter your password" type="password" />
+            <i id="togglePassword" style="display:none;" class="bi bi-eye-slash"></i>
+            <span class="error-msg" asp-validation-for="Password"></span>
+        </div>
+            </div>
+      
+
+        <!-- Remember Me -->
+        <div class="auth-form-check mb-3 d-flex justify-content-between px-4">
+           <div>
+                <label class="custom-checkbox">
+                    <input asp-for="RememberMe" type="checkbox">
+                    <span class="checkmark"></span>
+                    @Html.DisplayNameFor(m => m.RememberMe)
+                </label>
+           </div>
+             <a class="auth-link" asp-area="" asp-controller="Auth" asp-action="ForgotPassword">Forgot Password</a>
+        </div>
+
+        <!-- Submit -->
+       <div class="auth-btn-div">
+            <button type="submit" class="bt auth-button">Login</button>
+       </div>
+
+       </form>  
+   </div>
+    </div>
+</div>
+
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}

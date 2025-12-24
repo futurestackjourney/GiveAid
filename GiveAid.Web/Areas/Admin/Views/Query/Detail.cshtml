@@ -1,0 +1,17 @@
+﻿@model GiveAid.Application.DTOs.Query.QueryDetailAdminDto
+
+<h2>Query Detail</h2>
+
+<p><strong>User:</strong> @Model.UserName (@Model.UserEmail)</p>
+<p><strong>Subject:</strong> @Model.Subject</p>
+<p><strong>Message:</strong> @Model.Message</p>
+<hr />
+
+@if (Model.AdminReply != null)
+{
+    <p><strong>Admin Reply:</strong> @Model.AdminReply</p>
+}
+else
+{
+    <a class="btn btn-primary" href="@Url.Action("Reply", new { id = Model.Id })">Reply</a>
+}

@@ -1,0 +1,26 @@
+﻿@model IEnumerable<GiveAid.Domain.Models.GalleryItem>
+
+@{
+    ViewData["Title"] = "Gallery";
+}
+
+<div class="custom-container pb-5">
+
+    <h2 class="pt-10 section-title animate-on-scroll animate-left">Moments of Hope Captured</h2>
+    <p class="section-title-second animate-on-scroll animate-left">Every image reflects a story of kindness and change.</p>
+<div class="custom-card-grid-3">
+    @foreach (var item in Model)
+    {
+            <div class="custom-card animate-on-scroll animate-bottom">
+        <img src="@item.ImageUrl" alt="images" style="width:330px; object-fit:cover; border-radius:8px;">
+        @if (!string.IsNullOrEmpty(item.Caption))
+            {
+                <h3>@item.Caption</h3>
+            }
+         <small class="text-muted">
+            @item.CreatedAt.ToShortDateString()
+        </small>
+    </div>
+    }
+</div>
+</div>

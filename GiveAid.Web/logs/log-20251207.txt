@@ -1,0 +1,887 @@
+2025-12-07 01:04:10.043 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 01:04:10.089 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 01:04:13.822 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 01:04:14.124 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 01:04:14.530 [INF] <<< RESPONSE: GET / | Status: 200 | 405ms | Client: ::1
+2025-12-07 01:04:14.537 [INF] HTTP GET / responded 200 in 706.0751 ms
+2025-12-07 01:04:14.548 [INF] <<< RESPONSE: GET / | Status: 200 | 739ms | Client: ::1
+2025-12-07 01:04:14.571 [INF] >>> REQUEST: GET /images/logo.png | Client: ::1
+2025-12-07 01:04:14.571 [INF] >>> REQUEST: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Client: ::1
+2025-12-07 01:04:14.571 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-07 01:04:14.571 [INF] >>> REQUEST: GET /lib/bootstrap/dist/css/bootstrap.min.css | Client: ::1
+2025-12-07 01:04:14.581 [INF] >>> REQUEST: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Client: ::1
+2025-12-07 01:04:14.590 [INF] >>> REQUEST: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Client: ::1
+2025-12-07 01:04:14.594 [INF] >>> REQUEST: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Client: ::1
+2025-12-07 01:04:14.594 [INF] >>> REQUEST: GET /lib/jquery/dist/jquery.min.js | Client: ::1
+2025-12-07 01:04:14.594 [INF] >>> REQUEST: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Client: ::1
+2025-12-07 01:04:14.594 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-07 01:04:14.604 [INF] >>> REQUEST: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Client: ::1
+2025-12-07 01:04:14.608 [INF] >>> REQUEST: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Client: ::1
+2025-12-07 01:04:14.612 [INF] >>> REQUEST: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Client: ::1
+2025-12-07 01:04:14.615 [INF] >>> REQUEST: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Client: ::1
+2025-12-07 01:04:14.615 [INF] >>> REQUEST: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Client: ::1
+2025-12-07 01:04:14.616 [INF] >>> REQUEST: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Client: ::1
+2025-12-07 01:04:14.636 [INF] >>> REQUEST: GET /images/flood.jpg | Client: ::1
+2025-12-07 01:04:14.639 [INF] HTTP GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png responded 200 in 27.0345 ms
+2025-12-07 01:04:14.644 [INF] HTTP GET /css/site.css responded 200 in 66.3872 ms
+2025-12-07 01:04:14.644 [INF] HTTP GET /js/site.js responded 200 in 34.0261 ms
+2025-12-07 01:04:14.647 [INF] HTTP GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png responded 200 in 50.3469 ms
+2025-12-07 01:04:14.651 [INF] >>> REQUEST: GET /images/orphans.jpg | Client: ::1
+2025-12-07 01:04:14.663 [INF] <<< RESPONSE: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Status: 200 | 58ms | Client: ::1
+2025-12-07 01:04:14.666 [INF] >>> REQUEST: GET /images/education.jpg | Client: ::1
+2025-12-07 01:04:14.667 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 95ms | Client: ::1
+2025-12-07 01:04:14.673 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 78ms | Client: ::1
+2025-12-07 01:04:14.677 [INF] <<< RESPONSE: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Status: 200 | 87ms | Client: ::1
+2025-12-07 01:04:14.682 [INF] >>> REQUEST: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Client: ::1
+2025-12-07 01:04:14.684 [INF] >>> REQUEST: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Client: ::1
+2025-12-07 01:04:14.687 [INF] >>> REQUEST: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Client: ::1
+2025-12-07 01:04:14.692 [INF] >>> REQUEST: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Client: ::1
+2025-12-07 01:04:14.702 [INF] HTTP GET /images/logo.png responded 200 in 127.9704 ms
+2025-12-07 01:04:14.725 [INF] <<< RESPONSE: GET /images/logo.png | Status: 200 | 153ms | Client: ::1
+2025-12-07 01:04:14.729 [INF] HTTP GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png responded 200 in 130.2871 ms
+2025-12-07 01:04:14.733 [INF] HTTP GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png responded 200 in 118.8091 ms
+2025-12-07 01:04:14.741 [INF] <<< RESPONSE: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Status: 200 | 147ms | Client: ::1
+2025-12-07 01:04:14.744 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 135.0088 ms
+2025-12-07 01:04:14.748 [INF] HTTP GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png responded 200 in 172.0735 ms
+2025-12-07 01:04:14.749 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 159.0101 ms
+2025-12-07 01:04:14.764 [INF] <<< RESPONSE: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Status: 200 | 156ms | Client: ::1
+2025-12-07 01:04:14.791 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Status: 200 | 197ms | Client: ::1
+2025-12-07 01:04:14.802 [INF] <<< RESPONSE: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Status: 200 | 230ms | Client: ::1
+2025-12-07 01:04:14.811 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/css/bootstrap.min.css | Status: 200 | 239ms | Client: ::1
+2025-12-07 01:04:14.821 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 215.7732 ms
+2025-12-07 01:04:14.841 [INF] HTTP GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png responded 200 in 245.7311 ms
+2025-12-07 01:04:14.843 [INF] <<< RESPONSE: GET /lib/jquery/dist/jquery.min.js | Status: 200 | 249ms | Client: ::1
+2025-12-07 01:04:14.855 [INF] <<< RESPONSE: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Status: 200 | 273ms | Client: ::1
+2025-12-07 01:04:14.874 [INF] HTTP GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png responded 200 in 255.0593 ms
+2025-12-07 01:04:14.910 [INF] <<< RESPONSE: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Status: 200 | 298ms | Client: ::1
+2025-12-07 01:04:14.954 [INF] HTTP GET /images/education.jpg responded 200 in 272.4954 ms
+2025-12-07 01:04:14.965 [INF] <<< RESPONSE: GET /images/education.jpg | Status: 200 | 299ms | Client: ::1
+2025-12-07 01:04:14.975 [INF] HTTP GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg responded 200 in 282.2762 ms
+2025-12-07 01:04:14.975 [INF] HTTP GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg responded 200 in 277.9362 ms
+2025-12-07 01:04:14.983 [INF] HTTP GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg responded 200 in 359.8680 ms
+2025-12-07 01:04:14.990 [INF] HTTP GET /images/flood.jpg responded 200 in 345.2734 ms
+2025-12-07 01:04:14.993 [INF] HTTP GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg responded 200 in 368.0765 ms
+2025-12-07 01:04:14.993 [INF] HTTP GET /images/orphans.jpg responded 200 in 314.4399 ms
+2025-12-07 01:04:14.994 [INF] <<< RESPONSE: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Status: 200 | 312ms | Client: ::1
+2025-12-07 01:04:14.998 [INF] <<< RESPONSE: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Status: 200 | 305ms | Client: ::1
+2025-12-07 01:04:15.008 [INF] <<< RESPONSE: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Status: 200 | 392ms | Client: ::1
+2025-12-07 01:04:15.011 [INF] HTTP GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg responded 200 in 315.0294 ms
+2025-12-07 01:04:15.021 [INF] <<< RESPONSE: GET /images/flood.jpg | Status: 200 | 384ms | Client: ::1
+2025-12-07 01:04:15.056 [INF] <<< RESPONSE: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Status: 200 | 441ms | Client: ::1
+2025-12-07 01:04:15.061 [INF] HTTP GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg responded 200 in 366.3221 ms
+2025-12-07 01:04:15.062 [INF] <<< RESPONSE: GET /images/orphans.jpg | Status: 200 | 410ms | Client: ::1
+2025-12-07 01:04:15.076 [INF] <<< RESPONSE: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Status: 200 | 389ms | Client: ::1
+2025-12-07 01:04:15.088 [INF] <<< RESPONSE: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Status: 200 | 403ms | Client: ::1
+2025-12-07 01:04:15.177 [INF] HTTP GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg responded 200 in 549.4973 ms
+2025-12-07 01:04:15.181 [INF] <<< RESPONSE: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Status: 200 | 565ms | Client: ::1
+2025-12-07 01:04:15.218 [INF] >>> REQUEST: GET /images/hero-bg.jpg | Client: ::1
+2025-12-07 01:04:15.420 [INF] HTTP GET /images/hero-bg.jpg responded 200 in 200.1875 ms
+2025-12-07 01:04:15.426 [INF] <<< RESPONSE: GET /images/hero-bg.jpg | Status: 200 | 207ms | Client: ::1
+2025-12-07 01:04:15.912 [INF] >>> REQUEST: GET /images/headlogo.png | Client: ::1
+2025-12-07 01:04:15.935 [INF] >>> REQUEST: GET /images/headlogo.png | Client: ::1
+2025-12-07 01:04:15.940 [INF] <<< RESPONSE: GET /images/headlogo.png | Status: 404 | 4ms | Client: ::1
+2025-12-07 01:04:15.951 [INF] HTTP GET /images/headlogo.png responded 404 in 37.2099 ms
+2025-12-07 01:04:15.958 [INF] <<< RESPONSE: GET /images/headlogo.png | Status: 404 | 46ms | Client: ::1
+2025-12-07 01:04:17.060 [INF] >>> REQUEST: GET /error/statuscode/200 | Client: ::1
+2025-12-07 01:04:17.095 [INF] >>> REQUEST: GET /error/statuscode/200 | Client: ::1
+2025-12-07 01:04:17.250 [INF] >>> REQUEST: GET /Auth/ResetPassword | Client: ::1
+2025-12-07 01:04:17.256 [INF] >>> REQUEST: GET /Auth/ResetPassword | Client: ::1
+2025-12-07 01:04:17.316 [INF] <<< RESPONSE: GET /error/statuscode/200 | Status: 200 | 220ms | Client: ::1
+2025-12-07 01:04:17.318 [INF] HTTP GET /error/statuscode/200 responded 200 in 253.6587 ms
+2025-12-07 01:04:17.322 [INF] <<< RESPONSE: GET /error/statuscode/200 | Status: 200 | 262ms | Client: ::1
+2025-12-07 01:04:17.330 [INF] <<< RESPONSE: GET /Auth/ResetPassword | Status: 200 | 74ms | Client: ::1
+2025-12-07 01:04:17.342 [INF] HTTP GET /Auth/ResetPassword responded 200 in 88.6904 ms
+2025-12-07 01:04:17.349 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-07 01:04:17.358 [INF] <<< RESPONSE: GET /Auth/ResetPassword | Status: 200 | 107ms | Client: ::1
+2025-12-07 01:04:17.414 [INF] HTTP GET /images/somethingwentwrong.png responded 200 in 54.6724 ms
+2025-12-07 01:04:17.422 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 200 | 73ms | Client: ::1
+2025-12-07 01:04:18.162 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 01:04:18.191 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 01:04:18.232 [INF] Login page visited.
+2025-12-07 01:04:18.324 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 133ms | Client: ::1
+2025-12-07 01:04:18.332 [INF] HTTP GET /Auth/Login responded 200 in 145.7497 ms
+2025-12-07 01:04:18.339 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 176ms | Client: ::1
+2025-12-07 01:04:18.557 [INF] >>> REQUEST: GET /lib/jquery-validation/dist/jquery.validate.min.js | Client: ::1
+2025-12-07 01:04:18.591 [INF] >>> REQUEST: GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js | Client: ::1
+2025-12-07 01:04:18.660 [INF] HTTP GET /lib/jquery-validation/dist/jquery.validate.min.js responded 200 in 94.8033 ms
+2025-12-07 01:04:18.674 [INF] <<< RESPONSE: GET /lib/jquery-validation/dist/jquery.validate.min.js | Status: 200 | 117ms | Client: ::1
+2025-12-07 01:04:18.692 [INF] HTTP GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js responded 200 in 99.5261 ms
+2025-12-07 01:04:18.699 [INF] <<< RESPONSE: GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js | Status: 200 | 108ms | Client: ::1
+2025-12-07 01:04:19.344 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 01:04:19.353 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 01:04:19.398 [INF] <<< RESPONSE: GET / | Status: 200 | 45ms | Client: ::1
+2025-12-07 01:04:19.401 [INF] HTTP GET / responded 200 in 53.5800 ms
+2025-12-07 01:04:19.408 [INF] <<< RESPONSE: GET / | Status: 200 | 63ms | Client: ::1
+2025-12-07 01:04:23.181 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-07 01:04:23.201 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-07 01:04:23.271 [INF] <<< RESPONSE: GET /Query | Status: 200 | 70ms | Client: ::1
+2025-12-07 01:04:23.274 [INF] HTTP GET /Query responded 200 in 90.4603 ms
+2025-12-07 01:04:23.281 [INF] <<< RESPONSE: GET /Query | Status: 200 | 100ms | Client: ::1
+2025-12-07 01:04:23.295 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-07 01:04:23.304 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-07 01:04:23.332 [INF] <<< RESPONSE: GET /Query | Status: 200 | 28ms | Client: ::1
+2025-12-07 01:04:23.335 [INF] HTTP GET /Query responded 200 in 35.7408 ms
+2025-12-07 01:04:23.340 [INF] <<< RESPONSE: GET /Query | Status: 200 | 44ms | Client: ::1
+2025-12-07 01:04:31.383 [INF] >>> REQUEST: GET /Query/Create | Client: ::1
+2025-12-07 01:04:31.389 [INF] >>> REQUEST: GET /Query/Create | Client: ::1
+2025-12-07 01:04:31.412 [INF] <<< RESPONSE: GET /Query/Create | Status: 200 | 22ms | Client: ::1
+2025-12-07 01:04:31.414 [INF] HTTP GET /Query/Create responded 200 in 28.3108 ms
+2025-12-07 01:04:31.419 [INF] <<< RESPONSE: GET /Query/Create | Status: 200 | 35ms | Client: ::1
+2025-12-07 01:04:31.425 [INF] >>> REQUEST: GET /Query/Create | Client: ::1
+2025-12-07 01:04:31.428 [INF] >>> REQUEST: GET /Query/Create | Client: ::1
+2025-12-07 01:04:31.433 [INF] <<< RESPONSE: GET /Query/Create | Status: 200 | 4ms | Client: ::1
+2025-12-07 01:04:31.435 [INF] HTTP GET /Query/Create responded 200 in 8.2475 ms
+2025-12-07 01:04:31.440 [INF] <<< RESPONSE: GET /Query/Create | Status: 200 | 15ms | Client: ::1
+2025-12-07 01:04:32.960 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-07 01:04:32.964 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-07 01:04:32.974 [INF] <<< RESPONSE: GET /Query | Status: 200 | 9ms | Client: ::1
+2025-12-07 01:04:32.975 [INF] HTTP GET /Query responded 200 in 12.8437 ms
+2025-12-07 01:04:32.988 [INF] <<< RESPONSE: GET /Query | Status: 200 | 27ms | Client: ::1
+2025-12-07 01:04:33.792 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 01:04:33.795 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 01:04:33.811 [INF] <<< RESPONSE: GET / | Status: 200 | 16ms | Client: ::1
+2025-12-07 01:04:33.813 [INF] HTTP GET / responded 200 in 18.5695 ms
+2025-12-07 01:04:33.821 [INF] <<< RESPONSE: GET / | Status: 200 | 28ms | Client: ::1
+2025-12-07 18:41:46.726 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 18:41:46.887 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 18:41:54.382 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 18:41:54.461 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 18:41:55.250 [INF] <<< RESPONSE: GET / | Status: 200 | 789ms | Client: ::1
+2025-12-07 18:41:55.277 [INF] HTTP GET / responded 200 in 877.5503 ms
+2025-12-07 18:41:55.297 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-07 18:41:55.308 [INF] <<< RESPONSE: GET / | Status: 200 | 941ms | Client: ::1
+2025-12-07 18:41:55.316 [INF] HTTP GET /css/site.css responded 304 in 7.4406 ms
+2025-12-07 18:41:55.327 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 30ms | Client: ::1
+2025-12-07 18:41:55.382 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-07 18:41:55.397 [INF] HTTP GET /js/site.js responded 304 in 0.7458 ms
+2025-12-07 18:41:55.407 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 24ms | Client: ::1
+2025-12-07 18:41:55.958 [INF] >>> REQUEST: GET /images/headlogo.png | Client: ::1
+2025-12-07 18:41:55.972 [INF] >>> REQUEST: GET /images/headlogo.png | Client: ::1
+2025-12-07 18:41:55.976 [INF] <<< RESPONSE: GET /images/headlogo.png | Status: 404 | 4ms | Client: ::1
+2025-12-07 18:41:55.981 [INF] HTTP GET /images/headlogo.png responded 404 in 18.0333 ms
+2025-12-07 18:41:55.991 [INF] <<< RESPONSE: GET /images/headlogo.png | Status: 404 | 32ms | Client: ::1
+2025-12-07 18:42:24.847 [INF] >>> REQUEST: GET /error/statuscode/200 | Client: ::1
+2025-12-07 18:42:24.862 [INF] >>> REQUEST: GET /error/statuscode/200 | Client: ::1
+2025-12-07 18:42:25.051 [INF] <<< RESPONSE: GET /error/statuscode/200 | Status: 200 | 189ms | Client: ::1
+2025-12-07 18:42:25.055 [INF] HTTP GET /error/statuscode/200 responded 200 in 204.2170 ms
+2025-12-07 18:42:25.064 [INF] <<< RESPONSE: GET /error/statuscode/200 | Status: 200 | 216ms | Client: ::1
+2025-12-07 18:42:25.092 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-07 18:42:25.099 [INF] HTTP GET /images/somethingwentwrong.png responded 304 in 1.5566 ms
+2025-12-07 18:42:25.108 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 304 | 15ms | Client: ::1
+2025-12-07 18:42:59.820 [INF] >>> REQUEST: GET /error/statuscode/200 | Client: ::1
+2025-12-07 18:42:59.827 [INF] >>> REQUEST: GET /error/statuscode/200 | Client: ::1
+2025-12-07 18:42:59.841 [INF] <<< RESPONSE: GET /error/statuscode/200 | Status: 200 | 13ms | Client: ::1
+2025-12-07 18:42:59.846 [INF] HTTP GET /error/statuscode/200 responded 200 in 21.4127 ms
+2025-12-07 18:42:59.856 [INF] <<< RESPONSE: GET /error/statuscode/200 | Status: 200 | 35ms | Client: ::1
+2025-12-07 18:43:06.356 [INF] >>> REQUEST: GET /error/statuscode/404 | Client: ::1
+2025-12-07 18:43:06.361 [INF] >>> REQUEST: GET /error/statuscode/404 | Client: ::1
+2025-12-07 18:43:06.367 [INF] <<< RESPONSE: GET /error/statuscode/404 | Status: 404 | 5ms | Client: ::1
+2025-12-07 18:43:06.370 [INF] HTTP GET /error/statuscode/404 responded 404 in 9.4641 ms
+2025-12-07 18:43:06.381 [INF] <<< RESPONSE: GET /error/statuscode/404 | Status: 404 | 24ms | Client: ::1
+2025-12-07 18:43:18.193 [INF] >>> REQUEST: GET /error/statuscode/400 | Client: ::1
+2025-12-07 18:43:18.197 [INF] >>> REQUEST: GET /error/statuscode/400 | Client: ::1
+2025-12-07 18:43:18.205 [INF] <<< RESPONSE: GET /error/statuscode/400 | Status: 400 | 7ms | Client: ::1
+2025-12-07 18:43:18.208 [INF] HTTP GET /error/statuscode/400 responded 400 in 11.6561 ms
+2025-12-07 18:43:18.219 [INF] <<< RESPONSE: GET /error/statuscode/400 | Status: 400 | 26ms | Client: ::1
+2025-12-07 18:43:25.513 [INF] >>> REQUEST: GET /error/statuscode/401 | Client: ::1
+2025-12-07 18:43:25.518 [INF] >>> REQUEST: GET /error/statuscode/401 | Client: ::1
+2025-12-07 18:43:25.524 [INF] <<< RESPONSE: GET /error/statuscode/401 | Status: 401 | 6ms | Client: ::1
+2025-12-07 18:43:25.529 [INF] HTTP GET /error/statuscode/401 responded 401 in 11.5595 ms
+2025-12-07 18:43:25.539 [INF] <<< RESPONSE: GET /error/statuscode/401 | Status: 401 | 26ms | Client: ::1
+2025-12-07 18:46:40.110 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 18:46:40.184 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 18:46:43.139 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 18:46:43.255 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 18:46:43.809 [INF] <<< RESPONSE: GET / | Status: 200 | 554ms | Client: ::1
+2025-12-07 18:46:43.819 [INF] HTTP GET / responded 200 in 664.0191 ms
+2025-12-07 18:46:43.836 [INF] <<< RESPONSE: GET / | Status: 200 | 713ms | Client: ::1
+2025-12-07 18:48:43.049 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 18:48:43.128 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 18:48:45.522 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 18:48:45.603 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 18:48:46.116 [INF] <<< RESPONSE: GET / | Status: 200 | 513ms | Client: ::1
+2025-12-07 18:48:46.129 [INF] HTTP GET / responded 200 in 590.2842 ms
+2025-12-07 18:48:46.152 [INF] <<< RESPONSE: GET / | Status: 200 | 643ms | Client: ::1
+2025-12-07 18:49:04.569 [INF] >>> REQUEST: GET /error/statuscode/401 | Client: ::1
+2025-12-07 18:49:04.579 [INF] >>> REQUEST: GET /error/statuscode/401 | Client: ::1
+2025-12-07 18:49:04.815 [INF] <<< RESPONSE: GET /error/statuscode/401 | Status: 401 | 236ms | Client: ::1
+2025-12-07 18:49:04.820 [INF] HTTP GET /error/statuscode/401 responded 401 in 246.8208 ms
+2025-12-07 18:49:04.829 [INF] <<< RESPONSE: GET /error/statuscode/401 | Status: 401 | 260ms | Client: ::1
+2025-12-07 18:49:04.927 [INF] >>> REQUEST: GET /images/Nav-logo.png | Client: ::1
+2025-12-07 18:49:05.003 [INF] HTTP GET /images/Nav-logo.png responded 200 in 71.3167 ms
+2025-12-07 18:49:05.014 [INF] <<< RESPONSE: GET /images/Nav-logo.png | Status: 200 | 86ms | Client: ::1
+2025-12-07 18:50:14.033 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:50:14.062 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:50:14.125 [INF] Login page visited.
+2025-12-07 18:50:14.298 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 236ms | Client: ::1
+2025-12-07 18:50:14.303 [INF] HTTP GET /Auth/Login responded 200 in 260.9174 ms
+2025-12-07 18:50:14.312 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 278ms | Client: ::1
+2025-12-07 18:50:19.325 [INF] >>> REQUEST: GET /error/statuscode/401 | Client: ::1
+2025-12-07 18:50:19.332 [INF] >>> REQUEST: GET /error/statuscode/401 | Client: ::1
+2025-12-07 18:50:19.377 [INF] <<< RESPONSE: GET /error/statuscode/401 | Status: 401 | 45ms | Client: ::1
+2025-12-07 18:50:19.382 [INF] HTTP GET /error/statuscode/401 responded 401 in 51.6579 ms
+2025-12-07 18:50:19.392 [INF] <<< RESPONSE: GET /error/statuscode/401 | Status: 401 | 66ms | Client: ::1
+2025-12-07 18:50:21.414 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:50:21.423 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:50:21.459 [INF] Login page visited.
+2025-12-07 18:50:21.474 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 51ms | Client: ::1
+2025-12-07 18:50:21.479 [INF] HTTP GET /Auth/Login responded 200 in 60.7209 ms
+2025-12-07 18:50:21.489 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 75ms | Client: ::1
+2025-12-07 18:52:17.009 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 18:52:17.072 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 18:52:19.366 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:52:19.445 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:52:19.485 [INF] Login page visited.
+2025-12-07 18:52:19.754 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 309ms | Client: ::1
+2025-12-07 18:52:19.765 [INF] HTTP GET /Auth/Login responded 200 in 383.2131 ms
+2025-12-07 18:52:19.787 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 440ms | Client: ::1
+2025-12-07 18:53:04.880 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 18:53:05.011 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 18:53:07.965 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:53:08.054 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:53:08.094 [INF] Login page visited.
+2025-12-07 18:53:08.354 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 300ms | Client: ::1
+2025-12-07 18:53:08.364 [INF] HTTP GET /Auth/Login responded 200 in 383.2675 ms
+2025-12-07 18:53:08.386 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 443ms | Client: ::1
+2025-12-07 18:53:11.108 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:53:11.123 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:53:11.150 [INF] Login page visited.
+2025-12-07 18:53:11.173 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 50ms | Client: ::1
+2025-12-07 18:53:11.178 [INF] HTTP GET /Auth/Login responded 200 in 64.3585 ms
+2025-12-07 18:53:11.190 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 81ms | Client: ::1
+2025-12-07 18:53:11.815 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:53:11.824 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:53:11.842 [INF] Login page visited.
+2025-12-07 18:53:11.855 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 31ms | Client: ::1
+2025-12-07 18:53:11.860 [INF] HTTP GET /Auth/Login responded 200 in 40.0536 ms
+2025-12-07 18:53:11.870 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 54ms | Client: ::1
+2025-12-07 18:54:02.709 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:54:02.715 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:54:02.722 [INF] Login page visited.
+2025-12-07 18:54:02.733 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 18ms | Client: ::1
+2025-12-07 18:54:02.737 [INF] HTTP GET /Auth/Login responded 200 in 23.3320 ms
+2025-12-07 18:54:02.749 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 40ms | Client: ::1
+2025-12-07 18:54:03.358 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:54:03.363 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:54:03.368 [INF] Login page visited.
+2025-12-07 18:54:03.379 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 16ms | Client: ::1
+2025-12-07 18:54:03.383 [INF] HTTP GET /Auth/Login responded 200 in 20.8264 ms
+2025-12-07 18:54:03.394 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 36ms | Client: ::1
+2025-12-07 18:54:07.121 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:54:07.127 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:54:07.138 [INF] Login page visited.
+2025-12-07 18:54:07.254 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 127ms | Client: ::1
+2025-12-07 18:54:07.259 [INF] HTTP GET /Auth/Login responded 200 in 133.0156 ms
+2025-12-07 18:54:07.269 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 147ms | Client: ::1
+2025-12-07 18:54:07.351 [INF] >>> REQUEST: GET /images/head-logo.png | Client: ::1
+2025-12-07 18:54:07.393 [INF] HTTP GET /images/head-logo.png responded 200 in 36.6641 ms
+2025-12-07 18:54:07.401 [INF] <<< RESPONSE: GET /images/head-logo.png | Status: 200 | 49ms | Client: ::1
+2025-12-07 18:54:37.568 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:54:37.575 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:54:37.585 [INF] Login page visited.
+2025-12-07 18:54:37.723 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 147ms | Client: ::1
+2025-12-07 18:54:37.727 [INF] HTTP GET /Auth/Login responded 200 in 154.1663 ms
+2025-12-07 18:54:37.736 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 167ms | Client: ::1
+2025-12-07 18:54:45.455 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 18:54:45.464 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 18:54:45.917 [INF] <<< RESPONSE: GET / | Status: 200 | 453ms | Client: ::1
+2025-12-07 18:54:45.922 [INF] HTTP GET / responded 200 in 458.2965 ms
+2025-12-07 18:54:45.930 [INF] <<< RESPONSE: GET / | Status: 200 | 474ms | Client: ::1
+2025-12-07 18:54:45.936 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 18:54:45.940 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 18:54:45.991 [INF] <<< RESPONSE: GET / | Status: 200 | 51ms | Client: ::1
+2025-12-07 18:54:45.996 [INF] HTTP GET / responded 200 in 55.8164 ms
+2025-12-07 18:54:46.009 [INF] <<< RESPONSE: GET / | Status: 200 | 73ms | Client: ::1
+2025-12-07 18:54:54.057 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 18:54:54.083 [INF] HTTP GET /Donation/Donate responded 302 in 18.8422 ms
+2025-12-07 18:54:54.095 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 37ms | Client: ::1
+2025-12-07 18:54:54.108 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:54:54.118 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:54:54.125 [INF] Login page visited.
+2025-12-07 18:54:54.134 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 16ms | Client: ::1
+2025-12-07 18:54:54.140 [INF] HTTP GET /Auth/Login responded 200 in 26.3034 ms
+2025-12-07 18:54:54.152 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 44ms | Client: ::1
+2025-12-07 18:55:03.035 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 18:55:03.055 [INF] HTTP GET /Donation/Donate responded 302 in 10.6882 ms
+2025-12-07 18:55:03.074 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 39ms | Client: ::1
+2025-12-07 18:55:03.091 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:55:03.100 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:55:03.111 [INF] Login page visited.
+2025-12-07 18:55:03.125 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 24ms | Client: ::1
+2025-12-07 18:55:03.134 [INF] HTTP GET /Auth/Login responded 200 in 34.0317 ms
+2025-12-07 18:55:03.152 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 61ms | Client: ::1
+2025-12-07 18:55:05.710 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-07 18:55:05.717 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-07 18:55:05.761 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 44ms | Client: ::1
+2025-12-07 18:55:05.766 [INF] HTTP GET /Gallery responded 200 in 50.1909 ms
+2025-12-07 18:55:05.778 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 67ms | Client: ::1
+2025-12-07 18:55:05.785 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-07 18:55:05.790 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-07 18:55:05.804 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 13ms | Client: ::1
+2025-12-07 18:55:05.811 [INF] HTTP GET /Gallery responded 200 in 20.4815 ms
+2025-12-07 18:55:05.825 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 39ms | Client: ::1
+2025-12-07 18:55:05.851 [INF] >>> REQUEST: GET /gallery/b96898df-59cc-41cf-a126-5131b16c0e1f.jpg | Client: ::1
+2025-12-07 18:55:05.862 [INF] >>> REQUEST: GET /gallery/e0980c4a-70c6-4689-a44e-8df165c445c8.jpg | Client: ::1
+2025-12-07 18:55:06.003 [INF] HTTP GET /gallery/b96898df-59cc-41cf-a126-5131b16c0e1f.jpg responded 200 in 146.6471 ms
+2025-12-07 18:55:06.012 [INF] <<< RESPONSE: GET /gallery/b96898df-59cc-41cf-a126-5131b16c0e1f.jpg | Status: 200 | 160ms | Client: ::1
+2025-12-07 18:55:06.047 [INF] HTTP GET /gallery/e0980c4a-70c6-4689-a44e-8df165c445c8.jpg responded 200 in 180.4093 ms
+2025-12-07 18:55:06.057 [INF] <<< RESPONSE: GET /gallery/e0980c4a-70c6-4689-a44e-8df165c445c8.jpg | Status: 200 | 195ms | Client: ::1
+2025-12-07 18:55:08.315 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-07 18:55:08.324 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-07 18:55:08.386 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 61ms | Client: ::1
+2025-12-07 18:55:08.391 [INF] HTTP GET /ProgramEvent responded 200 in 67.0465 ms
+2025-12-07 18:55:08.400 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 85ms | Client: ::1
+2025-12-07 18:55:08.408 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-07 18:55:08.412 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-07 18:55:08.426 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 13ms | Client: ::1
+2025-12-07 18:55:08.431 [INF] HTTP GET /ProgramEvent responded 200 in 18.7477 ms
+2025-12-07 18:55:08.442 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 34ms | Client: ::1
+2025-12-07 18:55:11.953 [INF] >>> REQUEST: POST /ProgramEvent/SendInterest | Client: ::1
+2025-12-07 18:55:11.969 [INF] HTTP POST /ProgramEvent/SendInterest responded 302 in 7.6330 ms
+2025-12-07 18:55:11.988 [INF] <<< RESPONSE: POST /ProgramEvent/SendInterest | Status: 302 | 35ms | Client: ::1
+2025-12-07 18:55:12.013 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:55:12.022 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:55:12.031 [INF] Login page visited.
+2025-12-07 18:55:12.044 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 22ms | Client: ::1
+2025-12-07 18:55:12.051 [INF] HTTP GET /Auth/Login responded 200 in 30.0466 ms
+2025-12-07 18:55:12.075 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 62ms | Client: ::1
+2025-12-07 18:55:13.551 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-07 18:55:13.559 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-07 18:55:13.605 [INF] About page visited.
+2025-12-07 18:55:13.932 [INF] <<< RESPONSE: GET /About | Status: 200 | 373ms | Client: ::1
+2025-12-07 18:55:13.937 [INF] HTTP GET /About responded 200 in 378.2516 ms
+2025-12-07 18:55:13.946 [INF] <<< RESPONSE: GET /About | Status: 200 | 395ms | Client: ::1
+2025-12-07 18:55:13.950 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-07 18:55:13.954 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-07 18:55:13.961 [INF] About page visited.
+2025-12-07 18:55:13.972 [INF] <<< RESPONSE: GET /About | Status: 200 | 17ms | Client: ::1
+2025-12-07 18:55:13.976 [INF] HTTP GET /About responded 200 in 22.1829 ms
+2025-12-07 18:55:13.986 [INF] <<< RESPONSE: GET /About | Status: 200 | 36ms | Client: ::1
+2025-12-07 18:55:14.006 [INF] >>> REQUEST: GET /about-sections/c53da76c-6e98-4d65-9229-64c77457812c.jpg | Client: ::1
+2025-12-07 18:55:14.013 [INF] >>> REQUEST: GET /about-sections/9f5406b7-3bfe-44ff-8962-e374649a365d.jpg | Client: ::1
+2025-12-07 18:55:14.017 [INF] >>> REQUEST: GET /about-sections/85ee6795-c863-4883-9b66-304000c5bd4b.jpg | Client: ::1
+2025-12-07 18:55:14.017 [INF] >>> REQUEST: GET /about-sections/b59526d4-5b48-4ba2-a83f-c44c9edf0133.png | Client: ::1
+2025-12-07 18:55:14.064 [INF] HTTP GET /about-sections/b59526d4-5b48-4ba2-a83f-c44c9edf0133.png responded 200 in 40.0872 ms
+2025-12-07 18:55:14.106 [INF] <<< RESPONSE: GET /about-sections/b59526d4-5b48-4ba2-a83f-c44c9edf0133.png | Status: 200 | 89ms | Client: ::1
+2025-12-07 18:55:14.108 [INF] HTTP GET /about-sections/c53da76c-6e98-4d65-9229-64c77457812c.jpg responded 200 in 98.6231 ms
+2025-12-07 18:55:14.123 [INF] <<< RESPONSE: GET /about-sections/c53da76c-6e98-4d65-9229-64c77457812c.jpg | Status: 200 | 116ms | Client: ::1
+2025-12-07 18:55:14.123 [INF] HTTP GET /about-sections/9f5406b7-3bfe-44ff-8962-e374649a365d.jpg responded 200 in 105.4017 ms
+2025-12-07 18:55:14.137 [INF] <<< RESPONSE: GET /about-sections/9f5406b7-3bfe-44ff-8962-e374649a365d.jpg | Status: 200 | 124ms | Client: ::1
+2025-12-07 18:55:14.232 [INF] HTTP GET /about-sections/85ee6795-c863-4883-9b66-304000c5bd4b.jpg responded 200 in 210.6722 ms
+2025-12-07 18:55:14.239 [INF] <<< RESPONSE: GET /about-sections/85ee6795-c863-4883-9b66-304000c5bd4b.jpg | Status: 200 | 221ms | Client: ::1
+2025-12-07 18:55:20.475 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-07 18:55:20.483 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-07 18:55:20.500 [INF] About page visited.
+2025-12-07 18:55:20.523 [INF] <<< RESPONSE: GET /About | Status: 200 | 39ms | Client: ::1
+2025-12-07 18:55:20.531 [INF] HTTP GET /About responded 200 in 48.0283 ms
+2025-12-07 18:55:20.548 [INF] <<< RESPONSE: GET /About | Status: 200 | 73ms | Client: ::1
+2025-12-07 18:55:20.557 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-07 18:55:20.565 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-07 18:55:20.576 [INF] About page visited.
+2025-12-07 18:55:20.594 [INF] <<< RESPONSE: GET /About | Status: 200 | 28ms | Client: ::1
+2025-12-07 18:55:20.602 [INF] HTTP GET /About responded 200 in 37.2399 ms
+2025-12-07 18:55:20.621 [INF] <<< RESPONSE: GET /About | Status: 200 | 64ms | Client: ::1
+2025-12-07 18:55:21.595 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-07 18:55:21.603 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-07 18:55:21.689 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 86ms | Client: ::1
+2025-12-07 18:55:21.694 [INF] HTTP GET /PartnerCompany responded 200 in 91.7525 ms
+2025-12-07 18:55:21.703 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 108ms | Client: ::1
+2025-12-07 18:55:21.704 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-07 18:55:21.711 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-07 18:55:21.720 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 8ms | Client: ::1
+2025-12-07 18:55:21.724 [INF] HTTP GET /PartnerCompany responded 200 in 12.8567 ms
+2025-12-07 18:55:21.735 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 30ms | Client: ::1
+2025-12-07 18:55:24.280 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-07 18:55:24.290 [INF] HTTP GET /Query responded 302 in 1.0327 ms
+2025-12-07 18:55:24.307 [INF] <<< RESPONSE: GET /Query | Status: 302 | 27ms | Client: ::1
+2025-12-07 18:55:24.325 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:55:24.333 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 18:55:24.342 [INF] Login page visited.
+2025-12-07 18:55:24.356 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 23ms | Client: ::1
+2025-12-07 18:55:24.365 [INF] HTTP GET /Auth/Login responded 200 in 32.4037 ms
+2025-12-07 18:55:24.383 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 57ms | Client: ::1
+2025-12-07 18:55:26.815 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 18:55:26.819 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 18:55:26.846 [INF] <<< RESPONSE: GET / | Status: 200 | 27ms | Client: ::1
+2025-12-07 18:55:26.849 [INF] HTTP GET / responded 200 in 30.2090 ms
+2025-12-07 18:55:26.858 [INF] <<< RESPONSE: GET / | Status: 200 | 42ms | Client: ::1
+2025-12-07 18:55:26.865 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 18:55:26.869 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 18:55:26.899 [INF] <<< RESPONSE: GET / | Status: 200 | 29ms | Client: ::1
+2025-12-07 18:55:26.903 [INF] HTTP GET / responded 200 in 34.9214 ms
+2025-12-07 18:55:26.915 [INF] <<< RESPONSE: GET / | Status: 200 | 50ms | Client: ::1
+2025-12-07 19:08:57.498 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 19:08:57.589 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 19:09:00.013 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 19:09:00.106 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 19:09:00.630 [INF] <<< RESPONSE: GET / | Status: 200 | 524ms | Client: ::1
+2025-12-07 19:09:00.643 [INF] HTTP GET / responded 200 in 610.4310 ms
+2025-12-07 19:09:00.662 [INF] <<< RESPONSE: GET / | Status: 200 | 663ms | Client: ::1
+2025-12-07 19:09:31.034 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-07 19:09:31.049 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-07 19:09:31.198 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 148ms | Client: ::1
+2025-12-07 19:09:31.203 [INF] HTTP GET /Auth/Register responded 200 in 163.1390 ms
+2025-12-07 19:09:31.213 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 179ms | Client: ::1
+2025-12-07 19:09:31.220 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-07 19:09:31.237 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-07 19:09:31.274 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 36ms | Client: ::1
+2025-12-07 19:09:31.279 [INF] HTTP GET /Auth/Register responded 200 in 52.5127 ms
+2025-12-07 19:09:31.289 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 69ms | Client: ::1
+2025-12-07 19:09:31.343 [INF] >>> REQUEST: GET /images/b3.jpg | Client: ::1
+2025-12-07 19:09:31.447 [INF] HTTP GET /images/b3.jpg responded 200 in 99.8571 ms
+2025-12-07 19:09:31.457 [INF] <<< RESPONSE: GET /images/b3.jpg | Status: 200 | 113ms | Client: ::1
+2025-12-07 19:09:33.110 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 19:09:33.115 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 19:09:33.155 [INF] Login page visited.
+2025-12-07 19:09:33.201 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 85ms | Client: ::1
+2025-12-07 19:09:33.206 [INF] HTTP GET /Auth/Login responded 200 in 91.5376 ms
+2025-12-07 19:09:33.215 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 104ms | Client: ::1
+2025-12-07 19:09:33.217 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 19:09:33.222 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 19:09:33.229 [INF] Login page visited.
+2025-12-07 19:09:33.240 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 17ms | Client: ::1
+2025-12-07 19:09:33.246 [INF] HTTP GET /Auth/Login responded 200 in 24.0272 ms
+2025-12-07 19:09:33.255 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 38ms | Client: ::1
+2025-12-07 19:09:42.267 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-07 19:09:42.272 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-07 19:09:42.737 [WRN] Invalid Login Attempt. Wrong Password. email: admin@giveaid.com
+2025-12-07 19:09:42.751 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 478ms | Client: ::1
+2025-12-07 19:09:42.756 [INF] HTTP POST /Auth/Login responded 200 in 484.4315 ms
+2025-12-07 19:09:42.764 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 497ms | Client: ::1
+2025-12-07 19:09:52.089 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-07 19:09:52.095 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-07 19:09:52.547 [INF] Admin Login Successful email: admin@giveaid.com
+2025-12-07 19:09:52.555 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 460ms | Client: ::1
+2025-12-07 19:09:52.560 [INF] HTTP POST /Auth/Login responded 302 in 466.6825 ms
+2025-12-07 19:09:52.571 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 481ms | Client: ::1
+2025-12-07 19:09:52.585 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-07 19:09:52.603 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-07 19:09:52.700 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 96ms | Client: ::1
+2025-12-07 19:09:52.705 [INF] HTTP GET /Admin/Dashboard responded 200 in 115.6012 ms
+2025-12-07 19:09:52.715 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 130ms | Client: ::1
+2025-12-07 19:09:52.737 [INF] >>> REQUEST: GET /css/dashboard.css | Client: ::1
+2025-12-07 19:09:52.745 [INF] HTTP GET /css/dashboard.css responded 200 in 3.8922 ms
+2025-12-07 19:09:52.747 [INF] >>> REQUEST: GET /GiveAid.Web.styles.css | Client: ::1
+2025-12-07 19:09:52.755 [INF] <<< RESPONSE: GET /css/dashboard.css | Status: 200 | 17ms | Client: ::1
+2025-12-07 19:09:52.760 [INF] HTTP GET /GiveAid.Web.styles.css responded 200 in 1.3987 ms
+2025-12-07 19:09:52.771 [INF] <<< RESPONSE: GET /GiveAid.Web.styles.css | Status: 200 | 24ms | Client: ::1
+2025-12-07 19:09:52.825 [INF] >>> REQUEST: GET /favicon.ico | Client: ::1
+2025-12-07 19:09:52.858 [INF] HTTP GET /favicon.ico responded 200 in 29.2480 ms
+2025-12-07 19:09:52.869 [INF] <<< RESPONSE: GET /favicon.ico | Status: 200 | 43ms | Client: ::1
+2025-12-07 19:09:58.909 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 19:09:58.917 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 19:09:58.955 [INF] <<< RESPONSE: GET / | Status: 200 | 37ms | Client: ::1
+2025-12-07 19:09:58.959 [INF] HTTP GET / responded 200 in 46.1737 ms
+2025-12-07 19:09:58.969 [INF] <<< RESPONSE: GET / | Status: 200 | 60ms | Client: ::1
+2025-12-07 19:10:00.453 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 19:10:00.466 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 19:10:00.592 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 125ms | Client: ::1
+2025-12-07 19:10:00.598 [INF] HTTP GET /Donation/Donate responded 200 in 140.7957 ms
+2025-12-07 19:10:00.608 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 155ms | Client: ::1
+2025-12-07 19:10:00.612 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 19:10:00.621 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 19:10:00.639 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 17ms | Client: ::1
+2025-12-07 19:10:00.645 [INF] HTTP GET /Donation/Donate responded 200 in 29.2976 ms
+2025-12-07 19:10:00.655 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 42ms | Client: ::1
+2025-12-07 19:10:25.679 [INF] >>> REQUEST: POST /Donation/Donate | Client: ::1
+2025-12-07 19:10:25.687 [INF] >>> REQUEST: POST /Donation/Donate | Client: ::1
+2025-12-07 19:10:30.577 [INF] <<< RESPONSE: POST /Donation/Donate | Status: 302 | 4890ms | Client: ::1
+2025-12-07 19:10:30.581 [INF] HTTP POST /Donation/Donate responded 302 in 4896.3464 ms
+2025-12-07 19:10:30.598 [INF] <<< RESPONSE: POST /Donation/Donate | Status: 302 | 4918ms | Client: ::1
+2025-12-07 19:10:30.614 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 19:10:30.620 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 19:10:30.645 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 25ms | Client: ::1
+2025-12-07 19:10:30.649 [INF] HTTP GET /Donation/Donate responded 200 in 30.9324 ms
+2025-12-07 19:10:30.657 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 42ms | Client: ::1
+2025-12-07 19:10:52.827 [INF] >>> REQUEST: POST /Donation/Donate | Client: ::1
+2025-12-07 19:10:52.832 [INF] >>> REQUEST: POST /Donation/Donate | Client: ::1
+2025-12-07 19:10:52.889 [ERR] Login failed due to exception for email: {UserId}
+System.Net.Mail.SmtpException: Failure sending mail.
+ ---> System.Net.Sockets.SocketException (11001): No such host is known.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Threading.Tasks.ValueTask.ValueTaskSourceAsTask.<>c.<.cctor>b__4_0(Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.Tasks.TaskToAsyncResult.End(IAsyncResult asyncResult)
+   at System.Net.Sockets.TcpClient.EndConnect(IAsyncResult asyncResult)
+   at System.Net.Mail.SmtpConnection.ConnectAndHandshakeAsyncResult.InitializeConnectionCallback(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at System.Net.Mail.SmtpClient.ConnectCallback(IAsyncResult result)
+   --- End of inner exception stack trace ---
+   at GiveAid.Infrastructure.Services.EmailService.SendEmailAsync(String toEmail, String subject, String body) in D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Infrastructure\Services\EmailService.cs:line 38
+   at GiveAid.Web.Controllers.DonationController.Donate(DonationCreateDto dto) in D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Web\Controllers\DonationController.cs:line 100
+2025-12-07 19:10:52.961 [INF] <<< RESPONSE: POST /Donation/Donate | Status: 302 | 128ms | Client: ::1
+2025-12-07 19:10:52.966 [INF] HTTP POST /Donation/Donate responded 302 in 135.8572 ms
+2025-12-07 19:10:52.976 [INF] <<< RESPONSE: POST /Donation/Donate | Status: 302 | 149ms | Client: ::1
+2025-12-07 19:10:52.988 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-07 19:10:52.994 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-07 19:10:53.112 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 118ms | Client: ::1
+2025-12-07 19:10:53.117 [ERR] HTTP GET /Error/ServerError responded 500 in 124.0742 ms
+2025-12-07 19:10:53.129 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 140ms | Client: ::1
+2025-12-07 19:11:39.046 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 19:11:39.053 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 19:11:39.057 [INF] Login page visited.
+2025-12-07 19:11:39.065 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 12ms | Client: ::1
+2025-12-07 19:11:39.069 [INF] HTTP GET /Auth/Login responded 200 in 17.9519 ms
+2025-12-07 19:11:39.080 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 33ms | Client: ::1
+2025-12-07 19:12:14.732 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 19:12:14.738 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 19:12:14.753 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 15ms | Client: ::1
+2025-12-07 19:12:14.757 [INF] HTTP GET /Donation/Donate responded 200 in 20.7921 ms
+2025-12-07 19:12:14.765 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 32ms | Client: ::1
+2025-12-07 19:12:14.769 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 19:12:14.774 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 19:12:14.786 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 11ms | Client: ::1
+2025-12-07 19:12:14.790 [INF] HTTP GET /Donation/Donate responded 200 in 17.4602 ms
+2025-12-07 19:12:14.801 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 31ms | Client: ::1
+2025-12-07 19:14:56.381 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 19:14:56.400 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 19:14:56.457 [ERR] !!! EXCEPTION: GET /Donation/Donate | Client: ::1
+System.TypeLoadException: Could not load type 'GiveAid.Application.DTOs.About.AboutSectionListDto' from assembly 'GiveAid.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null' due to value type mismatch.
+   at System.Signature.GetSignature(Void* pCorSig, Int32 cCorSig, RuntimeFieldHandleInternal fieldHandle, IRuntimeMethodInfo methodHandle, RuntimeType declaringType)
+   at System.Reflection.RuntimeMethodInfo.<get_Signature>g__LazyCreateSignature|25_0()
+   at System.Reflection.RuntimeMethodInfo.GetParameters()
+   at Microsoft.Extensions.Internal.PropertyHelper.IsInterestingProperty(PropertyInfo property)
+   at Microsoft.Extensions.Internal.PropertyHelper.<GetProperties>g__AddInterestingProperties|39_0(List`1 propertyHelpers, Type type)
+   at Microsoft.Extensions.Internal.PropertyHelper.GetProperties(Type type, ConcurrentDictionary`2 cache)
+   at Microsoft.Extensions.Internal.PropertyHelper.GetVisibleProperties(Type type, ConcurrentDictionary`2 allPropertiesCache, ConcurrentDictionary`2 visiblePropertiesCache)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Metadata.DefaultModelMetadataProvider.CreatePropertyDetails(ModelMetadataIdentity key)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Metadata.DefaultModelMetadataProvider.GetMetadataForProperties(Type modelType)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Metadata.DefaultModelMetadata.get_Properties()
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ExpressionMetadataProvider.FromLambdaExpression[TModel,TResult](Expression`1 expression, ViewDataDictionary`1 viewData, IModelMetadataProvider metadataProvider)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ModelExpressionProvider.CreateModelExpression[TModel,TValue](ViewDataDictionary`1 viewData, Expression`1 expression)
+   at AspNetCoreGeneratedDocument.Views_Donation_Donate.<ExecuteAsync>b__24_0()
+   at Microsoft.AspNetCore.Razor.Runtime.TagHelpers.TagHelperExecutionContext.GetChildContentAsync(Boolean useCachedResult, HtmlEncoder encoder)
+   at Microsoft.AspNetCore.Mvc.TagHelpers.RenderAtEndOfFormTagHelper.ProcessAsync(TagHelperContext context, TagHelperOutput output)
+   at Microsoft.AspNetCore.Razor.Runtime.TagHelpers.TagHelperRunner.<RunAsync>g__Awaited|0_0(Task task, TagHelperExecutionContext executionContext, Int32 i, Int32 count)
+   at AspNetCoreGeneratedDocument.Views_Donation_Donate.ExecuteAsync() in D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Web\Views\Donation\Donate.cshtml:line 21
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderPageCoreAsync(IRazorPage page, ViewContext context)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderPageAsync(IRazorPage page, ViewContext context, Boolean invokeViewStarts)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderAsync(ViewContext context)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ViewContext viewContext, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ViewContext viewContext, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ActionContext actionContext, IView view, ViewDataDictionary viewData, ITempDataDictionary tempData, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor.ExecuteAsync(ActionContext context, ViewResult result)
+   at Microsoft.AspNetCore.Mvc.ViewResult.ExecuteResultAsync(ActionContext context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context) in D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Web\Middlewares\RequestResponseLoggingMiddleware.cs:line 29
+2025-12-07 19:14:56.557 [ERR] HTTP GET /Donation/Donate responded 500 in 160.0150 ms
+System.TypeLoadException: Could not load type 'GiveAid.Application.DTOs.About.AboutSectionListDto' from assembly 'GiveAid.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null' due to value type mismatch.
+   at System.Signature.GetSignature(Void* pCorSig, Int32 cCorSig, RuntimeFieldHandleInternal fieldHandle, IRuntimeMethodInfo methodHandle, RuntimeType declaringType)
+   at System.Reflection.RuntimeMethodInfo.<get_Signature>g__LazyCreateSignature|25_0()
+   at System.Reflection.RuntimeMethodInfo.GetParameters()
+   at Microsoft.Extensions.Internal.PropertyHelper.IsInterestingProperty(PropertyInfo property)
+   at Microsoft.Extensions.Internal.PropertyHelper.<GetProperties>g__AddInterestingProperties|39_0(List`1 propertyHelpers, Type type)
+   at Microsoft.Extensions.Internal.PropertyHelper.GetProperties(Type type, ConcurrentDictionary`2 cache)
+   at Microsoft.Extensions.Internal.PropertyHelper.GetVisibleProperties(Type type, ConcurrentDictionary`2 allPropertiesCache, ConcurrentDictionary`2 visiblePropertiesCache)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Metadata.DefaultModelMetadataProvider.CreatePropertyDetails(ModelMetadataIdentity key)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Metadata.DefaultModelMetadataProvider.GetMetadataForProperties(Type modelType)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Metadata.DefaultModelMetadata.get_Properties()
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ExpressionMetadataProvider.FromLambdaExpression[TModel,TResult](Expression`1 expression, ViewDataDictionary`1 viewData, IModelMetadataProvider metadataProvider)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ModelExpressionProvider.CreateModelExpression[TModel,TValue](ViewDataDictionary`1 viewData, Expression`1 expression)
+   at AspNetCoreGeneratedDocument.Views_Donation_Donate.<ExecuteAsync>b__24_0()
+   at Microsoft.AspNetCore.Razor.Runtime.TagHelpers.TagHelperExecutionContext.GetChildContentAsync(Boolean useCachedResult, HtmlEncoder encoder)
+   at Microsoft.AspNetCore.Mvc.TagHelpers.RenderAtEndOfFormTagHelper.ProcessAsync(TagHelperContext context, TagHelperOutput output)
+   at Microsoft.AspNetCore.Razor.Runtime.TagHelpers.TagHelperRunner.<RunAsync>g__Awaited|0_0(Task task, TagHelperExecutionContext executionContext, Int32 i, Int32 count)
+   at AspNetCoreGeneratedDocument.Views_Donation_Donate.ExecuteAsync() in D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Web\Views\Donation\Donate.cshtml:line 21
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderPageCoreAsync(IRazorPage page, ViewContext context)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderPageAsync(IRazorPage page, ViewContext context, Boolean invokeViewStarts)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderAsync(ViewContext context)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ViewContext viewContext, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ViewContext viewContext, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ActionContext actionContext, IView view, ViewDataDictionary viewData, ITempDataDictionary tempData, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor.ExecuteAsync(ActionContext context, ViewResult result)
+   at Microsoft.AspNetCore.Mvc.ViewResult.ExecuteResultAsync(ActionContext context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context) in D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Web\Middlewares\RequestResponseLoggingMiddleware.cs:line 29
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-12-07 19:14:56.595 [ERR] !!! EXCEPTION: GET /Donation/Donate | Client: ::1
+System.TypeLoadException: Could not load type 'GiveAid.Application.DTOs.About.AboutSectionListDto' from assembly 'GiveAid.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null' due to value type mismatch.
+   at System.Signature.GetSignature(Void* pCorSig, Int32 cCorSig, RuntimeFieldHandleInternal fieldHandle, IRuntimeMethodInfo methodHandle, RuntimeType declaringType)
+   at System.Reflection.RuntimeMethodInfo.<get_Signature>g__LazyCreateSignature|25_0()
+   at System.Reflection.RuntimeMethodInfo.GetParameters()
+   at Microsoft.Extensions.Internal.PropertyHelper.IsInterestingProperty(PropertyInfo property)
+   at Microsoft.Extensions.Internal.PropertyHelper.<GetProperties>g__AddInterestingProperties|39_0(List`1 propertyHelpers, Type type)
+   at Microsoft.Extensions.Internal.PropertyHelper.GetProperties(Type type, ConcurrentDictionary`2 cache)
+   at Microsoft.Extensions.Internal.PropertyHelper.GetVisibleProperties(Type type, ConcurrentDictionary`2 allPropertiesCache, ConcurrentDictionary`2 visiblePropertiesCache)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Metadata.DefaultModelMetadataProvider.CreatePropertyDetails(ModelMetadataIdentity key)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Metadata.DefaultModelMetadataProvider.GetMetadataForProperties(Type modelType)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Metadata.DefaultModelMetadata.get_Properties()
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ExpressionMetadataProvider.FromLambdaExpression[TModel,TResult](Expression`1 expression, ViewDataDictionary`1 viewData, IModelMetadataProvider metadataProvider)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ModelExpressionProvider.CreateModelExpression[TModel,TValue](ViewDataDictionary`1 viewData, Expression`1 expression)
+   at AspNetCoreGeneratedDocument.Views_Donation_Donate.<ExecuteAsync>b__24_0()
+   at Microsoft.AspNetCore.Razor.Runtime.TagHelpers.TagHelperExecutionContext.GetChildContentAsync(Boolean useCachedResult, HtmlEncoder encoder)
+   at Microsoft.AspNetCore.Mvc.TagHelpers.RenderAtEndOfFormTagHelper.ProcessAsync(TagHelperContext context, TagHelperOutput output)
+   at Microsoft.AspNetCore.Razor.Runtime.TagHelpers.TagHelperRunner.<RunAsync>g__Awaited|0_0(Task task, TagHelperExecutionContext executionContext, Int32 i, Int32 count)
+   at AspNetCoreGeneratedDocument.Views_Donation_Donate.ExecuteAsync() in D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Web\Views\Donation\Donate.cshtml:line 21
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderPageCoreAsync(IRazorPage page, ViewContext context)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderPageAsync(IRazorPage page, ViewContext context, Boolean invokeViewStarts)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderAsync(ViewContext context)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ViewContext viewContext, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ViewContext viewContext, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ActionContext actionContext, IView view, ViewDataDictionary viewData, ITempDataDictionary tempData, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor.ExecuteAsync(ActionContext context, ViewResult result)
+   at Microsoft.AspNetCore.Mvc.ViewResult.ExecuteResultAsync(ActionContext context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context) in D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Web\Middlewares\RequestResponseLoggingMiddleware.cs:line 29
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context) in D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Web\Middlewares\RequestResponseLoggingMiddleware.cs:line 29
+2025-12-07 19:14:56.650 [ERR] An unhandled exception has occurred while executing the request.
+System.TypeLoadException: Could not load type 'GiveAid.Application.DTOs.About.AboutSectionListDto' from assembly 'GiveAid.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null' due to value type mismatch.
+   at System.Signature.GetSignature(Void* pCorSig, Int32 cCorSig, RuntimeFieldHandleInternal fieldHandle, IRuntimeMethodInfo methodHandle, RuntimeType declaringType)
+   at System.Reflection.RuntimeMethodInfo.<get_Signature>g__LazyCreateSignature|25_0()
+   at System.Reflection.RuntimeMethodInfo.GetParameters()
+   at Microsoft.Extensions.Internal.PropertyHelper.IsInterestingProperty(PropertyInfo property)
+   at Microsoft.Extensions.Internal.PropertyHelper.<GetProperties>g__AddInterestingProperties|39_0(List`1 propertyHelpers, Type type)
+   at Microsoft.Extensions.Internal.PropertyHelper.GetProperties(Type type, ConcurrentDictionary`2 cache)
+   at Microsoft.Extensions.Internal.PropertyHelper.GetVisibleProperties(Type type, ConcurrentDictionary`2 allPropertiesCache, ConcurrentDictionary`2 visiblePropertiesCache)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Metadata.DefaultModelMetadataProvider.CreatePropertyDetails(ModelMetadataIdentity key)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Metadata.DefaultModelMetadataProvider.GetMetadataForProperties(Type modelType)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Metadata.DefaultModelMetadata.get_Properties()
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ExpressionMetadataProvider.FromLambdaExpression[TModel,TResult](Expression`1 expression, ViewDataDictionary`1 viewData, IModelMetadataProvider metadataProvider)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ModelExpressionProvider.CreateModelExpression[TModel,TValue](ViewDataDictionary`1 viewData, Expression`1 expression)
+   at AspNetCoreGeneratedDocument.Views_Donation_Donate.<ExecuteAsync>b__24_0()
+   at Microsoft.AspNetCore.Razor.Runtime.TagHelpers.TagHelperExecutionContext.GetChildContentAsync(Boolean useCachedResult, HtmlEncoder encoder)
+   at Microsoft.AspNetCore.Mvc.TagHelpers.RenderAtEndOfFormTagHelper.ProcessAsync(TagHelperContext context, TagHelperOutput output)
+   at Microsoft.AspNetCore.Razor.Runtime.TagHelpers.TagHelperRunner.<RunAsync>g__Awaited|0_0(Task task, TagHelperExecutionContext executionContext, Int32 i, Int32 count)
+   at AspNetCoreGeneratedDocument.Views_Donation_Donate.ExecuteAsync() in D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Web\Views\Donation\Donate.cshtml:line 21
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderPageCoreAsync(IRazorPage page, ViewContext context)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderPageAsync(IRazorPage page, ViewContext context, Boolean invokeViewStarts)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorView.RenderAsync(ViewContext context)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ViewContext viewContext, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ViewContext viewContext, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewExecutor.ExecuteAsync(ActionContext actionContext, IView view, ViewDataDictionary viewData, ITempDataDictionary tempData, String contentType, Nullable`1 statusCode)
+   at Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor.ExecuteAsync(ActionContext context, ViewResult result)
+   at Microsoft.AspNetCore.Mvc.ViewResult.ExecuteResultAsync(ActionContext context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context) in D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Web\Middlewares\RequestResponseLoggingMiddleware.cs:line 29
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context) in D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Web\Middlewares\RequestResponseLoggingMiddleware.cs:line 29
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-07 19:15:07.246 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 19:15:07.339 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 19:15:10.344 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 19:15:10.453 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 19:15:11.091 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 638ms | Client: ::1
+2025-12-07 19:15:11.105 [INF] HTTP GET /Donation/Donate responded 200 in 743.4831 ms
+2025-12-07 19:15:11.127 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 799ms | Client: ::1
+2025-12-07 19:16:13.654 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 19:16:13.748 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 19:16:17.218 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 19:16:17.391 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 19:16:18.082 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 691ms | Client: ::1
+2025-12-07 19:16:18.092 [INF] HTTP GET /Donation/Donate responded 200 in 858.2496 ms
+2025-12-07 19:16:18.111 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 911ms | Client: ::1
+2025-12-07 19:18:28.041 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 19:18:28.135 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 19:18:31.309 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 19:18:31.434 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 19:18:31.973 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 538ms | Client: ::1
+2025-12-07 19:18:31.988 [INF] HTTP GET /Donation/Donate responded 200 in 661.0564 ms
+2025-12-07 19:18:32.008 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 720ms | Client: ::1
+2025-12-07 22:16:11.716 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 22:16:12.264 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 22:16:12.317 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 53ms | Client: ::1
+2025-12-07 22:16:12.322 [INF] HTTP GET /Donation/Donate responded 200 in 599.0927 ms
+2025-12-07 22:16:12.330 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 614ms | Client: ::1
+2025-12-07 22:16:25.732 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 22:16:25.823 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 22:16:28.893 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 22:16:29.009 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 22:16:29.535 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 526ms | Client: ::1
+2025-12-07 22:16:29.546 [INF] HTTP GET /Donation/Donate responded 200 in 637.4989 ms
+2025-12-07 22:16:29.564 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 688ms | Client: ::1
+2025-12-07 22:16:47.987 [INF] >>> REQUEST: POST /Donation/Donate | Client: ::1
+2025-12-07 22:16:48.013 [INF] >>> REQUEST: POST /Donation/Donate | Client: ::1
+2025-12-07 22:16:52.826 [INF] <<< RESPONSE: POST /Donation/Donate | Status: 302 | 4812ms | Client: ::1
+2025-12-07 22:16:52.834 [INF] HTTP POST /Donation/Donate responded 302 in 4841.7047 ms
+2025-12-07 22:16:52.845 [INF] <<< RESPONSE: POST /Donation/Donate | Status: 302 | 4858ms | Client: ::1
+2025-12-07 22:16:52.912 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 22:16:52.966 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 22:16:53.014 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 47ms | Client: ::1
+2025-12-07 22:16:53.018 [INF] HTTP GET /Donation/Donate responded 200 in 101.9406 ms
+2025-12-07 22:16:53.027 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 115ms | Client: ::1
+2025-12-07 22:17:04.853 [INF] >>> REQUEST: GET /admin/Aboutsection/ | Client: ::1
+2025-12-07 22:17:04.863 [INF] >>> REQUEST: GET /admin/Aboutsection/ | Client: ::1
+2025-12-07 22:17:05.165 [INF] <<< RESPONSE: GET /admin/Aboutsection/ | Status: 200 | 301ms | Client: ::1
+2025-12-07 22:17:05.169 [INF] HTTP GET /admin/Aboutsection/ responded 200 in 312.1034 ms
+2025-12-07 22:17:05.179 [INF] <<< RESPONSE: GET /admin/Aboutsection/ | Status: 200 | 325ms | Client: ::1
+2025-12-07 22:17:08.493 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 22:17:08.499 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-07 22:17:08.526 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 26ms | Client: ::1
+2025-12-07 22:17:08.534 [INF] HTTP GET /Donation/Donate responded 200 in 37.4781 ms
+2025-12-07 22:17:08.558 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 64ms | Client: ::1
+2025-12-07 22:17:13.223 [INF] >>> REQUEST: GET /admin/Aboutsection/ | Client: ::1
+2025-12-07 22:17:13.236 [INF] >>> REQUEST: GET /admin/Aboutsection/ | Client: ::1
+2025-12-07 22:17:13.254 [INF] <<< RESPONSE: GET /admin/Aboutsection/ | Status: 200 | 18ms | Client: ::1
+2025-12-07 22:17:13.258 [INF] HTTP GET /admin/Aboutsection/ responded 200 in 30.7556 ms
+2025-12-07 22:17:13.264 [INF] <<< RESPONSE: GET /admin/Aboutsection/ | Status: 200 | 41ms | Client: ::1
+2025-12-07 22:17:17.686 [INF] >>> REQUEST: GET /Admin/DonationCause | Client: ::1
+2025-12-07 22:17:17.693 [INF] >>> REQUEST: GET /Admin/DonationCause | Client: ::1
+2025-12-07 22:17:17.728 [INF] <<< RESPONSE: GET /Admin/DonationCause | Status: 200 | 35ms | Client: ::1
+2025-12-07 22:17:17.733 [INF] HTTP GET /Admin/DonationCause responded 200 in 41.6444 ms
+2025-12-07 22:17:17.743 [INF] <<< RESPONSE: GET /Admin/DonationCause | Status: 200 | 57ms | Client: ::1
+2025-12-07 22:17:18.584 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-07 22:17:18.589 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-07 22:17:18.688 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 98ms | Client: ::1
+2025-12-07 22:17:18.693 [INF] HTTP GET /Admin/Donation responded 200 in 104.7189 ms
+2025-12-07 22:17:18.701 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 117ms | Client: ::1
+2025-12-07 22:53:49.625 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 22:53:49.706 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 22:53:52.092 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-07 22:53:52.524 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-07 22:53:52.903 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 379ms | Client: ::1
+2025-12-07 22:53:52.916 [INF] HTTP GET /Admin/Donation responded 200 in 805.2971 ms
+2025-12-07 22:53:52.939 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 861ms | Client: ::1
+2025-12-07 22:53:52.942 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-07 22:53:52.954 [INF] HTTP GET /css/site.css responded 304 in 4.9797 ms
+2025-12-07 22:53:52.963 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 20ms | Client: ::1
+2025-12-07 22:59:58.907 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 22:59:59.000 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 23:00:01.471 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-07 23:00:01.577 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-07 23:00:02.135 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 557ms | Client: ::1
+2025-12-07 23:00:02.148 [INF] HTTP GET /Admin/Donation responded 200 in 661.0358 ms
+2025-12-07 23:00:02.170 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 713ms | Client: ::1
+2025-12-07 23:05:06.459 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 23:05:06.560 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 23:05:09.024 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-07 23:05:09.124 [INF] >>> REQUEST: GET /Admin/Donation | Client: ::1
+2025-12-07 23:05:09.696 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 572ms | Client: ::1
+2025-12-07 23:05:09.709 [INF] HTTP GET /Admin/Donation responded 200 in 669.5170 ms
+2025-12-07 23:05:09.729 [INF] <<< RESPONSE: GET /Admin/Donation | Status: 200 | 719ms | Client: ::1
+2025-12-07 23:07:15.510 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-07 23:07:15.526 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-07 23:07:15.692 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 166ms | Client: ::1
+2025-12-07 23:07:15.698 [INF] HTTP GET /Auth/Register responded 200 in 182.5863 ms
+2025-12-07 23:07:15.708 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 197ms | Client: ::1
+2025-12-07 23:07:15.716 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-07 23:07:15.759 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-07 23:07:15.779 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 20ms | Client: ::1
+2025-12-07 23:07:15.783 [INF] HTTP GET /Auth/Register responded 200 in 61.4128 ms
+2025-12-07 23:07:15.793 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 77ms | Client: ::1
+2025-12-07 23:07:23.761 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 23:07:23.774 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 23:07:23.794 [INF] Login page visited.
+2025-12-07 23:07:23.840 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 66ms | Client: ::1
+2025-12-07 23:07:23.844 [INF] HTTP GET /Auth/Login responded 200 in 74.5271 ms
+2025-12-07 23:07:23.852 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 91ms | Client: ::1
+2025-12-07 23:07:23.859 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 23:07:23.901 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-07 23:07:23.906 [INF] Login page visited.
+2025-12-07 23:07:23.922 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 20ms | Client: ::1
+2025-12-07 23:07:23.926 [INF] HTTP GET /Auth/Login responded 200 in 63.7570 ms
+2025-12-07 23:07:23.938 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 79ms | Client: ::1
+2025-12-07 23:07:30.811 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 23:07:30.823 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 23:07:31.030 [INF] <<< RESPONSE: GET / | Status: 200 | 207ms | Client: ::1
+2025-12-07 23:07:31.036 [INF] HTTP GET / responded 200 in 214.9324 ms
+2025-12-07 23:07:31.046 [INF] <<< RESPONSE: GET / | Status: 200 | 234ms | Client: ::1
+2025-12-07 23:07:31.048 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 23:07:31.053 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-07 23:07:31.074 [INF] <<< RESPONSE: GET / | Status: 200 | 20ms | Client: ::1
+2025-12-07 23:07:31.080 [INF] HTTP GET / responded 200 in 27.5593 ms
+2025-12-07 23:07:31.089 [INF] <<< RESPONSE: GET / | Status: 200 | 41ms | Client: ::1
+2025-12-07 23:07:31.109 [INF] >>> REQUEST: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Client: ::1
+2025-12-07 23:07:31.111 [INF] >>> REQUEST: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Client: ::1
+2025-12-07 23:07:31.119 [INF] >>> REQUEST: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Client: ::1
+2025-12-07 23:07:31.121 [INF] HTTP GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png responded 304 in 7.1817 ms
+2025-12-07 23:07:31.121 [INF] HTTP GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png responded 304 in 4.8625 ms
+2025-12-07 23:07:31.122 [INF] >>> REQUEST: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Client: ::1
+2025-12-07 23:07:31.122 [INF] >>> REQUEST: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Client: ::1
+2025-12-07 23:07:31.124 [INF] >>> REQUEST: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Client: ::1
+2025-12-07 23:07:31.125 [INF] HTTP GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png responded 304 in 0.4775 ms
+2025-12-07 23:07:31.130 [INF] >>> REQUEST: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Client: ::1
+2025-12-07 23:07:31.134 [INF] <<< RESPONSE: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Status: 304 | 24ms | Client: ::1
+2025-12-07 23:07:31.142 [INF] <<< RESPONSE: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Status: 304 | 30ms | Client: ::1
+2025-12-07 23:07:31.146 [INF] HTTP GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png responded 304 in 0.2525 ms
+2025-12-07 23:07:31.150 [INF] HTTP GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png responded 304 in 0.2413 ms
+2025-12-07 23:07:31.154 [INF] HTTP GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png responded 304 in 0.3324 ms
+2025-12-07 23:07:31.162 [INF] <<< RESPONSE: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Status: 304 | 42ms | Client: ::1
+2025-12-07 23:07:31.166 [INF] HTTP GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png responded 304 in 0.3109 ms
+2025-12-07 23:07:31.181 [INF] <<< RESPONSE: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Status: 304 | 59ms | Client: ::1
+2025-12-07 23:07:31.190 [INF] <<< RESPONSE: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Status: 304 | 68ms | Client: ::1
+2025-12-07 23:07:31.201 [INF] <<< RESPONSE: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Status: 304 | 77ms | Client: ::1
+2025-12-07 23:07:31.216 [INF] <<< RESPONSE: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Status: 304 | 85ms | Client: ::1
+2025-12-07 23:07:43.769 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-07 23:07:43.784 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-07 23:07:43.859 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 74ms | Client: ::1
+2025-12-07 23:07:43.863 [INF] HTTP GET /Admin/User responded 200 in 89.2078 ms
+2025-12-07 23:07:43.873 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 103ms | Client: ::1
+2025-12-07 23:34:36.172 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 23:34:36.256 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 23:34:38.695 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-07 23:34:39.121 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-07 23:34:39.411 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 289ms | Client: ::1
+2025-12-07 23:34:39.424 [INF] HTTP GET /Admin/User responded 200 in 713.1825 ms
+2025-12-07 23:34:39.445 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 765ms | Client: ::1
+2025-12-07 23:49:14.317 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 23:49:14.420 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 23:49:17.205 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-07 23:49:17.313 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-07 23:49:17.696 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 383ms | Client: ::1
+2025-12-07 23:49:17.709 [INF] HTTP GET /Admin/User responded 200 in 486.9282 ms
+2025-12-07 23:49:17.729 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 539ms | Client: ::1
+2025-12-07 23:49:39.122 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 23:49:39.223 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 23:49:41.625 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-07 23:49:41.727 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-07 23:49:42.114 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 386ms | Client: ::1
+2025-12-07 23:49:42.125 [INF] HTTP GET /Admin/User responded 200 in 484.2063 ms
+2025-12-07 23:49:42.145 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 532ms | Client: ::1
+2025-12-07 23:57:50.637 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 23:57:50.680 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-07 23:57:51.911 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-07 23:57:51.978 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-07 23:57:52.158 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 180ms | Client: ::1
+2025-12-07 23:57:52.164 [INF] HTTP GET /Admin/User responded 200 in 244.9078 ms
+2025-12-07 23:57:52.170 [INF] >>> REQUEST: GET /GiveAid.Web.styles.css | Client: ::1
+2025-12-07 23:57:52.175 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 274ms | Client: ::1
+2025-12-07 23:57:52.178 [INF] HTTP GET /GiveAid.Web.styles.css responded 304 in 3.4251 ms
+2025-12-07 23:57:52.183 [INF] <<< RESPONSE: GET /GiveAid.Web.styles.css | Status: 304 | 12ms | Client: ::1

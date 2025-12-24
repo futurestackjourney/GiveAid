@@ -1,0 +1,23 @@
+﻿@model IEnumerable<GiveAid.Application.DTOs.About.AboutSectionListDto>
+<h2>Deleted About Sections</h2>
+
+<a asp-action="Index" class="btn btn-secondary mb-3">Back</a>
+
+<table class="table">
+    <thead><tr><th>Title</th><th>Key</th><th>Deleted At</th><th></th></tr></thead>
+    <tbody>
+        @foreach(var s in Model)
+        {
+            <tr>
+                <td>@s.Title</td>
+                <td>@s.Key</td>
+                <td>@s.UpdatedAt.ToString("yyyy-MM-dd")</td>
+                <td>
+                    <form asp-action="Restore" asp-route-id="@s.Id" method="post" class="d-inline">
+                        <button class="btn btn-sm btn-success">Restore</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

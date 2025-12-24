@@ -1,0 +1,44 @@
+﻿@model GiveAid.Application.DTOs.About.AboutSectionUpdateDto
+
+<h2>Edit Section</h2>
+
+<form asp-action="Edit" enctype="multipart/form-data" method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="mb-3">
+        <label asp-for="Key" class="form-label"></label>
+        <input asp-for="Key" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Title" class="form-label"></label>
+        <input asp-for="Title" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Content" class="form-label"></label>
+        <textarea asp-for="Content" class="form-control" rows="8"></textarea>
+    </div>
+
+    <div class="mb-3">
+        <label>Current Images</label>
+        <div class="d-flex gap-2 flex-wrap">
+            @if (Model != null)
+            {
+                // We'll fetch images via the detail endpoint in the controller or via the service in the GET
+            }
+        </div>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="NewImageFiles" class="form-label">Add More Images</label>
+        <input asp-for="NewImageFiles" type="file" multiple class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-success">Save</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

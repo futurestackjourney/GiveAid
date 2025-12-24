@@ -1,0 +1,2188 @@
+2025-12-02 01:38:33.164 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:38:33.175 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:38:33.287 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 112ms | Client: ::1
+2025-12-02 01:38:33.293 [INF] HTTP GET /auth/register responded 200 in 118.2524 ms
+2025-12-02 01:38:33.302 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 137ms | Client: ::1
+2025-12-02 01:38:33.342 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 01:38:33.342 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-02 01:38:33.348 [INF] HTTP GET /css/site.css responded 304 in 0.4893 ms
+2025-12-02 01:38:33.351 [INF] HTTP GET /js/site.js responded 304 in 0.3969 ms
+2025-12-02 01:38:33.360 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 17ms | Client: ::1
+2025-12-02 01:38:33.371 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 28ms | Client: ::1
+2025-12-02 01:38:33.465 [INF] >>> REQUEST: GET /images/Data_security_02 | Client: ::1
+2025-12-02 01:38:33.475 [INF] >>> REQUEST: GET /images/Data_security_02 | Client: ::1
+2025-12-02 01:38:33.479 [INF] <<< RESPONSE: GET /images/Data_security_02 | Status: 404 | 4ms | Client: ::1
+2025-12-02 01:38:33.483 [INF] HTTP GET /images/Data_security_02 responded 404 in 13.2327 ms
+2025-12-02 01:38:33.491 [INF] <<< RESPONSE: GET /images/Data_security_02 | Status: 404 | 26ms | Client: ::1
+2025-12-02 01:38:41.060 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:38:41.069 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:38:41.077 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 01:38:41.081 [INF] HTTP GET /auth/register responded 200 in 16.8979 ms
+2025-12-02 01:38:41.091 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 30ms | Client: ::1
+2025-12-02 01:38:41.154 [INF] >>> REQUEST: GET /images/Data_security_02 | Client: ::1
+2025-12-02 01:38:41.159 [INF] >>> REQUEST: GET /images/Data_security_02 | Client: ::1
+2025-12-02 01:38:41.162 [INF] <<< RESPONSE: GET /images/Data_security_02 | Status: 404 | 3ms | Client: ::1
+2025-12-02 01:38:41.167 [INF] HTTP GET /images/Data_security_02 responded 404 in 8.7467 ms
+2025-12-02 01:38:41.176 [INF] <<< RESPONSE: GET /images/Data_security_02 | Status: 404 | 21ms | Client: ::1
+2025-12-02 01:38:44.312 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 01:38:44.316 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 01:38:44.323 [INF] Login page visited.
+2025-12-02 01:38:44.335 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 19ms | Client: ::1
+2025-12-02 01:38:44.339 [INF] HTTP GET /Auth/Login responded 200 in 23.5923 ms
+2025-12-02 01:38:44.351 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 39ms | Client: ::1
+2025-12-02 01:38:53.053 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:38:53.057 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:38:53.065 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 8ms | Client: ::1
+2025-12-02 01:38:53.070 [INF] HTTP GET /auth/register responded 200 in 13.5636 ms
+2025-12-02 01:38:53.080 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 27ms | Client: ::1
+2025-12-02 01:38:53.144 [INF] >>> REQUEST: GET /images/Data_security_02 | Client: ::1
+2025-12-02 01:38:53.149 [INF] >>> REQUEST: GET /images/Data_security_02 | Client: ::1
+2025-12-02 01:38:53.153 [INF] <<< RESPONSE: GET /images/Data_security_02 | Status: 404 | 3ms | Client: ::1
+2025-12-02 01:38:53.157 [INF] HTTP GET /images/Data_security_02 responded 404 in 8.8107 ms
+2025-12-02 01:38:53.165 [INF] <<< RESPONSE: GET /images/Data_security_02 | Status: 404 | 21ms | Client: ::1
+2025-12-02 01:39:52.721 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-02 01:39:52.817 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-02 01:39:55.262 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:39:55.331 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:39:55.605 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 273ms | Client: ::1
+2025-12-02 01:39:55.615 [INF] HTTP GET /auth/register responded 200 in 338.4177 ms
+2025-12-02 01:39:55.636 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 388ms | Client: ::1
+2025-12-02 01:39:55.660 [INF] >>> REQUEST: GET /images/Data_security_02 | Client: ::1
+2025-12-02 01:39:55.671 [INF] >>> REQUEST: GET /images/Data_security_02 | Client: ::1
+2025-12-02 01:39:55.675 [INF] <<< RESPONSE: GET /images/Data_security_02 | Status: 404 | 4ms | Client: ::1
+2025-12-02 01:39:55.679 [INF] HTTP GET /images/Data_security_02 responded 404 in 14.9446 ms
+2025-12-02 01:39:55.688 [INF] <<< RESPONSE: GET /images/Data_security_02 | Status: 404 | 27ms | Client: ::1
+2025-12-02 01:40:32.416 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:40:32.432 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:40:32.559 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 126ms | Client: ::1
+2025-12-02 01:40:32.564 [INF] HTTP GET /auth/register responded 200 in 143.6805 ms
+2025-12-02 01:40:32.578 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 162ms | Client: ::1
+2025-12-02 01:40:32.629 [INF] >>> REQUEST: GET /images/Data_security_02 | Client: ::1
+2025-12-02 01:40:32.634 [INF] >>> REQUEST: GET /images/Data_security_02 | Client: ::1
+2025-12-02 01:40:32.639 [INF] <<< RESPONSE: GET /images/Data_security_02 | Status: 404 | 4ms | Client: ::1
+2025-12-02 01:40:32.644 [INF] HTTP GET /images/Data_security_02 responded 404 in 10.1716 ms
+2025-12-02 01:40:32.653 [INF] <<< RESPONSE: GET /images/Data_security_02 | Status: 404 | 23ms | Client: ::1
+2025-12-02 01:40:33.269 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:40:33.280 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:40:33.320 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 39ms | Client: ::1
+2025-12-02 01:40:33.325 [INF] HTTP GET /auth/register responded 200 in 50.9834 ms
+2025-12-02 01:40:33.341 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 71ms | Client: ::1
+2025-12-02 01:40:33.395 [INF] >>> REQUEST: GET /images/Data_security_02 | Client: ::1
+2025-12-02 01:40:33.399 [INF] >>> REQUEST: GET /images/Data_security_02 | Client: ::1
+2025-12-02 01:40:33.404 [INF] <<< RESPONSE: GET /images/Data_security_02 | Status: 404 | 4ms | Client: ::1
+2025-12-02 01:40:33.409 [INF] HTTP GET /images/Data_security_02 responded 404 in 10.6845 ms
+2025-12-02 01:40:33.418 [INF] <<< RESPONSE: GET /images/Data_security_02 | Status: 404 | 23ms | Client: ::1
+2025-12-02 01:40:33.854 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:40:33.863 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:40:33.880 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 16ms | Client: ::1
+2025-12-02 01:40:33.884 [INF] HTTP GET /auth/register responded 200 in 24.5944 ms
+2025-12-02 01:40:33.899 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 44ms | Client: ::1
+2025-12-02 01:40:33.958 [INF] >>> REQUEST: GET /images/Data_security_02 | Client: ::1
+2025-12-02 01:40:33.964 [INF] >>> REQUEST: GET /images/Data_security_02 | Client: ::1
+2025-12-02 01:40:33.969 [INF] <<< RESPONSE: GET /images/Data_security_02 | Status: 404 | 4ms | Client: ::1
+2025-12-02 01:40:33.974 [INF] HTTP GET /images/Data_security_02 responded 404 in 10.8585 ms
+2025-12-02 01:40:33.986 [INF] <<< RESPONSE: GET /images/Data_security_02 | Status: 404 | 28ms | Client: ::1
+2025-12-02 01:40:34.124 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:40:34.129 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:40:34.140 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 10ms | Client: ::1
+2025-12-02 01:40:34.145 [INF] HTTP GET /auth/register responded 200 in 16.4432 ms
+2025-12-02 01:40:34.154 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 30ms | Client: ::1
+2025-12-02 01:40:34.210 [INF] >>> REQUEST: GET /images/Data_security_02 | Client: ::1
+2025-12-02 01:40:34.215 [INF] >>> REQUEST: GET /images/Data_security_02 | Client: ::1
+2025-12-02 01:40:34.221 [INF] <<< RESPONSE: GET /images/Data_security_02 | Status: 404 | 6ms | Client: ::1
+2025-12-02 01:40:34.226 [INF] HTTP GET /images/Data_security_02 responded 404 in 12.6746 ms
+2025-12-02 01:40:34.239 [INF] <<< RESPONSE: GET /images/Data_security_02 | Status: 404 | 28ms | Client: ::1
+2025-12-02 01:40:34.388 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:40:34.393 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:40:34.404 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 11ms | Client: ::1
+2025-12-02 01:40:34.409 [INF] HTTP GET /auth/register responded 200 in 17.0604 ms
+2025-12-02 01:40:34.424 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 36ms | Client: ::1
+2025-12-02 01:40:34.473 [INF] >>> REQUEST: GET /images/Data_security_02 | Client: ::1
+2025-12-02 01:40:34.478 [INF] >>> REQUEST: GET /images/Data_security_02 | Client: ::1
+2025-12-02 01:40:34.482 [INF] <<< RESPONSE: GET /images/Data_security_02 | Status: 404 | 4ms | Client: ::1
+2025-12-02 01:40:34.486 [INF] HTTP GET /images/Data_security_02 responded 404 in 8.2905 ms
+2025-12-02 01:40:34.496 [INF] <<< RESPONSE: GET /images/Data_security_02 | Status: 404 | 23ms | Client: ::1
+2025-12-02 01:40:46.138 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:40:46.144 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:40:46.184 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 39ms | Client: ::1
+2025-12-02 01:40:46.189 [INF] HTTP GET /auth/register responded 200 in 45.8438 ms
+2025-12-02 01:40:46.203 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 64ms | Client: ::1
+2025-12-02 01:40:46.256 [INF] >>> REQUEST: GET /images/Data_security_02 | Client: ::1
+2025-12-02 01:40:46.265 [INF] >>> REQUEST: GET /images/Data_security_02 | Client: ::1
+2025-12-02 01:40:46.268 [INF] <<< RESPONSE: GET /images/Data_security_02 | Status: 404 | 3ms | Client: ::1
+2025-12-02 01:40:46.271 [INF] HTTP GET /images/Data_security_02 responded 404 in 10.1390 ms
+2025-12-02 01:40:46.282 [INF] <<< RESPONSE: GET /images/Data_security_02 | Status: 404 | 25ms | Client: ::1
+2025-12-02 01:41:07.989 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:41:07.996 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:41:08.037 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 41ms | Client: ::1
+2025-12-02 01:41:08.042 [INF] HTTP GET /auth/register responded 200 in 47.0570 ms
+2025-12-02 01:41:08.052 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 62ms | Client: ::1
+2025-12-02 01:41:08.108 [INF] >>> REQUEST: GET /images/Data_security_02.jpg | Client: ::1
+2025-12-02 01:41:08.195 [INF] HTTP GET /images/Data_security_02.jpg responded 200 in 83.1458 ms
+2025-12-02 01:41:08.205 [INF] <<< RESPONSE: GET /images/Data_security_02.jpg | Status: 200 | 96ms | Client: ::1
+2025-12-02 01:42:16.730 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-02 01:42:16.825 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-02 01:42:19.466 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:42:19.537 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:42:19.917 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 380ms | Client: ::1
+2025-12-02 01:42:19.928 [INF] HTTP GET /auth/register responded 200 in 445.0117 ms
+2025-12-02 01:42:19.944 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 493ms | Client: ::1
+2025-12-02 01:42:19.979 [INF] >>> REQUEST: GET /images/5353146.jpg | Client: ::1
+2025-12-02 01:42:20.067 [INF] HTTP GET /images/5353146.jpg responded 200 in 80.1813 ms
+2025-12-02 01:42:20.077 [INF] <<< RESPONSE: GET /images/5353146.jpg | Status: 200 | 97ms | Client: ::1
+2025-12-02 01:45:23.627 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:45:23.636 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 01:45:23.759 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 123ms | Client: ::1
+2025-12-02 01:45:23.768 [INF] HTTP GET /auth/register responded 200 in 136.2355 ms
+2025-12-02 01:45:23.776 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 149ms | Client: ::1
+2025-12-02 01:45:23.864 [INF] >>> REQUEST: GET /images/5353146.jpg | Client: ::1
+2025-12-02 01:45:23.871 [INF] HTTP GET /images/5353146.jpg responded 304 in 3.0839 ms
+2025-12-02 01:45:23.882 [INF] <<< RESPONSE: GET /images/5353146.jpg | Status: 304 | 17ms | Client: ::1
+2025-12-02 02:11:16.477 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:11:16.488 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:11:16.612 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 124ms | Client: ::1
+2025-12-02 02:11:16.617 [INF] HTTP GET /auth/register responded 200 in 136.5279 ms
+2025-12-02 02:11:16.628 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 150ms | Client: ::1
+2025-12-02 02:11:16.654 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 02:11:16.660 [INF] HTTP GET /css/site.css responded 304 in 0.8536 ms
+2025-12-02 02:11:16.675 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 20ms | Client: ::1
+2025-12-02 02:11:16.790 [INF] >>> REQUEST: GET /images/b1.png | Client: ::1
+2025-12-02 02:11:16.855 [INF] HTTP GET /images/b1.png responded 200 in 59.5442 ms
+2025-12-02 02:11:16.866 [INF] <<< RESPONSE: GET /images/b1.png | Status: 200 | 75ms | Client: ::1
+2025-12-02 02:11:58.782 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:11:58.789 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:11:58.899 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 110ms | Client: ::1
+2025-12-02 02:11:58.904 [INF] HTTP GET /auth/register responded 200 in 116.1396 ms
+2025-12-02 02:11:58.916 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 133ms | Client: ::1
+2025-12-02 02:11:58.977 [INF] >>> REQUEST: GET /images/5353146.jpg | Client: ::1
+2025-12-02 02:11:58.982 [INF] HTTP GET /images/5353146.jpg responded 304 in 0.6673 ms
+2025-12-02 02:11:58.994 [INF] <<< RESPONSE: GET /images/5353146.jpg | Status: 304 | 17ms | Client: ::1
+2025-12-02 02:12:12.745 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:12:12.751 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:12:12.825 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 74ms | Client: ::1
+2025-12-02 02:12:12.829 [INF] HTTP GET /auth/register responded 200 in 79.9198 ms
+2025-12-02 02:12:12.838 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 93ms | Client: ::1
+2025-12-02 02:16:56.796 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:16:56.801 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:16:56.918 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 116ms | Client: ::1
+2025-12-02 02:16:56.923 [INF] HTTP GET /auth/register responded 200 in 122.1674 ms
+2025-12-02 02:16:56.937 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 140ms | Client: ::1
+2025-12-02 02:16:57.030 [INF] >>> REQUEST: GET /images/b3 | Client: ::1
+2025-12-02 02:16:57.039 [INF] >>> REQUEST: GET /images/b3 | Client: ::1
+2025-12-02 02:16:57.043 [INF] <<< RESPONSE: GET /images/b3 | Status: 404 | 4ms | Client: ::1
+2025-12-02 02:16:57.048 [INF] HTTP GET /images/b3 responded 404 in 13.2493 ms
+2025-12-02 02:16:57.057 [INF] <<< RESPONSE: GET /images/b3 | Status: 404 | 27ms | Client: ::1
+2025-12-02 02:17:01.151 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:17:01.161 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:17:01.170 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 9ms | Client: ::1
+2025-12-02 02:17:01.174 [INF] HTTP GET /auth/register responded 200 in 17.6533 ms
+2025-12-02 02:17:01.183 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 32ms | Client: ::1
+2025-12-02 02:17:01.236 [INF] >>> REQUEST: GET /images/b3 | Client: ::1
+2025-12-02 02:17:01.241 [INF] >>> REQUEST: GET /images/b3 | Client: ::1
+2025-12-02 02:17:01.245 [INF] <<< RESPONSE: GET /images/b3 | Status: 404 | 4ms | Client: ::1
+2025-12-02 02:17:01.249 [INF] HTTP GET /images/b3 responded 404 in 8.2593 ms
+2025-12-02 02:17:01.259 [INF] <<< RESPONSE: GET /images/b3 | Status: 404 | 22ms | Client: ::1
+2025-12-02 02:17:01.758 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:17:01.762 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:17:01.770 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 02:17:01.773 [INF] HTTP GET /auth/register responded 200 in 11.8406 ms
+2025-12-02 02:17:01.784 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 26ms | Client: ::1
+2025-12-02 02:17:01.837 [INF] >>> REQUEST: GET /images/b3 | Client: ::1
+2025-12-02 02:17:01.841 [INF] >>> REQUEST: GET /images/b3 | Client: ::1
+2025-12-02 02:17:01.846 [INF] <<< RESPONSE: GET /images/b3 | Status: 404 | 4ms | Client: ::1
+2025-12-02 02:17:01.848 [INF] HTTP GET /images/b3 responded 404 in 7.3495 ms
+2025-12-02 02:17:01.858 [INF] <<< RESPONSE: GET /images/b3 | Status: 404 | 20ms | Client: ::1
+2025-12-02 02:17:01.945 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:17:01.951 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:17:01.961 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 9ms | Client: ::1
+2025-12-02 02:17:01.965 [INF] HTTP GET /auth/register responded 200 in 14.3547 ms
+2025-12-02 02:17:01.974 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 28ms | Client: ::1
+2025-12-02 02:17:02.030 [INF] >>> REQUEST: GET /images/b3 | Client: ::1
+2025-12-02 02:17:02.035 [INF] >>> REQUEST: GET /images/b3 | Client: ::1
+2025-12-02 02:17:02.040 [INF] <<< RESPONSE: GET /images/b3 | Status: 404 | 4ms | Client: ::1
+2025-12-02 02:17:02.044 [INF] HTTP GET /images/b3 responded 404 in 9.5502 ms
+2025-12-02 02:17:02.052 [INF] <<< RESPONSE: GET /images/b3 | Status: 404 | 22ms | Client: ::1
+2025-12-02 02:17:23.954 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:17:23.959 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:17:24.050 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 91ms | Client: ::1
+2025-12-02 02:17:24.056 [INF] HTTP GET /auth/register responded 200 in 97.8435 ms
+2025-12-02 02:17:24.065 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 111ms | Client: ::1
+2025-12-02 02:17:24.126 [INF] >>> REQUEST: GET /images/b3.png | Client: ::1
+2025-12-02 02:17:24.196 [INF] HTTP GET /images/b3.png responded 200 in 65.5423 ms
+2025-12-02 02:17:24.206 [INF] <<< RESPONSE: GET /images/b3.png | Status: 200 | 79ms | Client: ::1
+2025-12-02 02:17:51.223 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 02:17:51.233 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 02:17:51.647 [INF] <<< RESPONSE: GET / | Status: 200 | 414ms | Client: ::1
+2025-12-02 02:17:51.653 [INF] HTTP GET / responded 200 in 419.9719 ms
+2025-12-02 02:17:51.662 [INF] <<< RESPONSE: GET / | Status: 200 | 439ms | Client: ::1
+2025-12-02 02:17:51.673 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 02:17:51.677 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 02:17:51.724 [INF] <<< RESPONSE: GET / | Status: 200 | 46ms | Client: ::1
+2025-12-02 02:17:51.729 [INF] HTTP GET / responded 200 in 52.0078 ms
+2025-12-02 02:17:51.739 [INF] <<< RESPONSE: GET / | Status: 200 | 65ms | Client: ::1
+2025-12-02 02:19:23.396 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 02:19:23.409 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 02:19:23.419 [INF] Login page visited.
+2025-12-02 02:19:23.518 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 108ms | Client: ::1
+2025-12-02 02:19:23.523 [INF] HTTP GET /Auth/Login responded 200 in 121.6263 ms
+2025-12-02 02:19:23.533 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 136ms | Client: ::1
+2025-12-02 02:19:23.552 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 02:19:23.557 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 02:19:23.563 [INF] Login page visited.
+2025-12-02 02:19:23.572 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 15ms | Client: ::1
+2025-12-02 02:19:23.579 [INF] HTTP GET /Auth/Login responded 200 in 22.6719 ms
+2025-12-02 02:19:23.589 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 37ms | Client: ::1
+2025-12-02 02:19:29.734 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:19:29.739 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:19:29.747 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 8ms | Client: ::1
+2025-12-02 02:19:29.752 [INF] HTTP GET /auth/register responded 200 in 13.0659 ms
+2025-12-02 02:19:29.761 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 27ms | Client: ::1
+2025-12-02 02:19:29.817 [INF] >>> REQUEST: GET /images/b3.png | Client: ::1
+2025-12-02 02:19:29.822 [INF] HTTP GET /images/b3.png responded 304 in 0.5484 ms
+2025-12-02 02:19:29.831 [INF] <<< RESPONSE: GET /images/b3.png | Status: 304 | 13ms | Client: ::1
+2025-12-02 02:20:41.336 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:20:41.340 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:20:41.351 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 10ms | Client: ::1
+2025-12-02 02:20:41.355 [INF] HTTP GET /auth/register responded 200 in 14.9507 ms
+2025-12-02 02:20:41.364 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 28ms | Client: ::1
+2025-12-02 02:20:41.426 [INF] >>> REQUEST: GET /images/b3.png | Client: ::1
+2025-12-02 02:20:41.490 [INF] HTTP GET /images/b3.png responded 200 in 59.0089 ms
+2025-12-02 02:20:41.501 [INF] <<< RESPONSE: GET /images/b3.png | Status: 200 | 74ms | Client: ::1
+2025-12-02 02:20:50.122 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:20:50.127 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:20:50.138 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 10ms | Client: ::1
+2025-12-02 02:20:50.143 [INF] HTTP GET /auth/register responded 200 in 16.4494 ms
+2025-12-02 02:20:50.153 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 31ms | Client: ::1
+2025-12-02 02:20:50.204 [INF] >>> REQUEST: GET /images/b3.png | Client: ::1
+2025-12-02 02:20:50.208 [INF] HTTP GET /images/b3.png responded 304 in 0.5507 ms
+2025-12-02 02:20:50.216 [INF] <<< RESPONSE: GET /images/b3.png | Status: 304 | 12ms | Client: ::1
+2025-12-02 02:20:50.852 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:20:50.857 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:20:50.865 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 02:20:50.869 [INF] HTTP GET /auth/register responded 200 in 11.5773 ms
+2025-12-02 02:20:50.881 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 28ms | Client: ::1
+2025-12-02 02:20:51.072 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:20:51.077 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:20:51.085 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 02:20:51.090 [INF] HTTP GET /auth/register responded 200 in 13.5213 ms
+2025-12-02 02:20:51.098 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 26ms | Client: ::1
+2025-12-02 02:20:51.313 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:20:51.318 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:20:51.326 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 02:20:51.330 [INF] HTTP GET /auth/register responded 200 in 12.3874 ms
+2025-12-02 02:20:51.342 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 29ms | Client: ::1
+2025-12-02 02:22:56.526 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:22:56.531 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:22:56.662 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 131ms | Client: ::1
+2025-12-02 02:22:56.667 [INF] HTTP GET /auth/register responded 200 in 136.9474 ms
+2025-12-02 02:22:56.676 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 150ms | Client: ::1
+2025-12-02 02:22:56.795 [INF] >>> REQUEST: GET /images/b4.png | Client: ::1
+2025-12-02 02:22:56.855 [INF] HTTP GET /images/b4.png responded 200 in 56.4104 ms
+2025-12-02 02:22:56.863 [INF] <<< RESPONSE: GET /images/b4.png | Status: 200 | 68ms | Client: ::1
+2025-12-02 02:35:08.655 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 02:35:08.659 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 02:35:08.702 [INF] <<< RESPONSE: GET / | Status: 200 | 42ms | Client: ::1
+2025-12-02 02:35:08.704 [INF] HTTP GET / responded 200 in 45.8030 ms
+2025-12-02 02:35:08.710 [INF] <<< RESPONSE: GET / | Status: 200 | 54ms | Client: ::1
+2025-12-02 02:35:08.720 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 02:35:08.723 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 02:35:08.733 [INF] <<< RESPONSE: GET / | Status: 200 | 10ms | Client: ::1
+2025-12-02 02:35:08.737 [INF] HTTP GET / responded 200 in 14.3486 ms
+2025-12-02 02:35:08.742 [INF] <<< RESPONSE: GET / | Status: 200 | 21ms | Client: ::1
+2025-12-02 02:35:18.903 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 02:35:18.913 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 02:35:18.922 [INF] Login page visited.
+2025-12-02 02:35:18.930 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 17ms | Client: ::1
+2025-12-02 02:35:18.933 [INF] HTTP GET /Auth/Login responded 200 in 25.3577 ms
+2025-12-02 02:35:18.938 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 34ms | Client: ::1
+2025-12-02 02:35:18.946 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 02:35:18.948 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 02:35:18.950 [INF] Login page visited.
+2025-12-02 02:35:18.953 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 5ms | Client: ::1
+2025-12-02 02:35:18.956 [INF] HTTP GET /Auth/Login responded 200 in 8.6417 ms
+2025-12-02 02:35:18.962 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 16ms | Client: ::1
+2025-12-02 02:35:25.790 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:35:25.793 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:35:25.800 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 6ms | Client: ::1
+2025-12-02 02:35:25.803 [INF] HTTP GET /auth/register responded 200 in 10.5840 ms
+2025-12-02 02:35:25.808 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 18ms | Client: ::1
+2025-12-02 02:35:25.850 [INF] >>> REQUEST: GET /images/b4.png | Client: ::1
+2025-12-02 02:35:25.854 [INF] HTTP GET /images/b4.png responded 304 in 0.9161 ms
+2025-12-02 02:35:25.859 [INF] <<< RESPONSE: GET /images/b4.png | Status: 304 | 9ms | Client: ::1
+2025-12-02 02:39:04.415 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-02 02:39:04.458 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-02 02:39:05.898 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:39:05.930 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:39:06.063 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 132ms | Client: ::1
+2025-12-02 02:39:06.070 [INF] HTTP GET /auth/register responded 200 in 162.8982 ms
+2025-12-02 02:39:06.080 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 188ms | Client: ::1
+2025-12-02 02:39:06.117 [INF] >>> REQUEST: GET /images/b5.png | Client: ::1
+2025-12-02 02:39:06.174 [INF] HTTP GET /images/b5.png responded 200 in 53.7554 ms
+2025-12-02 02:39:06.178 [INF] <<< RESPONSE: GET /images/b5.png | Status: 200 | 60ms | Client: ::1
+2025-12-02 02:42:35.028 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:42:35.034 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:42:35.094 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 59ms | Client: ::1
+2025-12-02 02:42:35.097 [INF] HTTP GET /auth/register responded 200 in 65.6262 ms
+2025-12-02 02:42:35.102 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 74ms | Client: ::1
+2025-12-02 02:42:35.165 [INF] >>> REQUEST: GET /images/b6.png | Client: ::1
+2025-12-02 02:42:35.226 [INF] HTTP GET /images/b6.png responded 200 in 58.7233 ms
+2025-12-02 02:42:35.231 [INF] <<< RESPONSE: GET /images/b6.png | Status: 200 | 65ms | Client: ::1
+2025-12-02 02:42:38.715 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:42:38.723 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:42:38.738 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 14ms | Client: ::1
+2025-12-02 02:42:38.740 [INF] HTTP GET /auth/register responded 200 in 21.9139 ms
+2025-12-02 02:42:38.745 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 30ms | Client: ::1
+2025-12-02 02:42:39.429 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:42:39.434 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:42:39.441 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 02:42:39.444 [INF] HTTP GET /auth/register responded 200 in 10.8219 ms
+2025-12-02 02:42:39.451 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 21ms | Client: ::1
+2025-12-02 02:42:39.878 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:42:39.880 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:42:39.886 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 5ms | Client: ::1
+2025-12-02 02:42:39.888 [INF] HTTP GET /auth/register responded 200 in 8.1642 ms
+2025-12-02 02:42:39.895 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 17ms | Client: ::1
+2025-12-02 02:42:40.143 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:42:40.146 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:42:40.152 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 5ms | Client: ::1
+2025-12-02 02:42:40.155 [INF] HTTP GET /auth/register responded 200 in 8.6567 ms
+2025-12-02 02:42:40.167 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 24ms | Client: ::1
+2025-12-02 02:42:40.371 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:42:40.373 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:42:40.377 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 4ms | Client: ::1
+2025-12-02 02:42:40.380 [INF] HTTP GET /auth/register responded 200 in 7.2315 ms
+2025-12-02 02:42:40.384 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 13ms | Client: ::1
+2025-12-02 02:42:48.310 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:42:48.312 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:42:48.317 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 5ms | Client: ::1
+2025-12-02 02:42:48.320 [INF] HTTP GET /auth/register responded 200 in 7.6724 ms
+2025-12-02 02:42:48.327 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 17ms | Client: ::1
+2025-12-02 02:42:48.363 [INF] >>> REQUEST: GET /images/b6.png | Client: ::1
+2025-12-02 02:42:48.370 [INF] HTTP GET /images/b6.png responded 304 in 4.1312 ms
+2025-12-02 02:42:48.375 [INF] <<< RESPONSE: GET /images/b6.png | Status: 304 | 11ms | Client: ::1
+2025-12-02 02:42:48.956 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:42:48.961 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:42:48.967 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 5ms | Client: ::1
+2025-12-02 02:42:48.970 [INF] HTTP GET /auth/register responded 200 in 9.3188 ms
+2025-12-02 02:42:48.977 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 21ms | Client: ::1
+2025-12-02 02:43:42.417 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:43:42.419 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:43:42.469 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 50ms | Client: ::1
+2025-12-02 02:43:42.471 [INF] HTTP GET /auth/register responded 200 in 52.0187 ms
+2025-12-02 02:43:42.476 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 59ms | Client: ::1
+2025-12-02 02:43:42.495 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 02:43:42.500 [INF] HTTP GET /css/site.css responded 304 in 0.3875 ms
+2025-12-02 02:43:42.514 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 18ms | Client: ::1
+2025-12-02 02:43:42.545 [INF] >>> REQUEST: GET /images/b7.png | Client: ::1
+2025-12-02 02:43:42.579 [INF] HTTP GET /images/b7.png responded 200 in 31.3557 ms
+2025-12-02 02:43:42.583 [INF] <<< RESPONSE: GET /images/b7.png | Status: 200 | 37ms | Client: ::1
+2025-12-02 02:43:45.781 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:43:45.787 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:43:45.794 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 6ms | Client: ::1
+2025-12-02 02:43:45.796 [INF] HTTP GET /auth/register responded 200 in 12.8160 ms
+2025-12-02 02:43:45.800 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 19ms | Client: ::1
+2025-12-02 02:43:45.833 [INF] >>> REQUEST: GET /images/b7.png | Client: ::1
+2025-12-02 02:43:45.839 [INF] HTTP GET /images/b7.png responded 304 in 4.0274 ms
+2025-12-02 02:43:45.844 [INF] <<< RESPONSE: GET /images/b7.png | Status: 304 | 10ms | Client: ::1
+2025-12-02 02:43:46.632 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:43:46.636 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:43:46.644 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 02:43:46.646 [INF] HTTP GET /auth/register responded 200 in 10.6061 ms
+2025-12-02 02:43:46.651 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 18ms | Client: ::1
+2025-12-02 02:43:46.907 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:43:46.911 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:43:46.918 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 02:43:46.922 [INF] HTTP GET /auth/register responded 200 in 11.5220 ms
+2025-12-02 02:43:46.934 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 27ms | Client: ::1
+2025-12-02 02:43:47.250 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:43:47.254 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:43:47.259 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 5ms | Client: ::1
+2025-12-02 02:43:47.261 [INF] HTTP GET /auth/register responded 200 in 7.7530 ms
+2025-12-02 02:43:47.265 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 14ms | Client: ::1
+2025-12-02 02:43:47.476 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:43:47.480 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:43:47.490 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 9ms | Client: ::1
+2025-12-02 02:43:47.495 [INF] HTTP GET /auth/register responded 200 in 15.0953 ms
+2025-12-02 02:43:47.507 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 31ms | Client: ::1
+2025-12-02 02:43:47.543 [INF] >>> REQUEST: GET /images/b7.png | Client: ::1
+2025-12-02 02:43:47.545 [INF] HTTP GET /images/b7.png responded 304 in 0.4060 ms
+2025-12-02 02:43:47.552 [INF] <<< RESPONSE: GET /images/b7.png | Status: 304 | 8ms | Client: ::1
+2025-12-02 02:43:47.658 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:43:47.662 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:43:47.667 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 5ms | Client: ::1
+2025-12-02 02:43:47.671 [INF] HTTP GET /auth/register responded 200 in 9.2135 ms
+2025-12-02 02:43:47.678 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 20ms | Client: ::1
+2025-12-02 02:47:03.517 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:47:03.520 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:47:03.565 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 45ms | Client: ::1
+2025-12-02 02:47:03.568 [INF] HTTP GET /auth/register responded 200 in 48.2840 ms
+2025-12-02 02:47:03.573 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 56ms | Client: ::1
+2025-12-02 02:47:03.653 [INF] >>> REQUEST: GET /images/b8.png | Client: ::1
+2025-12-02 02:47:03.685 [INF] HTTP GET /images/b8.png responded 200 in 29.6987 ms
+2025-12-02 02:47:03.688 [INF] <<< RESPONSE: GET /images/b8.png | Status: 200 | 35ms | Client: ::1
+2025-12-02 02:47:07.319 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:47:07.327 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:47:07.332 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 4ms | Client: ::1
+2025-12-02 02:47:07.334 [INF] HTTP GET /auth/register responded 200 in 11.8316 ms
+2025-12-02 02:47:07.342 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 22ms | Client: ::1
+2025-12-02 02:47:07.991 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:47:07.995 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:47:08.003 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 02:47:08.007 [INF] HTTP GET /auth/register responded 200 in 11.8910 ms
+2025-12-02 02:47:08.023 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 31ms | Client: ::1
+2025-12-02 02:47:08.210 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:47:08.215 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:47:08.223 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 02:47:08.228 [INF] HTTP GET /auth/register responded 200 in 13.6691 ms
+2025-12-02 02:47:08.236 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 25ms | Client: ::1
+2025-12-02 02:47:08.421 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:47:08.425 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:47:08.433 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 02:47:08.437 [INF] HTTP GET /auth/register responded 200 in 11.6937 ms
+2025-12-02 02:47:08.447 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 25ms | Client: ::1
+2025-12-02 02:49:34.494 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:49:34.496 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:49:34.540 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 44ms | Client: ::1
+2025-12-02 02:49:34.542 [INF] HTTP GET /auth/register responded 200 in 46.3010 ms
+2025-12-02 02:49:34.548 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 53ms | Client: ::1
+2025-12-02 02:49:34.587 [INF] >>> REQUEST: GET /images/b9.png | Client: ::1
+2025-12-02 02:49:34.639 [INF] HTTP GET /images/b9.png responded 200 in 49.3126 ms
+2025-12-02 02:49:34.644 [INF] <<< RESPONSE: GET /images/b9.png | Status: 200 | 56ms | Client: ::1
+2025-12-02 02:49:38.395 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:49:38.403 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:49:38.407 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 4ms | Client: ::1
+2025-12-02 02:49:38.409 [INF] HTTP GET /auth/register responded 200 in 11.6393 ms
+2025-12-02 02:49:38.414 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 18ms | Client: ::1
+2025-12-02 02:49:39.091 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:49:39.093 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:49:39.098 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 4ms | Client: ::1
+2025-12-02 02:49:39.101 [INF] HTTP GET /auth/register responded 200 in 7.8105 ms
+2025-12-02 02:49:39.105 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 13ms | Client: ::1
+2025-12-02 02:49:43.999 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:49:44.003 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:49:44.050 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 47ms | Client: ::1
+2025-12-02 02:49:44.052 [INF] HTTP GET /auth/register responded 200 in 51.4968 ms
+2025-12-02 02:49:44.057 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 58ms | Client: ::1
+2025-12-02 02:49:44.099 [INF] >>> REQUEST: GET /images/b.png | Client: ::1
+2025-12-02 02:49:44.105 [INF] >>> REQUEST: GET /images/b.png | Client: ::1
+2025-12-02 02:49:44.107 [INF] <<< RESPONSE: GET /images/b.png | Status: 404 | 2ms | Client: ::1
+2025-12-02 02:49:44.109 [INF] HTTP GET /images/b.png responded 404 in 8.4346 ms
+2025-12-02 02:49:44.115 [INF] <<< RESPONSE: GET /images/b.png | Status: 404 | 15ms | Client: ::1
+2025-12-02 02:50:03.648 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-02 02:50:03.696 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-02 02:50:05.074 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:50:05.114 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:50:05.289 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 175ms | Client: ::1
+2025-12-02 02:50:05.296 [INF] HTTP GET /auth/register responded 200 in 213.3917 ms
+2025-12-02 02:50:05.314 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 246ms | Client: ::1
+2025-12-02 02:50:05.349 [INF] >>> REQUEST: GET /images/b9.png | Client: ::1
+2025-12-02 02:50:05.355 [INF] HTTP GET /images/b9.png responded 304 in 3.1332 ms
+2025-12-02 02:50:05.360 [INF] <<< RESPONSE: GET /images/b9.png | Status: 304 | 10ms | Client: ::1
+2025-12-02 02:51:36.476 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:51:36.481 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:51:36.543 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 62ms | Client: ::1
+2025-12-02 02:51:36.547 [INF] HTTP GET /auth/register responded 200 in 68.1462 ms
+2025-12-02 02:51:36.553 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 76ms | Client: ::1
+2025-12-02 02:51:36.593 [INF] >>> REQUEST: GET /images/1.png | Client: ::1
+2025-12-02 02:51:36.646 [INF] HTTP GET /images/1.png responded 200 in 50.5606 ms
+2025-12-02 02:51:36.651 [INF] <<< RESPONSE: GET /images/1.png | Status: 200 | 57ms | Client: ::1
+2025-12-02 02:52:54.008 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:52:54.015 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:52:54.064 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 49ms | Client: ::1
+2025-12-02 02:52:54.066 [INF] HTTP GET /auth/register responded 200 in 54.7318 ms
+2025-12-02 02:52:54.075 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 66ms | Client: ::1
+2025-12-02 02:52:54.103 [INF] >>> REQUEST: GET /images/1.png | Client: ::1
+2025-12-02 02:52:54.107 [INF] HTTP GET /images/1.png responded 304 in 2.0871 ms
+2025-12-02 02:52:54.112 [INF] <<< RESPONSE: GET /images/1.png | Status: 304 | 8ms | Client: ::1
+2025-12-02 02:53:09.707 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:53:09.710 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:53:09.763 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 53ms | Client: ::1
+2025-12-02 02:53:09.766 [INF] HTTP GET /auth/register responded 200 in 56.4216 ms
+2025-12-02 02:53:09.770 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 63ms | Client: ::1
+2025-12-02 02:53:09.806 [INF] >>> REQUEST: GET /images/1.png | Client: ::1
+2025-12-02 02:53:09.809 [INF] HTTP GET /images/1.png responded 304 in 0.5070 ms
+2025-12-02 02:53:09.815 [INF] <<< RESPONSE: GET /images/1.png | Status: 304 | 8ms | Client: ::1
+2025-12-02 02:53:44.505 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:53:44.508 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:53:44.551 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 42ms | Client: ::1
+2025-12-02 02:53:44.553 [INF] HTTP GET /auth/register responded 200 in 45.5917 ms
+2025-12-02 02:53:44.558 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 53ms | Client: ::1
+2025-12-02 02:53:44.588 [INF] >>> REQUEST: GET /images/1.png | Client: ::1
+2025-12-02 02:53:44.594 [INF] HTTP GET /images/1.png responded 304 in 1.3266 ms
+2025-12-02 02:53:44.598 [INF] <<< RESPONSE: GET /images/1.png | Status: 304 | 9ms | Client: ::1
+2025-12-02 02:53:53.665 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:53:53.668 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:53:53.712 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 44ms | Client: ::1
+2025-12-02 02:53:53.715 [INF] HTTP GET /auth/register responded 200 in 47.5276 ms
+2025-12-02 02:53:53.720 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 54ms | Client: ::1
+2025-12-02 02:54:05.186 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:54:05.188 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:54:05.235 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 46ms | Client: ::1
+2025-12-02 02:54:05.238 [INF] HTTP GET /auth/register responded 200 in 49.7408 ms
+2025-12-02 02:54:05.242 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 56ms | Client: ::1
+2025-12-02 02:54:05.277 [INF] >>> REQUEST: GET /images/1.png | Client: ::1
+2025-12-02 02:54:05.280 [INF] HTTP GET /images/1.png responded 304 in 1.1039 ms
+2025-12-02 02:54:05.285 [INF] <<< RESPONSE: GET /images/1.png | Status: 304 | 7ms | Client: ::1
+2025-12-02 02:54:33.085 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:54:33.088 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:54:33.143 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 55ms | Client: ::1
+2025-12-02 02:54:33.145 [INF] HTTP GET /auth/register responded 200 in 58.0395 ms
+2025-12-02 02:54:33.150 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 65ms | Client: ::1
+2025-12-02 02:54:33.184 [INF] >>> REQUEST: GET /images/1.png | Client: ::1
+2025-12-02 02:54:33.191 [INF] HTTP GET /images/1.png responded 304 in 0.4037 ms
+2025-12-02 02:54:33.194 [INF] <<< RESPONSE: GET /images/1.png | Status: 304 | 9ms | Client: ::1
+2025-12-02 02:54:46.226 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:54:46.229 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:54:46.271 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 42ms | Client: ::1
+2025-12-02 02:54:46.274 [INF] HTTP GET /auth/register responded 200 in 45.7125 ms
+2025-12-02 02:54:46.281 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 55ms | Client: ::1
+2025-12-02 02:54:56.265 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:54:56.267 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:54:56.312 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 44ms | Client: ::1
+2025-12-02 02:54:56.314 [INF] HTTP GET /auth/register responded 200 in 47.2511 ms
+2025-12-02 02:54:56.319 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 54ms | Client: ::1
+2025-12-02 02:54:56.357 [INF] >>> REQUEST: GET /images/1.png | Client: ::1
+2025-12-02 02:54:56.360 [INF] HTTP GET /images/1.png responded 304 in 1.1591 ms
+2025-12-02 02:54:56.365 [INF] <<< RESPONSE: GET /images/1.png | Status: 304 | 8ms | Client: ::1
+2025-12-02 02:55:01.992 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:55:01.995 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:55:02.050 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 55ms | Client: ::1
+2025-12-02 02:55:02.053 [INF] HTTP GET /auth/register responded 200 in 58.8633 ms
+2025-12-02 02:55:02.057 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 65ms | Client: ::1
+2025-12-02 02:57:03.970 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:57:03.972 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:57:04.013 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 41ms | Client: ::1
+2025-12-02 02:57:04.016 [INF] HTTP GET /auth/register responded 200 in 44.4909 ms
+2025-12-02 02:57:04.022 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 52ms | Client: ::1
+2025-12-02 02:57:04.065 [INF] >>> REQUEST: GET /images/3.png | Client: ::1
+2025-12-02 02:57:04.072 [INF] >>> REQUEST: GET /images/3.png | Client: ::1
+2025-12-02 02:57:04.075 [INF] <<< RESPONSE: GET /images/3.png | Status: 404 | 3ms | Client: ::1
+2025-12-02 02:57:04.077 [INF] HTTP GET /images/3.png responded 404 in 9.4017 ms
+2025-12-02 02:57:04.082 [INF] <<< RESPONSE: GET /images/3.png | Status: 404 | 17ms | Client: ::1
+2025-12-02 02:57:07.345 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:57:07.351 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:57:07.356 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 5ms | Client: ::1
+2025-12-02 02:57:07.359 [INF] HTTP GET /auth/register responded 200 in 10.8352 ms
+2025-12-02 02:57:07.366 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 20ms | Client: ::1
+2025-12-02 02:57:07.397 [INF] >>> REQUEST: GET /images/3.png | Client: ::1
+2025-12-02 02:57:07.400 [INF] >>> REQUEST: GET /images/3.png | Client: ::1
+2025-12-02 02:57:07.403 [INF] <<< RESPONSE: GET /images/3.png | Status: 404 | 2ms | Client: ::1
+2025-12-02 02:57:07.405 [INF] HTTP GET /images/3.png responded 404 in 5.8156 ms
+2025-12-02 02:57:07.410 [INF] <<< RESPONSE: GET /images/3.png | Status: 404 | 12ms | Client: ::1
+2025-12-02 02:57:22.116 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:57:22.119 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:57:22.186 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 67ms | Client: ::1
+2025-12-02 02:57:22.187 [INF] HTTP GET /auth/register responded 200 in 69.2898 ms
+2025-12-02 02:57:22.193 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 76ms | Client: ::1
+2025-12-02 02:57:22.237 [INF] >>> REQUEST: GET /images/3.jpg | Client: ::1
+2025-12-02 02:57:22.242 [INF] >>> REQUEST: GET /images/3.jpg | Client: ::1
+2025-12-02 02:57:22.244 [INF] <<< RESPONSE: GET /images/3.jpg | Status: 404 | 2ms | Client: ::1
+2025-12-02 02:57:22.246 [INF] HTTP GET /images/3.jpg responded 404 in 7.5802 ms
+2025-12-02 02:57:22.251 [INF] <<< RESPONSE: GET /images/3.jpg | Status: 404 | 14ms | Client: ::1
+2025-12-02 02:57:25.229 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:57:25.234 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:57:25.239 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 4ms | Client: ::1
+2025-12-02 02:57:25.241 [INF] HTTP GET /auth/register responded 200 in 9.3030 ms
+2025-12-02 02:57:25.245 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 15ms | Client: ::1
+2025-12-02 02:57:25.275 [INF] >>> REQUEST: GET /images/3.jpg | Client: ::1
+2025-12-02 02:57:25.279 [INF] >>> REQUEST: GET /images/3.jpg | Client: ::1
+2025-12-02 02:57:25.282 [INF] <<< RESPONSE: GET /images/3.jpg | Status: 404 | 3ms | Client: ::1
+2025-12-02 02:57:25.285 [INF] HTTP GET /images/3.jpg responded 404 in 7.6366 ms
+2025-12-02 02:57:25.290 [INF] <<< RESPONSE: GET /images/3.jpg | Status: 404 | 14ms | Client: ::1
+2025-12-02 02:57:32.904 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:57:32.907 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:57:32.971 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 64ms | Client: ::1
+2025-12-02 02:57:32.973 [INF] HTTP GET /auth/register responded 200 in 66.2529 ms
+2025-12-02 02:57:32.977 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 72ms | Client: ::1
+2025-12-02 02:57:33.021 [INF] >>> REQUEST: GET /images/b3.jpg | Client: ::1
+2025-12-02 02:57:33.062 [INF] HTTP GET /images/b3.jpg responded 200 in 39.7199 ms
+2025-12-02 02:57:33.066 [INF] <<< RESPONSE: GET /images/b3.jpg | Status: 200 | 45ms | Client: ::1
+2025-12-02 02:58:34.520 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:58:34.523 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:58:34.621 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 98ms | Client: ::1
+2025-12-02 02:58:34.623 [INF] HTTP GET /auth/register responded 200 in 100.9281 ms
+2025-12-02 02:58:34.629 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 109ms | Client: ::1
+2025-12-02 02:58:34.683 [INF] >>> REQUEST: GET /images/b3.jpg | Client: ::1
+2025-12-02 02:58:34.685 [INF] HTTP GET /images/b3.jpg responded 304 in 0.5454 ms
+2025-12-02 02:58:34.695 [INF] <<< RESPONSE: GET /images/b3.jpg | Status: 304 | 11ms | Client: ::1
+2025-12-02 02:58:36.419 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:58:36.426 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:58:36.431 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 4ms | Client: ::1
+2025-12-02 02:58:36.432 [INF] HTTP GET /auth/register responded 200 in 11.6400 ms
+2025-12-02 02:58:36.437 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 18ms | Client: ::1
+2025-12-02 02:58:37.021 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:58:37.024 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:58:37.030 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 5ms | Client: ::1
+2025-12-02 02:58:37.032 [INF] HTTP GET /auth/register responded 200 in 8.2124 ms
+2025-12-02 02:58:37.038 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 16ms | Client: ::1
+2025-12-02 02:58:37.412 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:58:37.417 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:58:37.425 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 02:58:37.430 [INF] HTTP GET /auth/register responded 200 in 13.9473 ms
+2025-12-02 02:58:37.442 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 30ms | Client: ::1
+2025-12-02 02:58:37.659 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:58:37.661 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:58:37.667 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 5ms | Client: ::1
+2025-12-02 02:58:37.668 [INF] HTTP GET /auth/register responded 200 in 7.7527 ms
+2025-12-02 02:58:37.681 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 21ms | Client: ::1
+2025-12-02 02:58:45.804 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:58:45.806 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:58:45.861 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 55ms | Client: ::1
+2025-12-02 02:58:45.865 [INF] HTTP GET /auth/register responded 200 in 58.9789 ms
+2025-12-02 02:58:45.869 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 65ms | Client: ::1
+2025-12-02 02:58:45.906 [INF] >>> REQUEST: GET /images/b3.jpg | Client: ::1
+2025-12-02 02:58:45.909 [INF] HTTP GET /images/b3.jpg responded 304 in 1.0220 ms
+2025-12-02 02:58:45.917 [INF] <<< RESPONSE: GET /images/b3.jpg | Status: 304 | 10ms | Client: ::1
+2025-12-02 02:59:12.534 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:59:12.537 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:59:12.588 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 51ms | Client: ::1
+2025-12-02 02:59:12.590 [INF] HTTP GET /auth/register responded 200 in 53.9451 ms
+2025-12-02 02:59:12.596 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 61ms | Client: ::1
+2025-12-02 02:59:12.690 [INF] >>> REQUEST: GET /images/b3.jpg | Client: ::1
+2025-12-02 02:59:12.693 [INF] HTTP GET /images/b3.jpg responded 304 in 1.1597 ms
+2025-12-02 02:59:12.700 [INF] <<< RESPONSE: GET /images/b3.jpg | Status: 304 | 9ms | Client: ::1
+2025-12-02 02:59:26.111 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:59:26.113 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 02:59:26.195 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 82ms | Client: ::1
+2025-12-02 02:59:26.197 [INF] HTTP GET /auth/register responded 200 in 84.7163 ms
+2025-12-02 02:59:26.203 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 92ms | Client: ::1
+2025-12-02 06:12:38.507 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:12:38.519 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:12:38.534 [INF] Login page visited.
+2025-12-02 06:12:38.629 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 110ms | Client: ::1
+2025-12-02 06:12:38.633 [INF] HTTP GET /Auth/Login responded 200 in 119.5789 ms
+2025-12-02 06:12:38.644 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 136ms | Client: ::1
+2025-12-02 06:12:38.664 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:12:38.669 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:12:38.673 [INF] Login page visited.
+2025-12-02 06:12:38.683 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 14ms | Client: ::1
+2025-12-02 06:12:38.687 [INF] HTTP GET /Auth/Login responded 200 in 18.9562 ms
+2025-12-02 06:12:38.700 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 36ms | Client: ::1
+2025-12-02 06:12:38.749 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 06:12:38.750 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-02 06:12:38.756 [INF] HTTP GET /css/site.css responded 304 in 0.4053 ms
+2025-12-02 06:12:38.759 [INF] HTTP GET /js/site.js responded 304 in 0.3600 ms
+2025-12-02 06:12:38.767 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 17ms | Client: ::1
+2025-12-02 06:12:38.776 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 25ms | Client: ::1
+2025-12-02 06:12:47.916 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:12:47.920 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:12:47.931 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 11ms | Client: ::1
+2025-12-02 06:12:47.936 [INF] HTTP GET /auth/register responded 200 in 16.6260 ms
+2025-12-02 06:12:47.944 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 27ms | Client: ::1
+2025-12-02 06:12:48.010 [INF] >>> REQUEST: GET /images/b3.jpg | Client: ::1
+2025-12-02 06:12:48.015 [INF] HTTP GET /images/b3.jpg responded 304 in 0.5632 ms
+2025-12-02 06:12:48.023 [INF] <<< RESPONSE: GET /images/b3.jpg | Status: 304 | 13ms | Client: ::1
+2025-12-02 06:14:45.366 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:14:45.371 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:14:45.466 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 95ms | Client: ::1
+2025-12-02 06:14:45.471 [INF] HTTP GET /auth/register responded 200 in 101.3651 ms
+2025-12-02 06:14:45.480 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 114ms | Client: ::1
+2025-12-02 06:15:20.943 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-02 06:15:20.951 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-02 06:15:20.955 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 3ms | Client: ::1
+2025-12-02 06:15:20.959 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 11.0187 ms
+2025-12-02 06:15:20.969 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 25ms | Client: ::1
+2025-12-02 06:15:21.099 [INF] >>> REQUEST: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map | Client: ::1
+2025-12-02 06:15:21.139 [INF] >>> REQUEST: GET /lib/bootstrap/dist/css/bootstrap.min.css.map | Client: ::1
+2025-12-02 06:15:21.214 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 111.0467 ms
+2025-12-02 06:15:21.226 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map | Status: 200 | 127ms | Client: ::1
+2025-12-02 06:15:21.278 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 113.2760 ms
+2025-12-02 06:15:21.285 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/css/bootstrap.min.css.map | Status: 200 | 146ms | Client: ::1
+2025-12-02 06:15:42.386 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:15:42.391 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:15:42.533 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 141ms | Client: ::1
+2025-12-02 06:15:42.537 [INF] HTTP GET /auth/register responded 200 in 146.1295 ms
+2025-12-02 06:15:42.548 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 162ms | Client: ::1
+2025-12-02 06:15:46.757 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-02 06:15:46.765 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-02 06:15:46.769 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 3ms | Client: ::1
+2025-12-02 06:15:46.772 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 10.7282 ms
+2025-12-02 06:15:46.781 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 23ms | Client: ::1
+2025-12-02 06:16:30.412 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:16:30.416 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:16:30.527 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 111ms | Client: ::1
+2025-12-02 06:16:30.534 [INF] HTTP GET /auth/register responded 200 in 118.8481 ms
+2025-12-02 06:16:30.545 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 132ms | Client: ::1
+2025-12-02 06:16:30.605 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-02 06:16:30.617 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-02 06:16:30.627 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 10ms | Client: ::1
+2025-12-02 06:16:30.632 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 21.6271 ms
+2025-12-02 06:16:30.644 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 38ms | Client: ::1
+2025-12-02 06:17:12.106 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:17:12.113 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:17:12.256 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 143ms | Client: ::1
+2025-12-02 06:17:12.261 [INF] HTTP GET /auth/register responded 200 in 149.1206 ms
+2025-12-02 06:17:12.270 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 164ms | Client: ::1
+2025-12-02 06:17:26.759 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:17:26.764 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:17:26.862 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 97ms | Client: ::1
+2025-12-02 06:17:26.867 [INF] HTTP GET /auth/register responded 200 in 103.8056 ms
+2025-12-02 06:17:26.877 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 118ms | Client: ::1
+2025-12-02 06:17:41.024 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:17:41.028 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:17:41.122 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 94ms | Client: ::1
+2025-12-02 06:17:41.127 [INF] HTTP GET /auth/register responded 200 in 98.9437 ms
+2025-12-02 06:17:41.135 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 110ms | Client: ::1
+2025-12-02 06:17:43.603 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:17:43.617 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:17:43.625 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 06:17:43.630 [INF] HTTP GET /auth/register responded 200 in 21.4692 ms
+2025-12-02 06:17:43.639 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 35ms | Client: ::1
+2025-12-02 06:17:52.794 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:17:52.798 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:17:52.916 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 117ms | Client: ::1
+2025-12-02 06:17:52.920 [INF] HTTP GET /auth/register responded 200 in 122.0639 ms
+2025-12-02 06:17:52.930 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 136ms | Client: ::1
+2025-12-02 06:18:32.596 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:18:32.602 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:18:32.764 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 162ms | Client: ::1
+2025-12-02 06:18:32.769 [INF] HTTP GET /auth/register responded 200 in 167.9757 ms
+2025-12-02 06:18:32.779 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 182ms | Client: ::1
+2025-12-02 06:18:50.146 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:18:50.151 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:18:50.260 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 109ms | Client: ::1
+2025-12-02 06:18:50.265 [INF] HTTP GET /auth/register responded 200 in 115.3267 ms
+2025-12-02 06:18:50.276 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 130ms | Client: ::1
+2025-12-02 06:19:04.082 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:19:04.087 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:19:04.196 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 109ms | Client: ::1
+2025-12-02 06:19:04.203 [INF] HTTP GET /auth/register responded 200 in 116.5622 ms
+2025-12-02 06:19:04.217 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 134ms | Client: ::1
+2025-12-02 06:20:57.263 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:20:57.268 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:20:57.372 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 103ms | Client: ::1
+2025-12-02 06:20:57.377 [INF] HTTP GET /auth/register responded 200 in 109.0143 ms
+2025-12-02 06:20:57.386 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 122ms | Client: ::1
+2025-12-02 06:22:19.459 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:22:19.472 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:22:19.480 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 06:22:19.484 [INF] HTTP GET /auth/register responded 200 in 19.4242 ms
+2025-12-02 06:22:19.494 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 34ms | Client: ::1
+2025-12-02 06:22:24.184 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:22:24.188 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:22:24.307 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 119ms | Client: ::1
+2025-12-02 06:22:24.312 [INF] HTTP GET /auth/register responded 200 in 123.6633 ms
+2025-12-02 06:22:24.321 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 137ms | Client: ::1
+2025-12-02 06:23:21.358 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:23:21.363 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:23:21.533 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 170ms | Client: ::1
+2025-12-02 06:23:21.537 [INF] HTTP GET /auth/register responded 200 in 174.5599 ms
+2025-12-02 06:23:21.551 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 192ms | Client: ::1
+2025-12-02 06:24:48.245 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:24:48.250 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:24:48.283 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 33ms | Client: ::1
+2025-12-02 06:24:48.288 [INF] HTTP GET /auth/register responded 200 in 38.6745 ms
+2025-12-02 06:24:48.297 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 52ms | Client: ::1
+2025-12-02 06:26:19.797 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:26:19.802 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:26:19.969 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 166ms | Client: ::1
+2025-12-02 06:26:19.973 [INF] HTTP GET /auth/register responded 200 in 171.3761 ms
+2025-12-02 06:26:19.981 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 184ms | Client: ::1
+2025-12-02 06:26:31.534 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:26:31.538 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:26:31.652 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 114ms | Client: ::1
+2025-12-02 06:26:31.656 [INF] HTTP GET /auth/register responded 200 in 118.3872 ms
+2025-12-02 06:26:31.665 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 130ms | Client: ::1
+2025-12-02 06:27:03.572 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:27:03.576 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:27:03.798 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 222ms | Client: ::1
+2025-12-02 06:27:03.804 [INF] HTTP GET /auth/register responded 200 in 228.0676 ms
+2025-12-02 06:27:03.819 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 247ms | Client: ::1
+2025-12-02 06:27:18.594 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:27:18.599 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:27:18.734 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 135ms | Client: ::1
+2025-12-02 06:27:18.739 [INF] HTTP GET /auth/register responded 200 in 140.4152 ms
+2025-12-02 06:27:18.747 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 153ms | Client: ::1
+2025-12-02 06:27:55.413 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:27:55.417 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:27:55.548 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 130ms | Client: ::1
+2025-12-02 06:27:55.553 [INF] HTTP GET /auth/register responded 200 in 135.6206 ms
+2025-12-02 06:27:55.562 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 148ms | Client: ::1
+2025-12-02 06:27:56.183 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:27:56.193 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:27:56.201 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 06:27:56.205 [INF] HTTP GET /auth/register responded 200 in 16.7121 ms
+2025-12-02 06:27:56.213 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 30ms | Client: ::1
+2025-12-02 06:28:00.223 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:28:00.228 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:28:00.235 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 06:28:00.239 [INF] HTTP GET /auth/register responded 200 in 11.7633 ms
+2025-12-02 06:28:00.249 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 25ms | Client: ::1
+2025-12-02 06:28:03.158 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-02 06:28:03.162 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-02 06:28:03.166 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 4ms | Client: ::1
+2025-12-02 06:28:03.171 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 9.5764 ms
+2025-12-02 06:28:03.178 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 19ms | Client: ::1
+2025-12-02 06:28:55.607 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:28:55.611 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:28:55.740 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 129ms | Client: ::1
+2025-12-02 06:28:55.745 [INF] HTTP GET /auth/register responded 200 in 134.4651 ms
+2025-12-02 06:28:55.754 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 147ms | Client: ::1
+2025-12-02 06:29:51.605 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:29:51.611 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:29:51.799 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 188ms | Client: ::1
+2025-12-02 06:29:51.804 [INF] HTTP GET /auth/register responded 200 in 193.2074 ms
+2025-12-02 06:29:51.814 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 209ms | Client: ::1
+2025-12-02 06:30:33.544 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:30:33.548 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:30:33.730 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 182ms | Client: ::1
+2025-12-02 06:30:33.734 [INF] HTTP GET /auth/register responded 200 in 186.7076 ms
+2025-12-02 06:30:33.743 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 199ms | Client: ::1
+2025-12-02 06:30:42.292 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:30:42.295 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:30:42.479 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 184ms | Client: ::1
+2025-12-02 06:30:42.484 [INF] HTTP GET /auth/register responded 200 in 188.8130 ms
+2025-12-02 06:30:42.494 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 202ms | Client: ::1
+2025-12-02 06:30:58.034 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:30:58.038 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:30:58.177 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 138ms | Client: ::1
+2025-12-02 06:30:58.182 [INF] HTTP GET /auth/register responded 200 in 143.4538 ms
+2025-12-02 06:30:58.192 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 157ms | Client: ::1
+2025-12-02 06:31:22.962 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:31:22.967 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:31:23.112 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 145ms | Client: ::1
+2025-12-02 06:31:23.117 [INF] HTTP GET /auth/register responded 200 in 150.1555 ms
+2025-12-02 06:31:23.125 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 163ms | Client: ::1
+2025-12-02 06:31:33.688 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:31:33.694 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:31:33.837 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 143ms | Client: ::1
+2025-12-02 06:31:33.842 [INF] HTTP GET /auth/register responded 200 in 149.4235 ms
+2025-12-02 06:31:33.851 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 163ms | Client: ::1
+2025-12-02 06:32:21.747 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:32:21.752 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:32:21.898 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 146ms | Client: ::1
+2025-12-02 06:32:21.904 [INF] HTTP GET /auth/register responded 200 in 153.4270 ms
+2025-12-02 06:32:21.913 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 166ms | Client: ::1
+2025-12-02 06:32:26.099 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:32:26.111 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:32:26.119 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 06:32:26.124 [INF] HTTP GET /auth/register responded 200 in 21.3090 ms
+2025-12-02 06:32:26.132 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 32ms | Client: ::1
+2025-12-02 06:32:26.192 [INF] >>> REQUEST: GET /images/b3.jpg | Client: ::1
+2025-12-02 06:32:26.198 [INF] HTTP GET /images/b3.jpg responded 304 in 1.7135 ms
+2025-12-02 06:32:26.208 [INF] <<< RESPONSE: GET /images/b3.jpg | Status: 304 | 15ms | Client: ::1
+2025-12-02 06:32:34.496 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:32:34.500 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:32:34.667 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 167ms | Client: ::1
+2025-12-02 06:32:34.672 [INF] HTTP GET /auth/register responded 200 in 172.2559 ms
+2025-12-02 06:32:34.683 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 187ms | Client: ::1
+2025-12-02 06:32:43.908 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:32:43.913 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:32:44.099 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 185ms | Client: ::1
+2025-12-02 06:32:44.103 [INF] HTTP GET /auth/register responded 200 in 189.7116 ms
+2025-12-02 06:32:44.111 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 203ms | Client: ::1
+2025-12-02 06:33:06.961 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-02 06:33:06.970 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-02 06:33:06.974 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 3ms | Client: ::1
+2025-12-02 06:33:06.978 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 11.3478 ms
+2025-12-02 06:33:06.987 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 25ms | Client: ::1
+2025-12-02 06:33:30.981 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:33:30.988 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:33:30.995 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 06:33:31.000 [INF] HTTP GET /auth/register responded 200 in 15.1403 ms
+2025-12-02 06:33:31.010 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 29ms | Client: ::1
+2025-12-02 06:33:42.424 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:33:42.428 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:33:42.591 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 162ms | Client: ::1
+2025-12-02 06:33:42.596 [INF] HTTP GET /auth/register responded 200 in 167.8062 ms
+2025-12-02 06:33:42.605 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 180ms | Client: ::1
+2025-12-02 06:35:13.916 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:35:13.921 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:35:14.101 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 179ms | Client: ::1
+2025-12-02 06:35:14.105 [INF] HTTP GET /auth/register responded 200 in 185.2914 ms
+2025-12-02 06:35:14.117 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 201ms | Client: ::1
+2025-12-02 06:35:58.529 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:35:58.534 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:35:58.734 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 199ms | Client: ::1
+2025-12-02 06:35:58.739 [INF] HTTP GET /auth/register responded 200 in 205.6186 ms
+2025-12-02 06:35:58.750 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 220ms | Client: ::1
+2025-12-02 06:36:25.599 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:36:25.604 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:36:25.825 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 221ms | Client: ::1
+2025-12-02 06:36:25.830 [INF] HTTP GET /auth/register responded 200 in 226.6274 ms
+2025-12-02 06:36:25.841 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 242ms | Client: ::1
+2025-12-02 06:37:05.498 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:37:05.509 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:37:05.517 [INF] Login page visited.
+2025-12-02 06:37:05.530 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 20ms | Client: ::1
+2025-12-02 06:37:05.534 [INF] HTTP GET /Auth/Login responded 200 in 30.5672 ms
+2025-12-02 06:37:05.543 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 44ms | Client: ::1
+2025-12-02 06:37:05.553 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:37:05.558 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:37:05.563 [INF] Login page visited.
+2025-12-02 06:37:05.569 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 11ms | Client: ::1
+2025-12-02 06:37:05.574 [INF] HTTP GET /Auth/Login responded 200 in 16.5129 ms
+2025-12-02 06:37:05.584 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 31ms | Client: ::1
+2025-12-02 06:37:17.291 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:37:17.296 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:37:17.304 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 8ms | Client: ::1
+2025-12-02 06:37:17.308 [INF] HTTP GET /auth/register responded 200 in 12.5514 ms
+2025-12-02 06:37:17.318 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 27ms | Client: ::1
+2025-12-02 06:37:44.988 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:37:44.993 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:37:45.194 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 201ms | Client: ::1
+2025-12-02 06:37:45.200 [INF] HTTP GET /auth/register responded 200 in 206.9049 ms
+2025-12-02 06:37:45.209 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 220ms | Client: ::1
+2025-12-02 06:39:09.760 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:39:09.764 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:39:09.970 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 205ms | Client: ::1
+2025-12-02 06:39:09.974 [INF] HTTP GET /auth/register responded 200 in 209.6095 ms
+2025-12-02 06:39:09.982 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 222ms | Client: ::1
+2025-12-02 06:39:10.022 [INF] >>> REQUEST: GET /images/logo.png | Client: ::1
+2025-12-02 06:39:10.026 [INF] HTTP GET /images/logo.png responded 304 in 0.4870 ms
+2025-12-02 06:39:10.037 [INF] <<< RESPONSE: GET /images/logo.png | Status: 304 | 15ms | Client: ::1
+2025-12-02 06:39:20.050 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:39:20.072 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:39:20.088 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 15ms | Client: ::1
+2025-12-02 06:39:20.096 [INF] HTTP GET /auth/register responded 200 in 38.3833 ms
+2025-12-02 06:39:20.118 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 68ms | Client: ::1
+2025-12-02 06:39:41.216 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:39:41.221 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:39:41.418 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 197ms | Client: ::1
+2025-12-02 06:39:41.423 [INF] HTTP GET /auth/register responded 200 in 203.1667 ms
+2025-12-02 06:39:41.436 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 219ms | Client: ::1
+2025-12-02 06:40:13.686 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:40:13.691 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:40:13.892 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 200ms | Client: ::1
+2025-12-02 06:40:13.897 [INF] HTTP GET /auth/register responded 200 in 206.6359 ms
+2025-12-02 06:40:13.909 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 222ms | Client: ::1
+2025-12-02 06:40:22.224 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:40:22.228 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:40:22.444 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 216ms | Client: ::1
+2025-12-02 06:40:22.449 [INF] HTTP GET /auth/register responded 200 in 221.8665 ms
+2025-12-02 06:40:22.458 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 233ms | Client: ::1
+2025-12-02 06:40:35.154 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:40:35.159 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:40:35.310 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 151ms | Client: ::1
+2025-12-02 06:40:35.314 [INF] HTTP GET /auth/register responded 200 in 155.8496 ms
+2025-12-02 06:40:35.322 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 168ms | Client: ::1
+2025-12-02 06:40:46.751 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:40:46.755 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:40:46.959 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 203ms | Client: ::1
+2025-12-02 06:40:46.964 [INF] HTTP GET /auth/register responded 200 in 208.5947 ms
+2025-12-02 06:40:46.973 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 221ms | Client: ::1
+2025-12-02 06:41:36.087 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-02 06:41:36.181 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-02 06:41:40.579 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:41:40.650 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:41:41.150 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 500ms | Client: ::1
+2025-12-02 06:41:41.160 [INF] HTTP GET /auth/register responded 200 in 567.1312 ms
+2025-12-02 06:41:41.178 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 614ms | Client: ::1
+2025-12-02 06:41:53.040 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:41:53.054 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:41:53.096 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 41ms | Client: ::1
+2025-12-02 06:41:53.101 [INF] HTTP GET /auth/register responded 200 in 56.2406 ms
+2025-12-02 06:41:53.113 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 72ms | Client: ::1
+2025-12-02 06:44:49.007 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:44:49.018 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:44:49.160 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 141ms | Client: ::1
+2025-12-02 06:44:49.164 [INF] HTTP GET /auth/register responded 200 in 151.4071 ms
+2025-12-02 06:44:49.174 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 166ms | Client: ::1
+2025-12-02 06:45:45.489 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:45:45.500 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:45:45.510 [INF] Login page visited.
+2025-12-02 06:45:45.590 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 89ms | Client: ::1
+2025-12-02 06:45:45.595 [INF] HTTP GET /Auth/Login responded 200 in 100.9396 ms
+2025-12-02 06:45:45.604 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 115ms | Client: ::1
+2025-12-02 06:45:45.615 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:45:45.619 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:45:45.624 [INF] Login page visited.
+2025-12-02 06:45:45.636 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 17ms | Client: ::1
+2025-12-02 06:45:45.641 [INF] HTTP GET /Auth/Login responded 200 in 22.8434 ms
+2025-12-02 06:45:45.652 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 37ms | Client: ::1
+2025-12-02 06:45:52.803 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 06:45:52.809 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 06:45:53.205 [WRN] Invalid Login Attempt email: herren.gmi@gmail.com
+2025-12-02 06:45:53.222 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 413ms | Client: ::1
+2025-12-02 06:45:53.227 [INF] HTTP POST /Auth/Login responded 200 in 419.1764 ms
+2025-12-02 06:45:53.240 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 436ms | Client: ::1
+2025-12-02 06:45:58.233 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 06:45:58.239 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 06:45:58.452 [WRN] Invalid Login Attempt email: herren.gmi@gmail.com
+2025-12-02 06:45:58.462 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 223ms | Client: ::1
+2025-12-02 06:45:58.466 [INF] HTTP POST /Auth/Login responded 200 in 228.5421 ms
+2025-12-02 06:45:58.476 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 243ms | Client: ::1
+2025-12-02 06:46:06.728 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 06:46:06.733 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 06:46:06.957 [WRN] Invalid Login Attempt email: herren.gmi@gmail.com
+2025-12-02 06:46:06.967 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 233ms | Client: ::1
+2025-12-02 06:46:06.971 [INF] HTTP POST /Auth/Login responded 200 in 237.9619 ms
+2025-12-02 06:46:06.979 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 251ms | Client: ::1
+2025-12-02 06:46:20.713 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 06:46:20.718 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 06:46:21.198 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 480ms | Client: ::1
+2025-12-02 06:46:21.204 [INF] HTTP POST /Auth/Login responded 302 in 486.4262 ms
+2025-12-02 06:46:21.214 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 501ms | Client: ::1
+2025-12-02 06:46:21.226 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-02 06:46:21.242 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-02 06:46:21.381 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 138ms | Client: ::1
+2025-12-02 06:46:21.385 [INF] HTTP GET /Admin/Dashboard responded 200 in 154.9741 ms
+2025-12-02 06:46:21.394 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 167ms | Client: ::1
+2025-12-02 06:46:21.440 [INF] >>> REQUEST: GET /css/dashboard.css | Client: ::1
+2025-12-02 06:46:21.443 [INF] >>> REQUEST: GET /GiveAid.Web.styles.css | Client: ::1
+2025-12-02 06:46:21.459 [INF] HTTP GET /css/dashboard.css responded 200 in 10.1319 ms
+2025-12-02 06:46:21.459 [INF] HTTP GET /GiveAid.Web.styles.css responded 200 in 6.8605 ms
+2025-12-02 06:46:21.467 [INF] <<< RESPONSE: GET /css/dashboard.css | Status: 200 | 27ms | Client: ::1
+2025-12-02 06:46:21.478 [INF] <<< RESPONSE: GET /GiveAid.Web.styles.css | Status: 200 | 34ms | Client: ::1
+2025-12-02 06:46:22.836 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-02 06:46:22.853 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-02 06:46:22.860 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 6ms | Client: ::1
+2025-12-02 06:46:22.864 [INF] HTTP GET /Admin/Dashboard responded 200 in 23.9919 ms
+2025-12-02 06:46:22.876 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 39ms | Client: ::1
+2025-12-02 06:46:23.900 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-02 06:46:23.912 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-02 06:46:23.988 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 76ms | Client: ::1
+2025-12-02 06:46:23.994 [INF] HTTP GET /Admin/User responded 200 in 90.5594 ms
+2025-12-02 06:46:24.005 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 105ms | Client: ::1
+2025-12-02 06:46:31.898 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-02 06:46:31.909 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-02 06:46:31.920 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 10ms | Client: ::1
+2025-12-02 06:46:31.930 [INF] HTTP GET /Admin/Dashboard responded 200 in 23.9826 ms
+2025-12-02 06:46:31.960 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 62ms | Client: ::1
+2025-12-02 06:46:33.902 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-02 06:46:33.908 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-02 06:46:33.922 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 13ms | Client: ::1
+2025-12-02 06:46:33.927 [INF] HTTP GET /Admin/User responded 200 in 20.7890 ms
+2025-12-02 06:46:33.935 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 33ms | Client: ::1
+2025-12-02 06:46:46.837 [INF] >>> REQUEST: GET /Admin/User/Edit/15659ef5-7ff6-4c5a-85e2-323e350b5604 | Client: ::1
+2025-12-02 06:46:46.843 [INF] >>> REQUEST: GET /Admin/User/Edit/15659ef5-7ff6-4c5a-85e2-323e350b5604 | Client: ::1
+2025-12-02 06:46:47.145 [INF] <<< RESPONSE: GET /Admin/User/Edit/15659ef5-7ff6-4c5a-85e2-323e350b5604 | Status: 200 | 301ms | Client: ::1
+2025-12-02 06:46:47.150 [INF] HTTP GET /Admin/User/Edit/15659ef5-7ff6-4c5a-85e2-323e350b5604 responded 200 in 308.8649 ms
+2025-12-02 06:46:47.163 [INF] <<< RESPONSE: GET /Admin/User/Edit/15659ef5-7ff6-4c5a-85e2-323e350b5604 | Status: 200 | 326ms | Client: ::1
+2025-12-02 06:46:58.686 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-02 06:46:58.692 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-02 06:46:58.713 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 21ms | Client: ::1
+2025-12-02 06:46:58.717 [INF] HTTP GET /Admin/User responded 200 in 27.0842 ms
+2025-12-02 06:46:58.727 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 40ms | Client: ::1
+2025-12-02 06:47:03.389 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 06:47:03.394 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 06:47:03.644 [INF] <<< RESPONSE: GET / | Status: 200 | 249ms | Client: ::1
+2025-12-02 06:47:03.649 [INF] HTTP GET / responded 200 in 256.3607 ms
+2025-12-02 06:47:03.658 [INF] <<< RESPONSE: GET / | Status: 200 | 269ms | Client: ::1
+2025-12-02 06:47:03.706 [INF] >>> REQUEST: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Client: ::1
+2025-12-02 06:47:03.709 [INF] >>> REQUEST: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Client: ::1
+2025-12-02 06:47:03.709 [INF] >>> REQUEST: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Client: ::1
+2025-12-02 06:47:03.712 [INF] HTTP GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png responded 304 in 3.3010 ms
+2025-12-02 06:47:03.713 [INF] >>> REQUEST: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Client: ::1
+2025-12-02 06:47:03.714 [INF] HTTP GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png responded 304 in 0.2719 ms
+2025-12-02 06:47:03.714 [INF] >>> REQUEST: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Client: ::1
+2025-12-02 06:47:03.715 [INF] >>> REQUEST: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Client: ::1
+2025-12-02 06:47:03.717 [INF] HTTP GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png responded 304 in 0.2316 ms
+2025-12-02 06:47:03.717 [INF] >>> REQUEST: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Client: ::1
+2025-12-02 06:47:03.723 [INF] <<< RESPONSE: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Status: 304 | 17ms | Client: ::1
+2025-12-02 06:47:03.727 [INF] HTTP GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png responded 304 in 0.2459 ms
+2025-12-02 06:47:03.735 [INF] <<< RESPONSE: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Status: 304 | 26ms | Client: ::1
+2025-12-02 06:47:03.739 [INF] HTTP GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png responded 304 in 0.2355 ms
+2025-12-02 06:47:03.742 [INF] HTTP GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png responded 304 in 0.2881 ms
+2025-12-02 06:47:03.750 [INF] <<< RESPONSE: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Status: 304 | 40ms | Client: ::1
+2025-12-02 06:47:03.754 [INF] HTTP GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png responded 304 in 0.2581 ms
+2025-12-02 06:47:03.764 [INF] <<< RESPONSE: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Status: 304 | 51ms | Client: ::1
+2025-12-02 06:47:03.777 [INF] <<< RESPONSE: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Status: 304 | 62ms | Client: ::1
+2025-12-02 06:47:03.785 [INF] <<< RESPONSE: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Status: 304 | 70ms | Client: ::1
+2025-12-02 06:47:03.796 [INF] <<< RESPONSE: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Status: 304 | 79ms | Client: ::1
+2025-12-02 06:47:20.689 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-02 06:47:20.696 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-02 06:47:20.721 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 25ms | Client: ::1
+2025-12-02 06:47:20.726 [INF] HTTP POST /Auth/Logout responded 302 in 32.2695 ms
+2025-12-02 06:47:20.741 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 51ms | Client: ::1
+2025-12-02 06:47:20.757 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:47:20.762 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:47:20.768 [INF] Login page visited.
+2025-12-02 06:47:20.775 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 13ms | Client: ::1
+2025-12-02 06:47:20.780 [INF] HTTP GET /Auth/Login responded 200 in 18.1028 ms
+2025-12-02 06:47:20.791 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 33ms | Client: ::1
+2025-12-02 06:47:22.693 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 06:47:22.698 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 06:47:22.719 [INF] <<< RESPONSE: GET / | Status: 200 | 20ms | Client: ::1
+2025-12-02 06:47:22.722 [INF] HTTP GET / responded 200 in 24.9312 ms
+2025-12-02 06:47:22.731 [INF] <<< RESPONSE: GET / | Status: 200 | 38ms | Client: ::1
+2025-12-02 06:47:22.744 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 06:47:22.748 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 06:47:22.773 [INF] <<< RESPONSE: GET / | Status: 200 | 25ms | Client: ::1
+2025-12-02 06:47:22.777 [INF] HTTP GET / responded 200 in 29.7603 ms
+2025-12-02 06:47:22.791 [INF] <<< RESPONSE: GET / | Status: 200 | 46ms | Client: ::1
+2025-12-02 06:47:56.778 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 06:47:56.784 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 06:47:56.933 [INF] <<< RESPONSE: GET / | Status: 200 | 149ms | Client: ::1
+2025-12-02 06:47:56.938 [INF] HTTP GET / responded 200 in 154.4823 ms
+2025-12-02 06:47:56.946 [INF] <<< RESPONSE: GET / | Status: 200 | 167ms | Client: ::1
+2025-12-02 06:48:03.269 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:48:03.274 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:48:03.283 [INF] Login page visited.
+2025-12-02 06:48:03.296 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 21ms | Client: ::1
+2025-12-02 06:48:03.300 [INF] HTTP GET /Auth/Login responded 200 in 26.6114 ms
+2025-12-02 06:48:03.310 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 40ms | Client: ::1
+2025-12-02 06:48:03.321 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:48:03.334 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:48:03.338 [INF] Login page visited.
+2025-12-02 06:48:03.346 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 12ms | Client: ::1
+2025-12-02 06:48:03.351 [INF] HTTP GET /Auth/Login responded 200 in 26.4231 ms
+2025-12-02 06:48:03.361 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 39ms | Client: ::1
+2025-12-02 06:48:12.117 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:48:12.122 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:48:12.143 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 20ms | Client: ::1
+2025-12-02 06:48:12.148 [INF] HTTP GET /auth/register responded 200 in 26.5050 ms
+2025-12-02 06:48:12.160 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 43ms | Client: ::1
+2025-12-02 06:48:39.725 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:48:39.730 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:48:39.837 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 106ms | Client: ::1
+2025-12-02 06:48:39.841 [INF] HTTP GET /auth/register responded 200 in 111.2058 ms
+2025-12-02 06:48:39.851 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 125ms | Client: ::1
+2025-12-02 06:48:54.422 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:48:54.427 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:48:54.526 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 99ms | Client: ::1
+2025-12-02 06:48:54.530 [INF] HTTP GET /auth/register responded 200 in 103.7933 ms
+2025-12-02 06:48:54.540 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 117ms | Client: ::1
+2025-12-02 06:49:03.874 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:49:03.880 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:49:03.990 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 109ms | Client: ::1
+2025-12-02 06:49:03.994 [INF] HTTP GET /auth/register responded 200 in 115.3724 ms
+2025-12-02 06:49:04.002 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 128ms | Client: ::1
+2025-12-02 06:49:06.897 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:49:06.907 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:49:06.920 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 13ms | Client: ::1
+2025-12-02 06:49:06.924 [INF] HTTP GET /auth/register responded 200 in 22.9177 ms
+2025-12-02 06:49:06.936 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 39ms | Client: ::1
+2025-12-02 06:49:13.644 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:49:13.649 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:49:13.658 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 8ms | Client: ::1
+2025-12-02 06:49:13.664 [INF] HTTP GET /auth/register responded 200 in 15.1735 ms
+2025-12-02 06:49:13.676 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 32ms | Client: ::1
+2025-12-02 06:49:14.357 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:49:14.360 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:49:14.369 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 8ms | Client: ::1
+2025-12-02 06:49:14.373 [INF] HTTP GET /auth/register responded 200 in 13.1759 ms
+2025-12-02 06:49:14.384 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 27ms | Client: ::1
+2025-12-02 06:49:24.325 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:49:24.330 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:49:24.434 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 103ms | Client: ::1
+2025-12-02 06:49:24.438 [INF] HTTP GET /auth/register responded 200 in 108.0452 ms
+2025-12-02 06:49:24.447 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 121ms | Client: ::1
+2025-12-02 06:51:47.673 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:51:47.677 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:51:47.795 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 117ms | Client: ::1
+2025-12-02 06:51:47.799 [INF] HTTP GET /auth/register responded 200 in 121.8584 ms
+2025-12-02 06:51:47.808 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 134ms | Client: ::1
+2025-12-02 06:52:01.481 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:52:01.486 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:52:01.631 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 145ms | Client: ::1
+2025-12-02 06:52:01.636 [INF] HTTP GET /auth/register responded 200 in 150.4699 ms
+2025-12-02 06:52:01.645 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 163ms | Client: ::1
+2025-12-02 06:52:53.126 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:52:53.132 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:52:53.261 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 129ms | Client: ::1
+2025-12-02 06:52:53.265 [INF] HTTP GET /auth/register responded 200 in 134.5503 ms
+2025-12-02 06:52:53.274 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 148ms | Client: ::1
+2025-12-02 06:54:02.266 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:54:02.271 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:54:02.400 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 129ms | Client: ::1
+2025-12-02 06:54:02.404 [INF] HTTP GET /auth/register responded 200 in 134.2278 ms
+2025-12-02 06:54:02.414 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 148ms | Client: ::1
+2025-12-02 06:54:02.488 [INF] >>> REQUEST: GET /images/b3.jpg | Client: ::1
+2025-12-02 06:54:02.493 [INF] HTTP GET /images/b3.jpg responded 304 in 0.8145 ms
+2025-12-02 06:54:02.503 [INF] <<< RESPONSE: GET /images/b3.jpg | Status: 304 | 14ms | Client: ::1
+2025-12-02 06:55:03.461 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:55:03.466 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:55:03.616 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 149ms | Client: ::1
+2025-12-02 06:55:03.620 [INF] HTTP GET /auth/register responded 200 in 154.5607 ms
+2025-12-02 06:55:03.630 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 168ms | Client: ::1
+2025-12-02 06:55:28.700 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:55:28.704 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:55:28.827 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 123ms | Client: ::1
+2025-12-02 06:55:28.832 [INF] HTTP GET /auth/register responded 200 in 128.6393 ms
+2025-12-02 06:55:28.841 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 141ms | Client: ::1
+2025-12-02 06:57:14.529 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:57:14.533 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:57:14.675 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 141ms | Client: ::1
+2025-12-02 06:57:14.679 [INF] HTTP GET /auth/register responded 200 in 146.3951 ms
+2025-12-02 06:57:14.689 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 160ms | Client: ::1
+2025-12-02 06:57:54.909 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:57:54.914 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:57:55.030 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 116ms | Client: ::1
+2025-12-02 06:57:55.035 [INF] HTTP GET /auth/register responded 200 in 121.6591 ms
+2025-12-02 06:57:55.056 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 147ms | Client: ::1
+2025-12-02 06:58:11.751 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:58:11.756 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:58:11.890 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 133ms | Client: ::1
+2025-12-02 06:58:11.895 [INF] HTTP GET /auth/register responded 200 in 139.7683 ms
+2025-12-02 06:58:11.905 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 153ms | Client: ::1
+2025-12-02 06:58:29.687 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:58:29.696 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:58:29.706 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 10ms | Client: ::1
+2025-12-02 06:58:29.710 [INF] HTTP GET /auth/register responded 200 in 19.5552 ms
+2025-12-02 06:58:29.723 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 36ms | Client: ::1
+2025-12-02 06:58:42.136 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:58:42.144 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:58:42.157 [INF] Login page visited.
+2025-12-02 06:58:42.172 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 28ms | Client: ::1
+2025-12-02 06:58:42.182 [INF] HTTP GET /Auth/Login responded 200 in 38.7067 ms
+2025-12-02 06:58:42.199 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 63ms | Client: ::1
+2025-12-02 06:58:42.227 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:58:42.235 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 06:58:42.247 [INF] Login page visited.
+2025-12-02 06:58:42.255 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 20ms | Client: ::1
+2025-12-02 06:58:42.261 [INF] HTTP GET /Auth/Login responded 200 in 26.8192 ms
+2025-12-02 06:58:42.275 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 48ms | Client: ::1
+2025-12-02 06:58:48.349 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:58:48.354 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 06:58:48.362 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 8ms | Client: ::1
+2025-12-02 06:58:48.365 [INF] HTTP GET /auth/register responded 200 in 11.7220 ms
+2025-12-02 06:58:48.377 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 27ms | Client: ::1
+2025-12-02 07:04:54.353 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 07:04:54.356 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 07:04:54.470 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 113ms | Client: ::1
+2025-12-02 07:04:54.475 [INF] HTTP GET /auth/register responded 200 in 118.8054 ms
+2025-12-02 07:04:54.483 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 130ms | Client: ::1
+2025-12-02 07:06:39.571 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 07:06:39.576 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 07:06:39.609 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 32ms | Client: ::1
+2025-12-02 07:06:39.613 [INF] HTTP GET /auth/register responded 200 in 37.6392 ms
+2025-12-02 07:06:39.622 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 50ms | Client: ::1
+2025-12-02 07:06:55.851 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 07:06:55.856 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 07:06:55.889 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 32ms | Client: ::1
+2025-12-02 07:06:55.893 [INF] HTTP GET /auth/register responded 200 in 36.8280 ms
+2025-12-02 07:06:55.902 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 50ms | Client: ::1
+2025-12-02 07:06:57.988 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 07:06:57.998 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 07:06:58.007 [INF] Login page visited.
+2025-12-02 07:06:58.019 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 20ms | Client: ::1
+2025-12-02 07:06:58.023 [INF] HTTP GET /Auth/Login responded 200 in 30.3937 ms
+2025-12-02 07:06:58.030 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 41ms | Client: ::1
+2025-12-02 07:06:58.045 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 07:06:58.050 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 07:06:58.054 [INF] Login page visited.
+2025-12-02 07:06:58.059 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 9ms | Client: ::1
+2025-12-02 07:06:58.062 [INF] HTTP GET /Auth/Login responded 200 in 12.9449 ms
+2025-12-02 07:06:58.074 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 28ms | Client: ::1
+2025-12-02 07:07:06.022 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:07:06.026 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:07:06.085 [WRN] Invalid Login Attempt & User not exist email: admin@example.com
+2025-12-02 07:07:06.096 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 69ms | Client: ::1
+2025-12-02 07:07:06.099 [INF] HTTP POST /Auth/Login responded 200 in 73.3494 ms
+2025-12-02 07:07:06.129 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 107ms | Client: ::1
+2025-12-02 07:11:31.178 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:11:31.184 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:11:31.219 [WRN] Invalid Login Attempt & User not exist email: admin@example.com
+2025-12-02 07:11:31.244 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 60ms | Client: ::1
+2025-12-02 07:11:31.250 [INF] HTTP POST /Auth/Login responded 200 in 66.5621 ms
+2025-12-02 07:11:31.262 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 84ms | Client: ::1
+2025-12-02 07:11:31.316 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 07:11:31.321 [INF] HTTP GET /css/site.css responded 304 in 1.0499 ms
+2025-12-02 07:11:31.332 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 16ms | Client: ::1
+2025-12-02 07:11:37.718 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 07:11:37.729 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 07:11:37.845 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 116ms | Client: ::1
+2025-12-02 07:11:37.849 [INF] HTTP GET /auth/register responded 200 in 127.6949 ms
+2025-12-02 07:11:37.860 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 141ms | Client: ::1
+2025-12-02 07:20:11.247 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 07:20:11.252 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 07:20:11.290 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 38ms | Client: ::1
+2025-12-02 07:20:11.294 [INF] HTTP GET /auth/register responded 200 in 42.5561 ms
+2025-12-02 07:20:11.307 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 59ms | Client: ::1
+2025-12-02 07:20:11.537 [INF] >>> REQUEST: GET /images/b3.jpg | Client: ::1
+2025-12-02 07:20:11.542 [INF] HTTP GET /images/b3.jpg responded 304 in 0.9264 ms
+2025-12-02 07:20:11.552 [INF] <<< RESPONSE: GET /images/b3.jpg | Status: 304 | 15ms | Client: ::1
+2025-12-02 07:20:16.699 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 07:20:16.710 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 07:20:16.719 [INF] Login page visited.
+2025-12-02 07:20:16.733 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 22ms | Client: ::1
+2025-12-02 07:20:16.737 [INF] HTTP GET /Auth/Login responded 200 in 33.3598 ms
+2025-12-02 07:20:16.746 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 46ms | Client: ::1
+2025-12-02 07:20:16.759 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 07:20:16.763 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 07:20:16.768 [INF] Login page visited.
+2025-12-02 07:20:16.773 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 9ms | Client: ::1
+2025-12-02 07:20:16.777 [INF] HTTP GET /Auth/Login responded 200 in 14.3536 ms
+2025-12-02 07:20:16.787 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 28ms | Client: ::1
+2025-12-02 07:20:22.743 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:20:22.749 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:20:22.801 [WRN] Invalid Login Attempt. User not Found email: dam@do.cc
+2025-12-02 07:20:22.810 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 61ms | Client: ::1
+2025-12-02 07:20:22.815 [INF] HTTP POST /Auth/Login responded 200 in 67.0871 ms
+2025-12-02 07:20:22.828 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 84ms | Client: ::1
+2025-12-02 07:21:12.669 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:21:12.673 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:21:12.692 [WRN] Invalid Login Attempt. User not Found email: hadimemon@gmail.com
+2025-12-02 07:21:12.703 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 30ms | Client: ::1
+2025-12-02 07:21:12.708 [INF] HTTP POST /Auth/Login responded 200 in 35.2541 ms
+2025-12-02 07:21:12.720 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 50ms | Client: ::1
+2025-12-02 07:21:50.716 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:21:50.721 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:21:50.951 [WRN] Invalid Login Attempt. Wrong Password. email: herren.gmi@gmail.com
+2025-12-02 07:21:50.959 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 237ms | Client: ::1
+2025-12-02 07:21:50.963 [INF] HTTP POST /Auth/Login responded 200 in 242.7319 ms
+2025-12-02 07:21:50.973 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 256ms | Client: ::1
+2025-12-02 07:22:29.299 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 07:22:29.305 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 07:22:29.310 [INF] Login page visited.
+2025-12-02 07:22:29.316 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 11ms | Client: ::1
+2025-12-02 07:22:29.324 [INF] HTTP GET /Auth/Login responded 200 in 18.5711 ms
+2025-12-02 07:22:29.331 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 32ms | Client: ::1
+2025-12-02 07:22:29.354 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 07:22:29.359 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 07:22:29.363 [INF] Login page visited.
+2025-12-02 07:22:29.374 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 15ms | Client: ::1
+2025-12-02 07:22:29.378 [INF] HTTP GET /Auth/Login responded 200 in 19.2116 ms
+2025-12-02 07:22:29.393 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 38ms | Client: ::1
+2025-12-02 07:22:38.697 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:22:38.702 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:22:38.946 [INF] Admin Login Successful email: admin@giveaid.com
+2025-12-02 07:22:38.951 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 249ms | Client: ::1
+2025-12-02 07:22:38.955 [INF] HTTP POST /Auth/Login responded 302 in 253.4845 ms
+2025-12-02 07:22:38.964 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 267ms | Client: ::1
+2025-12-02 07:22:38.975 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-02 07:22:38.981 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-02 07:22:38.994 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 12ms | Client: ::1
+2025-12-02 07:22:38.998 [INF] HTTP GET /Admin/Dashboard responded 200 in 18.2802 ms
+2025-12-02 07:22:39.006 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 31ms | Client: ::1
+2025-12-02 07:22:40.932 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-02 07:22:40.942 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-02 07:22:40.963 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 21ms | Client: ::1
+2025-12-02 07:22:40.967 [INF] HTTP GET /Admin/User responded 200 in 31.1247 ms
+2025-12-02 07:22:40.981 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 49ms | Client: ::1
+2025-12-02 07:22:52.066 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-02 07:22:52.072 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-02 07:22:52.086 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 14ms | Client: ::1
+2025-12-02 07:22:52.090 [INF] HTTP POST /Auth/Logout responded 302 in 19.3231 ms
+2025-12-02 07:22:52.103 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 37ms | Client: ::1
+2025-12-02 07:22:52.122 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 07:22:52.127 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 07:22:52.132 [INF] Login page visited.
+2025-12-02 07:22:52.139 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 11ms | Client: ::1
+2025-12-02 07:22:52.143 [INF] HTTP GET /Auth/Login responded 200 in 16.0160 ms
+2025-12-02 07:22:52.153 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 30ms | Client: ::1
+2025-12-02 07:22:59.046 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:22:59.050 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:22:59.070 [WRN] Login Blocked. Email not Confirm. email: abdulhadimemon211@gmail.com
+2025-12-02 07:22:59.080 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 30ms | Client: ::1
+2025-12-02 07:22:59.084 [INF] HTTP POST /Auth/Login responded 200 in 34.3086 ms
+2025-12-02 07:22:59.101 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 54ms | Client: ::1
+2025-12-02 07:29:53.900 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:29:53.904 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:29:53.943 [WRN] Login Blocked. Email not Confirm. email: abdulhadimemon211@gmail.com
+2025-12-02 07:29:53.967 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 62ms | Client: ::1
+2025-12-02 07:29:53.971 [INF] HTTP POST /Auth/Login responded 200 in 67.8002 ms
+2025-12-02 07:29:53.981 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 80ms | Client: ::1
+2025-12-02 07:30:10.217 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:30:10.229 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:30:10.498 [INF] Admin Login Successful email: admin@giveaid.com
+2025-12-02 07:30:10.504 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 275ms | Client: ::1
+2025-12-02 07:30:10.508 [INF] HTTP POST /Auth/Login responded 302 in 285.6665 ms
+2025-12-02 07:30:10.518 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 301ms | Client: ::1
+2025-12-02 07:30:10.531 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-02 07:30:10.536 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-02 07:30:10.551 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 14ms | Client: ::1
+2025-12-02 07:30:10.554 [INF] HTTP GET /Admin/Dashboard responded 200 in 19.4068 ms
+2025-12-02 07:30:10.564 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 32ms | Client: ::1
+2025-12-02 07:30:12.370 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-02 07:30:12.377 [ERR] HTTP POST /Auth/Logout responded 500 in 1.6084 ms
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-12-02 07:30:12.415 [ERR] !!! EXCEPTION: POST /Auth/Logout | Client: ::1
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context)
+2025-12-02 07:30:12.438 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-02 07:30:20.980 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-02 07:30:20.990 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-02 07:30:20.997 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 6ms | Client: ::1
+2025-12-02 07:30:21.002 [INF] HTTP GET /Admin/Dashboard responded 200 in 18.1125 ms
+2025-12-02 07:30:21.011 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 31ms | Client: ::1
+2025-12-02 07:30:26.474 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 07:30:26.479 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 07:30:26.533 [INF] <<< RESPONSE: GET / | Status: 200 | 53ms | Client: ::1
+2025-12-02 07:30:26.537 [INF] HTTP GET / responded 200 in 59.2265 ms
+2025-12-02 07:30:26.548 [INF] <<< RESPONSE: GET / | Status: 200 | 74ms | Client: ::1
+2025-12-02 07:30:26.597 [INF] >>> REQUEST: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Client: ::1
+2025-12-02 07:30:26.600 [INF] HTTP GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg responded 304 in 0.3721 ms
+2025-12-02 07:30:26.605 [INF] >>> REQUEST: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Client: ::1
+2025-12-02 07:30:26.605 [INF] >>> REQUEST: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Client: ::1
+2025-12-02 07:30:26.608 [INF] <<< RESPONSE: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Status: 304 | 11ms | Client: ::1
+2025-12-02 07:30:26.613 [INF] HTTP GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg responded 304 in 0.3463 ms
+2025-12-02 07:30:26.615 [INF] HTTP GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg responded 304 in 0.2219 ms
+2025-12-02 07:30:26.618 [INF] >>> REQUEST: GET /images/flood.jpg | Client: ::1
+2025-12-02 07:30:26.619 [INF] >>> REQUEST: GET /images/orphans.jpg | Client: ::1
+2025-12-02 07:30:26.620 [INF] >>> REQUEST: GET /images/education.jpg | Client: ::1
+2025-12-02 07:30:26.625 [INF] <<< RESPONSE: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Status: 304 | 20ms | Client: ::1
+2025-12-02 07:30:26.635 [INF] <<< RESPONSE: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Status: 304 | 30ms | Client: ::1
+2025-12-02 07:30:26.639 [INF] HTTP GET /images/flood.jpg responded 304 in 0.2270 ms
+2025-12-02 07:30:26.642 [INF] HTTP GET /images/orphans.jpg responded 304 in 0.3654 ms
+2025-12-02 07:30:26.647 [INF] HTTP GET /images/education.jpg responded 304 in 0.3731 ms
+2025-12-02 07:30:26.661 [INF] <<< RESPONSE: GET /images/flood.jpg | Status: 304 | 43ms | Client: ::1
+2025-12-02 07:30:26.671 [INF] <<< RESPONSE: GET /images/orphans.jpg | Status: 304 | 51ms | Client: ::1
+2025-12-02 07:30:26.679 [INF] <<< RESPONSE: GET /images/education.jpg | Status: 304 | 59ms | Client: ::1
+2025-12-02 07:30:29.341 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-02 07:30:29.345 [ERR] HTTP POST /Auth/Logout responded 500 in 0.1859 ms
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-12-02 07:30:29.366 [ERR] !!! EXCEPTION: POST /Auth/Logout | Client: ::1
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context)
+2025-12-02 07:30:29.382 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-02 07:34:04.641 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-02 07:34:04.646 [ERR] HTTP POST /Auth/Logout responded 500 in 0.3246 ms
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-12-02 07:34:04.669 [ERR] !!! EXCEPTION: POST /Auth/Logout | Client: ::1
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context)
+2025-12-02 07:34:04.683 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-02 07:34:04.819 [INF] >>> REQUEST: GET /favicon.ico | Client: ::1
+2025-12-02 07:34:04.876 [INF] HTTP GET /favicon.ico responded 200 in 52.8290 ms
+2025-12-02 07:34:04.885 [INF] <<< RESPONSE: GET /favicon.ico | Status: 200 | 66ms | Client: ::1
+2025-12-02 07:34:27.066 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-02 07:34:27.069 [ERR] HTTP POST /Auth/Logout responded 500 in 0.2872 ms
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-12-02 07:34:27.087 [ERR] !!! EXCEPTION: POST /Auth/Logout | Client: ::1
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context)
+2025-12-02 07:34:27.100 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-02 07:34:34.606 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-02 07:34:34.617 [ERR] HTTP POST /Auth/Logout responded 500 in 6.2627 ms
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-12-02 07:34:34.639 [ERR] !!! EXCEPTION: POST /Auth/Logout | Client: ::1
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context)
+2025-12-02 07:34:34.653 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-02 07:34:37.583 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-02 07:34:37.588 [ERR] HTTP POST /Auth/Logout responded 500 in 0.2620 ms
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-12-02 07:34:37.608 [ERR] !!! EXCEPTION: POST /Auth/Logout | Client: ::1
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context)
+2025-12-02 07:34:37.622 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-02 07:34:48.590 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-02 07:34:48.595 [ERR] HTTP POST /Auth/Logout responded 500 in 0.2923 ms
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-12-02 07:34:48.611 [ERR] !!! EXCEPTION: POST /Auth/Logout | Client: ::1
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context)
+2025-12-02 07:34:48.623 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-02 07:34:55.307 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-02 07:34:55.318 [ERR] HTTP POST /Auth/Logout responded 500 in 6.8072 ms
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-12-02 07:34:55.339 [ERR] !!! EXCEPTION: POST /Auth/Logout | Client: ::1
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context)
+2025-12-02 07:34:55.354 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-02 07:34:57.389 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 07:34:57.395 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 07:34:57.440 [INF] <<< RESPONSE: GET / | Status: 200 | 45ms | Client: ::1
+2025-12-02 07:34:57.444 [INF] HTTP GET / responded 200 in 50.7864 ms
+2025-12-02 07:34:57.455 [INF] <<< RESPONSE: GET / | Status: 200 | 66ms | Client: ::1
+2025-12-02 07:35:00.451 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-02 07:35:00.456 [ERR] HTTP POST /Auth/Logout responded 500 in 0.4884 ms
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-12-02 07:35:00.475 [ERR] !!! EXCEPTION: POST /Auth/Logout | Client: ::1
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context)
+2025-12-02 07:35:00.490 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+GiveAid.Web.Controllers.AuthController.Logout (GiveAid.Web)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at GiveAid.Web.Middlewares.RequestResponseLoggingMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-02 07:35:29.323 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-02 07:35:29.420 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-02 07:35:32.028 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-02 07:35:32.108 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-02 07:35:32.150 [INF] User Logout succesfull. email: 
+2025-12-02 07:35:32.187 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 78ms | Client: ::1
+2025-12-02 07:35:32.195 [INF] HTTP POST /Auth/Logout responded 302 in 152.5440 ms
+2025-12-02 07:35:32.213 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 200ms | Client: ::1
+2025-12-02 07:35:32.241 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 07:35:32.252 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 07:35:32.282 [INF] Login page visited.
+2025-12-02 07:35:32.507 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 255ms | Client: ::1
+2025-12-02 07:35:32.512 [INF] HTTP GET /Auth/Login responded 200 in 265.1534 ms
+2025-12-02 07:35:32.523 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 281ms | Client: ::1
+2025-12-02 07:36:01.109 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 07:36:01.114 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 07:36:01.464 [INF] <<< RESPONSE: GET / | Status: 200 | 350ms | Client: ::1
+2025-12-02 07:36:01.471 [INF] HTTP GET / responded 200 in 358.0620 ms
+2025-12-02 07:36:01.480 [INF] <<< RESPONSE: GET / | Status: 200 | 371ms | Client: ::1
+2025-12-02 07:36:01.487 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 07:36:01.491 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 07:36:01.542 [INF] <<< RESPONSE: GET / | Status: 200 | 50ms | Client: ::1
+2025-12-02 07:36:01.546 [INF] HTTP GET / responded 200 in 55.7399 ms
+2025-12-02 07:36:01.558 [INF] <<< RESPONSE: GET / | Status: 200 | 70ms | Client: ::1
+2025-12-02 07:38:00.557 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 07:38:00.563 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 07:38:00.625 [INF] <<< RESPONSE: GET / | Status: 200 | 62ms | Client: ::1
+2025-12-02 07:38:00.630 [INF] HTTP GET / responded 200 in 68.2746 ms
+2025-12-02 07:38:00.641 [INF] <<< RESPONSE: GET / | Status: 200 | 83ms | Client: ::1
+2025-12-02 07:46:10.885 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 07:46:10.891 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 07:46:10.949 [INF] <<< RESPONSE: GET / | Status: 200 | 57ms | Client: ::1
+2025-12-02 07:46:10.955 [INF] HTTP GET / responded 200 in 63.9477 ms
+2025-12-02 07:46:10.966 [INF] <<< RESPONSE: GET / | Status: 200 | 81ms | Client: ::1
+2025-12-02 07:47:19.323 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 07:47:19.329 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 07:47:19.351 [INF] Login page visited.
+2025-12-02 07:47:19.376 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 46ms | Client: ::1
+2025-12-02 07:47:19.382 [INF] HTTP GET /Auth/Login responded 200 in 53.2530 ms
+2025-12-02 07:47:19.393 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 70ms | Client: ::1
+2025-12-02 07:47:19.410 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 07:47:19.425 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 07:47:19.431 [INF] Login page visited.
+2025-12-02 07:47:19.443 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 18ms | Client: ::1
+2025-12-02 07:47:19.450 [INF] HTTP GET /Auth/Login responded 200 in 33.0845 ms
+2025-12-02 07:47:19.464 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 53ms | Client: ::1
+2025-12-02 07:47:25.016 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:47:25.022 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:47:25.309 [WRN] Invalid Login Attempt. Wrong Password. email: admin@giveaid.com
+2025-12-02 07:47:25.321 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 298ms | Client: ::1
+2025-12-02 07:47:25.326 [INF] HTTP POST /Auth/Login responded 200 in 305.4635 ms
+2025-12-02 07:47:25.336 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 319ms | Client: ::1
+2025-12-02 07:48:55.190 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-02 07:48:55.286 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-02 07:49:25.825 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:49:25.897 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-02 07:49:26.346 [WRN] Invalid Login Attempt. Wrong Password. email: admin@giveaid.com
+2025-12-02 07:49:26.611 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 714ms | Client: ::1
+2025-12-02 07:49:26.622 [INF] HTTP POST /Auth/Login responded 200 in 780.9049 ms
+2025-12-02 07:49:26.642 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 831ms | Client: ::1
+2025-12-02 07:49:29.477 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 07:49:29.494 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 07:49:29.746 [INF] <<< RESPONSE: GET / | Status: 200 | 252ms | Client: ::1
+2025-12-02 07:49:29.751 [INF] HTTP GET / responded 200 in 265.5723 ms
+2025-12-02 07:49:29.761 [INF] <<< RESPONSE: GET / | Status: 200 | 283ms | Client: ::1
+2025-12-02 07:49:29.770 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 07:49:29.780 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 07:49:29.805 [INF] <<< RESPONSE: GET / | Status: 200 | 24ms | Client: ::1
+2025-12-02 07:49:29.810 [INF] HTTP GET / responded 200 in 34.4653 ms
+2025-12-02 07:49:29.823 [INF] <<< RESPONSE: GET / | Status: 200 | 52ms | Client: ::1
+2025-12-02 23:26:58.128 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-02 23:26:58.189 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-02 23:27:01.195 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 23:27:01.246 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-02 23:27:01.623 [INF] <<< RESPONSE: GET / | Status: 200 | 376ms | Client: ::1
+2025-12-02 23:27:01.630 [INF] HTTP GET / responded 200 in 425.9979 ms
+2025-12-02 23:27:01.646 [INF] <<< RESPONSE: GET / | Status: 200 | 464ms | Client: ::1
+2025-12-02 23:27:01.648 [INF] >>> REQUEST: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Client: ::1
+2025-12-02 23:27:01.648 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 23:27:01.648 [INF] >>> REQUEST: GET /images/logo.png | Client: ::1
+2025-12-02 23:27:01.655 [INF] HTTP GET /css/site.css responded 304 in 2.8492 ms
+2025-12-02 23:27:01.655 [INF] HTTP GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg responded 304 in 5.0890 ms
+2025-12-02 23:27:01.657 [INF] HTTP GET /images/logo.png responded 304 in 0.4704 ms
+2025-12-02 23:27:01.661 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 13ms | Client: ::1
+2025-12-02 23:27:01.665 [INF] <<< RESPONSE: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Status: 304 | 17ms | Client: ::1
+2025-12-02 23:27:01.670 [INF] >>> REQUEST: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Client: ::1
+2025-12-02 23:27:01.670 [INF] >>> REQUEST: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Client: ::1
+2025-12-02 23:27:01.670 [INF] >>> REQUEST: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Client: ::1
+2025-12-02 23:27:01.670 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-02 23:27:01.670 [INF] >>> REQUEST: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Client: ::1
+2025-12-02 23:27:01.670 [INF] <<< RESPONSE: GET /images/logo.png | Status: 304 | 22ms | Client: ::1
+2025-12-02 23:27:01.673 [INF] >>> REQUEST: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Client: ::1
+2025-12-02 23:27:01.676 [INF] HTTP GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg responded 304 in 0.2870 ms
+2025-12-02 23:27:01.676 [INF] >>> REQUEST: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Client: ::1
+2025-12-02 23:27:01.676 [INF] >>> REQUEST: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Client: ::1
+2025-12-02 23:27:01.678 [INF] HTTP GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg responded 304 in 0.2008 ms
+2025-12-02 23:27:01.679 [INF] HTTP GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png responded 304 in 0.2080 ms
+2025-12-02 23:27:01.681 [INF] HTTP GET /js/site.js responded 304 in 0.3398 ms
+2025-12-02 23:27:01.684 [INF] HTTP GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png responded 304 in 0.3056 ms
+2025-12-02 23:27:01.685 [INF] >>> REQUEST: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Client: ::1
+2025-12-02 23:27:01.687 [INF] HTTP GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png responded 304 in 0.1628 ms
+2025-12-02 23:27:01.691 [INF] <<< RESPONSE: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Status: 304 | 21ms | Client: ::1
+2025-12-02 23:27:01.693 [INF] HTTP GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png responded 304 in 0.2265 ms
+2025-12-02 23:27:01.695 [INF] HTTP GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png responded 304 in 0.1314 ms
+2025-12-02 23:27:01.698 [INF] <<< RESPONSE: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Status: 304 | 27ms | Client: ::1
+2025-12-02 23:27:01.701 [INF] <<< RESPONSE: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Status: 304 | 31ms | Client: ::1
+2025-12-02 23:27:01.706 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 36ms | Client: ::1
+2025-12-02 23:27:01.710 [INF] <<< RESPONSE: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Status: 304 | 39ms | Client: ::1
+2025-12-02 23:27:01.712 [INF] HTTP GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png responded 304 in 0.7295 ms
+2025-12-02 23:27:01.716 [INF] <<< RESPONSE: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Status: 304 | 42ms | Client: ::1
+2025-12-02 23:27:01.717 [INF] >>> REQUEST: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Client: ::1
+2025-12-02 23:27:01.720 [INF] <<< RESPONSE: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Status: 304 | 44ms | Client: ::1
+2025-12-02 23:27:01.724 [INF] <<< RESPONSE: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Status: 304 | 48ms | Client: ::1
+2025-12-02 23:27:01.731 [INF] >>> REQUEST: GET /images/orphans.jpg | Client: ::1
+2025-12-02 23:27:01.731 [INF] >>> REQUEST: GET /images/flood.jpg | Client: ::1
+2025-12-02 23:27:01.731 [INF] >>> REQUEST: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Client: ::1
+2025-12-02 23:27:01.732 [INF] >>> REQUEST: GET /images/education.jpg | Client: ::1
+2025-12-02 23:27:01.736 [INF] <<< RESPONSE: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Status: 304 | 50ms | Client: ::1
+2025-12-02 23:27:01.738 [INF] >>> REQUEST: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Client: ::1
+2025-12-02 23:27:01.740 [INF] HTTP GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png responded 304 in 0.2649 ms
+2025-12-02 23:27:01.742 [INF] >>> REQUEST: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Client: ::1
+2025-12-02 23:27:01.745 [INF] >>> REQUEST: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Client: ::1
+2025-12-02 23:27:01.747 [INF] HTTP GET /images/orphans.jpg responded 304 in 0.2874 ms
+2025-12-02 23:27:01.748 [INF] HTTP GET /images/flood.jpg responded 304 in 0.1844 ms
+2025-12-02 23:27:01.750 [INF] HTTP GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg responded 304 in 0.2052 ms
+2025-12-02 23:27:01.751 [INF] HTTP GET /images/education.jpg responded 304 in 0.2173 ms
+2025-12-02 23:27:01.756 [INF] HTTP GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg responded 304 in 0.3942 ms
+2025-12-02 23:27:01.761 [INF] <<< RESPONSE: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Status: 304 | 44ms | Client: ::1
+2025-12-02 23:27:01.764 [INF] HTTP GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg responded 304 in 0.3763 ms
+2025-12-02 23:27:01.765 [INF] HTTP GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg responded 304 in 0.3319 ms
+2025-12-02 23:27:01.769 [INF] <<< RESPONSE: GET /images/orphans.jpg | Status: 304 | 37ms | Client: ::1
+2025-12-02 23:27:01.770 [INF] >>> REQUEST: GET /images/hero-bg.jpg | Client: ::1
+2025-12-02 23:27:01.773 [INF] <<< RESPONSE: GET /images/flood.jpg | Status: 304 | 41ms | Client: ::1
+2025-12-02 23:27:01.778 [INF] <<< RESPONSE: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Status: 304 | 46ms | Client: ::1
+2025-12-02 23:27:01.782 [INF] <<< RESPONSE: GET /images/education.jpg | Status: 304 | 49ms | Client: ::1
+2025-12-02 23:27:01.785 [INF] <<< RESPONSE: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Status: 304 | 46ms | Client: ::1
+2025-12-02 23:27:01.791 [INF] <<< RESPONSE: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Status: 304 | 48ms | Client: ::1
+2025-12-02 23:27:01.798 [INF] <<< RESPONSE: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Status: 304 | 52ms | Client: ::1
+2025-12-02 23:27:01.803 [INF] HTTP GET /images/hero-bg.jpg responded 304 in 1.2624 ms
+2025-12-02 23:27:01.853 [INF] <<< RESPONSE: GET /images/hero-bg.jpg | Status: 304 | 83ms | Client: ::1
+2025-12-02 23:27:02.066 [INF] >>> REQUEST: GET /images/headlogo.png | Client: ::1
+2025-12-02 23:27:02.074 [INF] >>> REQUEST: GET /images/headlogo.png | Client: ::1
+2025-12-02 23:27:02.076 [INF] <<< RESPONSE: GET /images/headlogo.png | Status: 404 | 1ms | Client: ::1
+2025-12-02 23:27:02.077 [INF] HTTP GET /images/headlogo.png responded 404 in 10.1139 ms
+2025-12-02 23:27:02.081 [INF] <<< RESPONSE: GET /images/headlogo.png | Status: 404 | 15ms | Client: ::1
+2025-12-02 23:36:15.597 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 23:36:15.608 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 23:36:15.628 [INF] Login page visited.
+2025-12-02 23:36:15.699 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 90ms | Client: ::1
+2025-12-02 23:36:15.702 [INF] HTTP GET /Auth/Login responded 200 in 101.9004 ms
+2025-12-02 23:36:15.711 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 113ms | Client: ::1
+2025-12-02 23:36:15.730 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 23:36:15.742 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 23:36:15.765 [INF] Login page visited.
+2025-12-02 23:36:15.778 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 35ms | Client: ::1
+2025-12-02 23:36:15.780 [INF] HTTP GET /Auth/Login responded 200 in 41.2027 ms
+2025-12-02 23:36:15.785 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 54ms | Client: ::1
+2025-12-02 23:36:22.615 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:36:22.617 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:36:22.655 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 37ms | Client: ::1
+2025-12-02 23:36:22.658 [INF] HTTP GET /auth/register responded 200 in 40.7075 ms
+2025-12-02 23:36:22.664 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 48ms | Client: ::1
+2025-12-02 23:36:22.703 [INF] >>> REQUEST: GET /images/b3.jpg | Client: ::1
+2025-12-02 23:36:22.706 [INF] HTTP GET /images/b3.jpg responded 304 in 0.3278 ms
+2025-12-02 23:36:22.711 [INF] <<< RESPONSE: GET /images/b3.jpg | Status: 304 | 8ms | Client: ::1
+2025-12-02 23:40:19.112 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:40:19.114 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:40:19.187 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 73ms | Client: ::1
+2025-12-02 23:40:19.189 [INF] HTTP GET /auth/register responded 200 in 75.6510 ms
+2025-12-02 23:40:19.194 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 81ms | Client: ::1
+2025-12-02 23:41:30.696 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:41:30.703 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:41:30.712 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 8ms | Client: ::1
+2025-12-02 23:41:30.715 [INF] HTTP GET /auth/register responded 200 in 16.4236 ms
+2025-12-02 23:41:30.721 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 24ms | Client: ::1
+2025-12-02 23:41:39.839 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:41:39.844 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:41:39.851 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 6ms | Client: ::1
+2025-12-02 23:41:39.855 [INF] HTTP GET /auth/register responded 200 in 11.5666 ms
+2025-12-02 23:41:39.861 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 21ms | Client: ::1
+2025-12-02 23:42:23.645 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:42:23.648 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:42:23.655 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 23:42:23.658 [INF] HTTP GET /auth/register responded 200 in 10.0739 ms
+2025-12-02 23:42:23.662 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 17ms | Client: ::1
+2025-12-02 23:42:23.837 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:42:23.841 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:42:23.850 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 8ms | Client: ::1
+2025-12-02 23:42:23.853 [INF] HTTP GET /auth/register responded 200 in 12.1189 ms
+2025-12-02 23:42:23.859 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 21ms | Client: ::1
+2025-12-02 23:42:24.111 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:42:24.115 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:42:24.121 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 5ms | Client: ::1
+2025-12-02 23:42:24.123 [INF] HTTP GET /auth/register responded 200 in 7.8791 ms
+2025-12-02 23:42:24.127 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 16ms | Client: ::1
+2025-12-02 23:42:25.423 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-02 23:42:25.426 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-02 23:42:25.430 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 3ms | Client: ::1
+2025-12-02 23:42:25.431 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 6.5785 ms
+2025-12-02 23:42:25.437 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 13ms | Client: ::1
+2025-12-02 23:42:46.975 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:42:46.978 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:42:46.987 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 8ms | Client: ::1
+2025-12-02 23:42:46.990 [INF] HTTP GET /auth/register responded 200 in 12.7033 ms
+2025-12-02 23:42:46.999 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 23ms | Client: ::1
+2025-12-02 23:42:47.051 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-02 23:42:47.055 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-02 23:42:47.058 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 2ms | Client: ::1
+2025-12-02 23:42:47.072 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 18.7551 ms
+2025-12-02 23:42:47.078 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 27ms | Client: ::1
+2025-12-02 23:42:51.369 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:42:51.372 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:42:51.378 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 6ms | Client: ::1
+2025-12-02 23:42:51.381 [INF] HTTP GET /auth/register responded 200 in 9.7143 ms
+2025-12-02 23:42:51.387 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 18ms | Client: ::1
+2025-12-02 23:42:51.824 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:42:51.828 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:42:51.836 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 23:42:51.840 [INF] HTTP GET /auth/register responded 200 in 12.3514 ms
+2025-12-02 23:42:51.852 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 28ms | Client: ::1
+2025-12-02 23:42:52.124 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:42:52.128 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:42:52.136 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 23:42:52.139 [INF] HTTP GET /auth/register responded 200 in 11.9961 ms
+2025-12-02 23:42:52.151 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 27ms | Client: ::1
+2025-12-02 23:43:15.082 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 23:43:15.088 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 23:43:15.095 [INF] Login page visited.
+2025-12-02 23:43:15.102 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 14ms | Client: ::1
+2025-12-02 23:43:15.105 [INF] HTTP GET /Auth/Login responded 200 in 18.0624 ms
+2025-12-02 23:43:15.112 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 29ms | Client: ::1
+2025-12-02 23:43:15.117 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 23:43:15.119 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 23:43:15.122 [INF] Login page visited.
+2025-12-02 23:43:15.129 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 9ms | Client: ::1
+2025-12-02 23:43:15.131 [INF] HTTP GET /Auth/Login responded 200 in 11.7871 ms
+2025-12-02 23:43:15.136 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 18ms | Client: ::1
+2025-12-02 23:43:20.972 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:43:20.976 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:43:20.981 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 5ms | Client: ::1
+2025-12-02 23:43:20.984 [INF] HTTP GET /auth/register responded 200 in 7.9645 ms
+2025-12-02 23:43:20.993 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 20ms | Client: ::1
+2025-12-02 23:44:23.518 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:44:23.520 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:44:23.572 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 52ms | Client: ::1
+2025-12-02 23:44:23.575 [INF] HTTP GET /auth/register responded 200 in 55.0762 ms
+2025-12-02 23:44:23.580 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 62ms | Client: ::1
+2025-12-02 23:44:27.379 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:44:27.386 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:44:27.410 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 24ms | Client: ::1
+2025-12-02 23:44:27.412 [INF] HTTP GET /auth/register responded 200 in 30.3287 ms
+2025-12-02 23:44:27.421 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 41ms | Client: ::1
+2025-12-02 23:44:27.451 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 23:44:27.464 [INF] HTTP GET /css/site.css responded 200 in 10.8303 ms
+2025-12-02 23:44:27.470 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 18ms | Client: ::1
+2025-12-02 23:44:28.241 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:44:28.244 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:44:28.251 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 7ms | Client: ::1
+2025-12-02 23:44:28.254 [INF] HTTP GET /auth/register responded 200 in 9.7854 ms
+2025-12-02 23:44:28.257 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 15ms | Client: ::1
+2025-12-02 23:44:28.284 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 23:44:28.286 [INF] HTTP GET /css/site.css responded 304 in 0.2449 ms
+2025-12-02 23:44:28.290 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 6ms | Client: ::1
+2025-12-02 23:44:41.370 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:44:41.373 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:44:41.380 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 6ms | Client: ::1
+2025-12-02 23:44:41.382 [INF] HTTP GET /auth/register responded 200 in 9.3661 ms
+2025-12-02 23:44:41.389 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 18ms | Client: ::1
+2025-12-02 23:44:41.412 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 23:44:41.415 [INF] HTTP GET /css/site.css responded 304 in 0.1944 ms
+2025-12-02 23:44:41.420 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 7ms | Client: ::1
+2025-12-02 23:44:42.029 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:44:42.032 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:44:42.038 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 5ms | Client: ::1
+2025-12-02 23:44:42.040 [INF] HTTP GET /auth/register responded 200 in 8.4947 ms
+2025-12-02 23:44:42.046 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 17ms | Client: ::1
+2025-12-02 23:44:42.308 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:44:42.312 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:44:42.317 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 4ms | Client: ::1
+2025-12-02 23:44:42.321 [INF] HTTP GET /auth/register responded 200 in 8.8912 ms
+2025-12-02 23:44:42.326 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 17ms | Client: ::1
+2025-12-02 23:44:42.523 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:44:42.525 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:44:42.529 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 3ms | Client: ::1
+2025-12-02 23:44:42.531 [INF] HTTP GET /auth/register responded 200 in 6.1672 ms
+2025-12-02 23:44:42.541 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 17ms | Client: ::1
+2025-12-02 23:44:42.751 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:44:42.755 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:44:42.762 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 6ms | Client: ::1
+2025-12-02 23:44:42.768 [INF] HTTP GET /auth/register responded 200 in 13.0126 ms
+2025-12-02 23:44:42.780 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 29ms | Client: ::1
+2025-12-02 23:45:05.713 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:45:05.725 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:45:05.738 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 23:45:05.742 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 23:45:05.777 [INF] HTTP GET /css/site.css responded 200 in 36.2113 ms
+2025-12-02 23:45:05.780 [INF] HTTP GET /css/site.css responded 200 in 36.0276 ms
+2025-12-02 23:45:05.811 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 72ms | Client: ::1
+2025-12-02 23:45:05.827 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 85ms | Client: ::1
+2025-12-02 23:45:05.891 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 166ms | Client: ::1
+2025-12-02 23:45:05.893 [INF] HTTP GET /auth/register responded 200 in 168.7207 ms
+2025-12-02 23:45:05.921 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 207ms | Client: ::1
+2025-12-02 23:45:05.952 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 23:45:05.959 [INF] HTTP GET /css/site.css responded 200 in 3.2294 ms
+2025-12-02 23:45:05.970 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 17ms | Client: ::1
+2025-12-02 23:45:21.611 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:45:21.614 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:45:21.668 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 53ms | Client: ::1
+2025-12-02 23:45:21.670 [INF] HTTP GET /auth/register responded 200 in 56.6727 ms
+2025-12-02 23:45:21.676 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 64ms | Client: ::1
+2025-12-02 23:45:21.691 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 23:45:21.693 [INF] HTTP GET /css/site.css responded 304 in 0.1938 ms
+2025-12-02 23:45:21.696 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 5ms | Client: ::1
+2025-12-02 23:46:05.896 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:46:05.902 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:46:05.986 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 84ms | Client: ::1
+2025-12-02 23:46:05.988 [INF] HTTP GET /auth/register responded 200 in 88.1678 ms
+2025-12-02 23:46:05.994 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 98ms | Client: ::1
+2025-12-02 23:46:06.025 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 23:46:06.030 [INF] HTTP GET /css/site.css responded 304 in 0.9143 ms
+2025-12-02 23:46:06.041 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 16ms | Client: ::1
+2025-12-02 23:46:49.002 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:46:49.004 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:46:49.054 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 49ms | Client: ::1
+2025-12-02 23:46:49.056 [INF] HTTP GET /auth/register responded 200 in 52.2032 ms
+2025-12-02 23:46:49.061 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 59ms | Client: ::1
+2025-12-02 23:46:49.086 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 23:46:49.089 [INF] HTTP GET /css/site.css responded 304 in 0.1926 ms
+2025-12-02 23:46:49.093 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 6ms | Client: ::1
+2025-12-02 23:46:59.618 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:46:59.621 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:46:59.672 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 51ms | Client: ::1
+2025-12-02 23:46:59.675 [INF] HTTP GET /auth/register responded 200 in 54.4712 ms
+2025-12-02 23:46:59.680 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 61ms | Client: ::1
+2025-12-02 23:46:59.706 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 23:46:59.709 [INF] HTTP GET /css/site.css responded 304 in 0.4653 ms
+2025-12-02 23:46:59.715 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 8ms | Client: ::1
+2025-12-02 23:48:17.299 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:48:17.301 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:48:17.350 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 49ms | Client: ::1
+2025-12-02 23:48:17.353 [INF] HTTP GET /auth/register responded 200 in 51.8834 ms
+2025-12-02 23:48:17.362 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 63ms | Client: ::1
+2025-12-02 23:48:17.388 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 23:48:17.391 [INF] HTTP GET /css/site.css responded 304 in 0.3141 ms
+2025-12-02 23:48:17.396 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 7ms | Client: ::1
+2025-12-02 23:48:29.703 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:48:29.706 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:48:29.756 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 49ms | Client: ::1
+2025-12-02 23:48:29.758 [INF] HTTP GET /auth/register responded 200 in 52.8258 ms
+2025-12-02 23:48:29.763 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 60ms | Client: ::1
+2025-12-02 23:48:38.852 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:48:38.854 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:48:38.916 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 62ms | Client: ::1
+2025-12-02 23:48:38.918 [INF] HTTP GET /auth/register responded 200 in 64.6615 ms
+2025-12-02 23:48:38.923 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 71ms | Client: ::1
+2025-12-02 23:48:38.949 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 23:48:38.951 [INF] HTTP GET /css/site.css responded 304 in 0.2089 ms
+2025-12-02 23:48:38.957 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 7ms | Client: ::1
+2025-12-02 23:48:50.385 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:48:50.388 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:48:50.442 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 54ms | Client: ::1
+2025-12-02 23:48:50.445 [INF] HTTP GET /auth/register responded 200 in 57.4828 ms
+2025-12-02 23:48:50.451 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 65ms | Client: ::1
+2025-12-02 23:49:29.590 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:49:29.593 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:49:29.645 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 51ms | Client: ::1
+2025-12-02 23:49:29.647 [INF] HTTP GET /auth/register responded 200 in 54.4301 ms
+2025-12-02 23:49:29.652 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 62ms | Client: ::1
+2025-12-02 23:49:29.677 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 23:49:29.679 [INF] HTTP GET /css/site.css responded 304 in 0.2396 ms
+2025-12-02 23:49:29.685 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 8ms | Client: ::1
+2025-12-02 23:49:32.282 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 23:49:32.291 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 23:49:32.298 [INF] Login page visited.
+2025-12-02 23:49:32.308 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 16ms | Client: ::1
+2025-12-02 23:49:32.312 [INF] HTTP GET /Auth/Login responded 200 in 25.1045 ms
+2025-12-02 23:49:32.319 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 37ms | Client: ::1
+2025-12-02 23:49:32.325 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 23:49:32.328 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 23:49:32.330 [INF] Login page visited.
+2025-12-02 23:49:32.334 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 6ms | Client: ::1
+2025-12-02 23:49:32.337 [INF] HTTP GET /Auth/Login responded 200 in 9.9014 ms
+2025-12-02 23:49:32.342 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 16ms | Client: ::1
+2025-12-02 23:49:34.697 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:49:34.700 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:49:34.706 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 5ms | Client: ::1
+2025-12-02 23:49:34.708 [INF] HTTP GET /auth/register responded 200 in 8.4752 ms
+2025-12-02 23:49:34.717 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 19ms | Client: ::1
+2025-12-02 23:49:35.936 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 23:49:35.941 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 23:49:35.946 [INF] Login page visited.
+2025-12-02 23:49:35.952 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 11ms | Client: ::1
+2025-12-02 23:49:35.956 [INF] HTTP GET /Auth/Login responded 200 in 15.7126 ms
+2025-12-02 23:49:35.964 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 28ms | Client: ::1
+2025-12-02 23:49:35.971 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 23:49:35.973 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-02 23:49:35.976 [INF] Login page visited.
+2025-12-02 23:49:35.980 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 6ms | Client: ::1
+2025-12-02 23:49:35.983 [INF] HTTP GET /Auth/Login responded 200 in 9.8907 ms
+2025-12-02 23:49:35.988 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 16ms | Client: ::1
+2025-12-02 23:49:37.652 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:49:37.655 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:49:37.661 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 5ms | Client: ::1
+2025-12-02 23:49:37.664 [INF] HTTP GET /auth/register responded 200 in 9.1171 ms
+2025-12-02 23:49:37.668 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 16ms | Client: ::1
+2025-12-02 23:51:13.300 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:51:13.302 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:51:13.360 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 58ms | Client: ::1
+2025-12-02 23:51:13.363 [INF] HTTP GET /auth/register responded 200 in 61.2560 ms
+2025-12-02 23:51:13.369 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 68ms | Client: ::1
+2025-12-02 23:51:13.393 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 23:51:13.396 [INF] HTTP GET /css/site.css responded 304 in 0.3521 ms
+2025-12-02 23:51:13.400 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 6ms | Client: ::1
+2025-12-02 23:53:39.100 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:53:39.117 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:53:39.123 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 6ms | Client: ::1
+2025-12-02 23:53:39.126 [INF] HTTP GET /auth/register responded 200 in 23.5539 ms
+2025-12-02 23:53:39.153 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 52ms | Client: ::1
+2025-12-02 23:53:39.205 [INF] >>> REQUEST: GET /lib/bootstrap/dist/css/bootstrap.min.css | Client: ::1
+2025-12-02 23:53:39.215 [INF] >>> REQUEST: GET /images/logo.png | Client: ::1
+2025-12-02 23:53:39.218 [INF] >>> REQUEST: GET /lib/jquery/dist/jquery.min.js | Client: ::1
+2025-12-02 23:53:39.220 [INF] >>> REQUEST: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Client: ::1
+2025-12-02 23:53:39.220 [INF] >>> REQUEST: GET /lib/jquery-validation/dist/jquery.validate.min.js | Client: ::1
+2025-12-02 23:53:39.220 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-02 23:53:39.224 [INF] >>> REQUEST: GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js | Client: ::1
+2025-12-02 23:53:39.244 [INF] HTTP GET /images/logo.png responded 200 in 25.1254 ms
+2025-12-02 23:53:39.260 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 52.6068 ms
+2025-12-02 23:53:39.271 [INF] <<< RESPONSE: GET /images/logo.png | Status: 200 | 56ms | Client: ::1
+2025-12-02 23:53:39.287 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/css/bootstrap.min.css | Status: 200 | 81ms | Client: ::1
+2025-12-02 23:53:39.337 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 113.4824 ms
+2025-12-02 23:53:39.337 [INF] >>> REQUEST: GET /images/b3.jpg | Client: ::1
+2025-12-02 23:53:39.350 [INF] HTTP GET /lib/jquery-validation/dist/jquery.validate.min.js responded 200 in 97.5915 ms
+2025-12-02 23:53:39.357 [INF] HTTP GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js responded 200 in 89.7501 ms
+2025-12-02 23:53:39.357 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Status: 200 | 137ms | Client: ::1
+2025-12-02 23:53:39.369 [INF] <<< RESPONSE: GET /lib/jquery-validation/dist/jquery.validate.min.js | Status: 200 | 148ms | Client: ::1
+2025-12-02 23:53:39.374 [INF] HTTP GET /js/site.js responded 200 in 117.6158 ms
+2025-12-02 23:53:39.375 [INF] <<< RESPONSE: GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js | Status: 200 | 150ms | Client: ::1
+2025-12-02 23:53:39.400 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 180ms | Client: ::1
+2025-12-02 23:53:39.410 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 189.4909 ms
+2025-12-02 23:53:39.425 [INF] HTTP GET /images/b3.jpg responded 200 in 60.7797 ms
+2025-12-02 23:53:39.429 [INF] <<< RESPONSE: GET /lib/jquery/dist/jquery.min.js | Status: 200 | 210ms | Client: ::1
+2025-12-02 23:53:39.454 [INF] <<< RESPONSE: GET /images/b3.jpg | Status: 200 | 117ms | Client: ::1
+2025-12-02 23:53:42.716 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:53:42.718 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:53:42.724 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 5ms | Client: ::1
+2025-12-02 23:53:42.727 [INF] HTTP GET /auth/register responded 200 in 9.0820 ms
+2025-12-02 23:53:42.733 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 16ms | Client: ::1
+2025-12-02 23:53:42.775 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 23:53:42.778 [INF] HTTP GET /css/site.css responded 304 in 0.2684 ms
+2025-12-02 23:53:42.783 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 7ms | Client: ::1
+2025-12-02 23:54:10.057 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:54:10.062 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:54:10.073 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 10ms | Client: ::1
+2025-12-02 23:54:10.076 [INF] HTTP GET /auth/register responded 200 in 14.4432 ms
+2025-12-02 23:54:10.080 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 23ms | Client: ::1
+2025-12-02 23:54:14.488 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:54:14.491 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-02 23:54:14.525 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 23:54:14.531 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 23:54:14.556 [INF] HTTP GET /css/site.css responded 200 in 29.3882 ms
+2025-12-02 23:54:14.556 [INF] HTTP GET /css/site.css responded 200 in 21.1023 ms
+2025-12-02 23:54:14.561 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 35ms | Client: ::1
+2025-12-02 23:54:14.565 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 34ms | Client: ::1
+2025-12-02 23:54:14.645 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 154ms | Client: ::1
+2025-12-02 23:54:14.651 [INF] HTTP GET /auth/register responded 200 in 160.2534 ms
+2025-12-02 23:54:14.671 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 182ms | Client: ::1
+2025-12-02 23:54:14.699 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-02 23:54:14.702 [INF] HTTP GET /css/site.css responded 200 in 1.6926 ms
+2025-12-02 23:54:14.708 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 9ms | Client: ::1

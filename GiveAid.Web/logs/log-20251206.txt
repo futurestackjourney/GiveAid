@@ -1,0 +1,1575 @@
+2025-12-06 02:12:16.194 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 02:12:16.227 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 02:12:16.416 [INF] <<< RESPONSE: GET / | Status: 200 | 189ms | Client: ::1
+2025-12-06 02:12:16.420 [INF] HTTP GET / responded 200 in 193.6469 ms
+2025-12-06 02:12:16.429 [INF] <<< RESPONSE: GET / | Status: 200 | 234ms | Client: ::1
+2025-12-06 02:12:16.447 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 02:12:16.452 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 02:12:16.468 [INF] <<< RESPONSE: GET / | Status: 200 | 15ms | Client: ::1
+2025-12-06 02:12:16.475 [INF] HTTP GET / responded 200 in 23.0893 ms
+2025-12-06 02:12:16.486 [INF] <<< RESPONSE: GET / | Status: 200 | 39ms | Client: ::1
+2025-12-06 02:12:16.526 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-06 02:12:16.537 [INF] HTTP GET /css/site.css responded 304 in 0.4741 ms
+2025-12-06 02:12:16.547 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 20ms | Client: ::1
+2025-12-06 02:12:16.567 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-06 02:12:16.573 [INF] HTTP GET /js/site.js responded 304 in 0.2973 ms
+2025-12-06 02:12:16.579 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 12ms | Client: ::1
+2025-12-06 02:12:31.721 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-06 02:12:31.726 [INF] HTTP GET /Query responded 302 in 0.9079 ms
+2025-12-06 02:12:31.735 [INF] <<< RESPONSE: GET /Query | Status: 302 | 14ms | Client: ::1
+2025-12-06 02:12:31.744 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 02:12:31.749 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 02:12:31.753 [INF] Login page visited.
+2025-12-06 02:12:31.764 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 14ms | Client: ::1
+2025-12-06 02:12:31.767 [INF] HTTP GET /Auth/Login responded 200 in 18.2450 ms
+2025-12-06 02:12:31.777 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 33ms | Client: ::1
+2025-12-06 02:12:33.967 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 02:12:33.973 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 02:12:33.986 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 12ms | Client: ::1
+2025-12-06 02:12:33.993 [INF] HTTP GET /Auth/Register responded 200 in 21.0582 ms
+2025-12-06 02:12:34.001 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 34ms | Client: ::1
+2025-12-06 02:12:34.014 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 02:12:34.017 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 02:12:34.030 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 12ms | Client: ::1
+2025-12-06 02:12:34.034 [INF] HTTP GET /Auth/Register responded 200 in 16.9380 ms
+2025-12-06 02:12:34.117 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 103ms | Client: ::1
+2025-12-06 02:12:36.280 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 02:12:36.286 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 02:12:36.291 [INF] Login page visited.
+2025-12-06 02:12:36.297 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 11ms | Client: ::1
+2025-12-06 02:12:36.301 [INF] HTTP GET /Auth/Login responded 200 in 15.3848 ms
+2025-12-06 02:12:36.310 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 29ms | Client: ::1
+2025-12-06 02:12:36.314 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 02:12:36.319 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 02:12:36.324 [INF] Login page visited.
+2025-12-06 02:12:36.330 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 11ms | Client: ::1
+2025-12-06 02:12:36.334 [INF] HTTP GET /Auth/Login responded 200 in 15.5820 ms
+2025-12-06 02:12:36.345 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 30ms | Client: ::1
+2025-12-06 02:12:47.014 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-06 02:12:47.019 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-06 02:12:47.256 [INF] User Login Successful email: herren.gmi@gmail.com
+2025-12-06 02:12:47.261 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 242ms | Client: ::1
+2025-12-06 02:12:47.265 [INF] HTTP POST /Auth/Login responded 302 in 246.4984 ms
+2025-12-06 02:12:47.274 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 259ms | Client: ::1
+2025-12-06 02:12:47.287 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 02:12:47.292 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 02:12:47.304 [INF] <<< RESPONSE: GET / | Status: 200 | 11ms | Client: ::1
+2025-12-06 02:12:47.308 [INF] HTTP GET / responded 200 in 16.9259 ms
+2025-12-06 02:12:47.318 [INF] <<< RESPONSE: GET / | Status: 200 | 30ms | Client: ::1
+2025-12-06 02:12:52.728 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-06 02:12:52.734 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-06 02:12:52.804 [INF] <<< RESPONSE: GET /Query | Status: 200 | 70ms | Client: ::1
+2025-12-06 02:12:52.809 [INF] HTTP GET /Query responded 200 in 76.7981 ms
+2025-12-06 02:12:52.819 [INF] <<< RESPONSE: GET /Query | Status: 200 | 90ms | Client: ::1
+2025-12-06 02:12:52.821 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-06 02:12:52.828 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-06 02:12:52.841 [INF] <<< RESPONSE: GET /Query | Status: 200 | 12ms | Client: ::1
+2025-12-06 02:12:52.847 [INF] HTTP GET /Query responded 200 in 19.6686 ms
+2025-12-06 02:12:52.861 [INF] <<< RESPONSE: GET /Query | Status: 200 | 39ms | Client: ::1
+2025-12-06 02:12:58.350 [INF] >>> REQUEST: GET /Query/Create | Client: ::1
+2025-12-06 02:12:58.362 [INF] >>> REQUEST: GET /Query/Create | Client: ::1
+2025-12-06 02:12:58.408 [INF] <<< RESPONSE: GET /Query/Create | Status: 200 | 46ms | Client: ::1
+2025-12-06 02:12:58.413 [INF] HTTP GET /Query/Create responded 200 in 53.5222 ms
+2025-12-06 02:12:58.421 [INF] <<< RESPONSE: GET /Query/Create | Status: 200 | 71ms | Client: ::1
+2025-12-06 02:12:58.423 [INF] >>> REQUEST: GET /Query/Create | Client: ::1
+2025-12-06 02:12:58.431 [INF] >>> REQUEST: GET /Query/Create | Client: ::1
+2025-12-06 02:12:58.439 [INF] <<< RESPONSE: GET /Query/Create | Status: 200 | 8ms | Client: ::1
+2025-12-06 02:12:58.443 [INF] HTTP GET /Query/Create responded 200 in 13.9846 ms
+2025-12-06 02:12:58.452 [INF] <<< RESPONSE: GET /Query/Create | Status: 200 | 28ms | Client: ::1
+2025-12-06 02:13:01.190 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-06 02:13:01.196 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-06 02:13:01.215 [INF] <<< RESPONSE: GET /Query | Status: 200 | 18ms | Client: ::1
+2025-12-06 02:13:01.219 [INF] HTTP GET /Query responded 200 in 23.5218 ms
+2025-12-06 02:13:01.230 [INF] <<< RESPONSE: GET /Query | Status: 200 | 39ms | Client: ::1
+2025-12-06 02:13:02.116 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 02:13:02.122 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 02:13:02.145 [INF] <<< RESPONSE: GET / | Status: 200 | 22ms | Client: ::1
+2025-12-06 02:13:02.149 [INF] HTTP GET / responded 200 in 28.3115 ms
+2025-12-06 02:13:02.160 [INF] <<< RESPONSE: GET / | Status: 200 | 43ms | Client: ::1
+2025-12-06 02:39:20.062 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 02:39:20.172 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 02:39:23.366 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 02:39:23.471 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 02:39:24.077 [INF] <<< RESPONSE: GET / | Status: 200 | 606ms | Client: ::1
+2025-12-06 02:39:24.089 [INF] HTTP GET / responded 200 in 706.9603 ms
+2025-12-06 02:39:24.107 [INF] <<< RESPONSE: GET / | Status: 200 | 758ms | Client: ::1
+2025-12-06 02:39:27.325 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-06 02:39:27.347 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-06 02:39:27.385 [INF] User Logout succesfull. email: 
+2025-12-06 02:39:27.406 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 60ms | Client: ::1
+2025-12-06 02:39:27.413 [INF] HTTP POST /Auth/Logout responded 302 in 80.2456 ms
+2025-12-06 02:39:27.427 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 101ms | Client: ::1
+2025-12-06 02:39:27.446 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 02:39:27.459 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 02:39:27.491 [INF] Login page visited.
+2025-12-06 02:39:27.591 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 131ms | Client: ::1
+2025-12-06 02:39:27.597 [INF] HTTP GET /Auth/Login responded 200 in 145.2174 ms
+2025-12-06 02:39:27.608 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 162ms | Client: ::1
+2025-12-06 02:39:28.707 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 02:39:28.715 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 02:39:28.829 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 114ms | Client: ::1
+2025-12-06 02:39:28.836 [INF] HTTP GET /Auth/Register responded 200 in 122.2577 ms
+2025-12-06 02:39:28.848 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 02:39:28.850 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 142ms | Client: ::1
+2025-12-06 02:39:28.855 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 02:39:28.878 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 22ms | Client: ::1
+2025-12-06 02:39:28.887 [INF] HTTP GET /Auth/Register responded 200 in 32.1057 ms
+2025-12-06 02:39:28.903 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 54ms | Client: ::1
+2025-12-06 02:39:57.131 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-06 02:39:57.138 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-06 02:39:57.790 [INF] New user registered successfully. Email: admin33@mail.com
+2025-12-06 02:39:58.026 [INF] Role 'User' assigned to Email: admin33@mail.com
+2025-12-06 02:39:58.117 [INF] <<< RESPONSE: POST /Auth/Register | Status: 302 | 978ms | Client: ::1
+2025-12-06 02:39:58.123 [INF] HTTP POST /Auth/Register responded 302 in 985.4986 ms
+2025-12-06 02:39:58.136 [INF] <<< RESPONSE: POST /Auth/Register | Status: 302 | 1004ms | Client: ::1
+2025-12-06 02:39:58.151 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:39:58.157 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:39:58.178 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 20ms | Client: ::1
+2025-12-06 02:39:58.183 [INF] HTTP GET /Error/ServerError responded 200 in 26.4991 ms
+2025-12-06 02:39:58.198 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 46ms | Client: ::1
+2025-12-06 02:40:07.854 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-06 02:40:07.862 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-06 02:40:07.867 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 4ms | Client: ::1
+2025-12-06 02:40:07.872 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 12.1298 ms
+2025-12-06 02:40:07.880 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 26ms | Client: ::1
+2025-12-06 02:40:12.772 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:40:12.781 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:40:12.789 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 7ms | Client: ::1
+2025-12-06 02:40:12.796 [INF] HTTP GET /Error/ServerError responded 200 in 18.0488 ms
+2025-12-06 02:40:12.813 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 40ms | Client: ::1
+2025-12-06 02:40:12.924 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-06 02:40:12.931 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-06 02:40:12.937 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 5ms | Client: ::1
+2025-12-06 02:40:12.941 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 10.7956 ms
+2025-12-06 02:40:12.952 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 27ms | Client: ::1
+2025-12-06 02:44:53.438 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-06 02:44:53.456 [INF] HTTP GET /Query responded 302 in 12.6472 ms
+2025-12-06 02:44:53.468 [INF] <<< RESPONSE: GET /Query | Status: 302 | 29ms | Client: ::1
+2025-12-06 02:44:53.490 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 02:44:53.496 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 02:44:53.503 [INF] Login page visited.
+2025-12-06 02:44:53.518 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 21ms | Client: ::1
+2025-12-06 02:44:53.523 [INF] HTTP GET /Auth/Login responded 200 in 26.6251 ms
+2025-12-06 02:44:53.535 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 44ms | Client: ::1
+2025-12-06 02:45:01.357 [INF] >>> REQUEST: GET /admin/Aboutsection/ | Client: ::1
+2025-12-06 02:45:01.374 [INF] HTTP GET /admin/Aboutsection/ responded 302 in 11.5648 ms
+2025-12-06 02:45:01.388 [INF] <<< RESPONSE: GET /admin/Aboutsection/ | Status: 302 | 31ms | Client: ::1
+2025-12-06 02:45:01.403 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 02:45:01.408 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 02:45:01.416 [INF] Login page visited.
+2025-12-06 02:45:01.429 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 20ms | Client: ::1
+2025-12-06 02:45:01.435 [INF] HTTP GET /Auth/Login responded 200 in 27.4458 ms
+2025-12-06 02:45:01.449 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 46ms | Client: ::1
+2025-12-06 02:47:57.020 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 02:47:57.153 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 02:48:00.443 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:00.543 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:00.781 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 237ms | Client: ::1
+2025-12-06 02:48:00.793 [INF] HTTP GET /Error/ServerError responded 200 in 330.1388 ms
+2025-12-06 02:48:00.812 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 384ms | Client: ::1
+2025-12-06 02:48:03.702 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:03.719 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:03.768 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 48ms | Client: ::1
+2025-12-06 02:48:03.781 [INF] HTTP GET /Error/ServerError responded 200 in 73.0378 ms
+2025-12-06 02:48:03.793 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 91ms | Client: ::1
+2025-12-06 02:48:07.646 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:07.659 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:07.669 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 10ms | Client: ::1
+2025-12-06 02:48:07.677 [INF] HTTP GET /Error/ServerError responded 200 in 25.7110 ms
+2025-12-06 02:48:07.693 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 46ms | Client: ::1
+2025-12-06 02:48:08.008 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:08.014 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:08.027 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 13ms | Client: ::1
+2025-12-06 02:48:08.032 [INF] HTTP GET /Error/ServerError responded 200 in 18.8430 ms
+2025-12-06 02:48:08.056 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 47ms | Client: ::1
+2025-12-06 02:48:08.290 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:08.297 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:08.307 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 10ms | Client: ::1
+2025-12-06 02:48:08.313 [INF] HTTP GET /Error/ServerError responded 200 in 17.0426 ms
+2025-12-06 02:48:08.332 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 41ms | Client: ::1
+2025-12-06 02:48:08.533 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:08.539 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:08.546 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 7ms | Client: ::1
+2025-12-06 02:48:08.551 [INF] HTTP GET /Error/ServerError responded 200 in 13.1294 ms
+2025-12-06 02:48:08.564 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 30ms | Client: ::1
+2025-12-06 02:48:08.742 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:08.749 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:08.761 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 11ms | Client: ::1
+2025-12-06 02:48:08.766 [INF] HTTP GET /Error/ServerError responded 200 in 17.8797 ms
+2025-12-06 02:48:08.781 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 38ms | Client: ::1
+2025-12-06 02:48:09.218 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:09.224 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:09.233 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 9ms | Client: ::1
+2025-12-06 02:48:09.238 [INF] HTTP GET /Error/ServerError responded 200 in 14.8731 ms
+2025-12-06 02:48:09.256 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 37ms | Client: ::1
+2025-12-06 02:48:09.417 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:09.422 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:09.431 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 8ms | Client: ::1
+2025-12-06 02:48:09.437 [INF] HTTP GET /Error/ServerError responded 200 in 15.8102 ms
+2025-12-06 02:48:09.450 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 33ms | Client: ::1
+2025-12-06 02:48:09.600 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:09.607 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:09.616 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 8ms | Client: ::1
+2025-12-06 02:48:09.620 [INF] HTTP GET /Error/ServerError responded 200 in 14.0210 ms
+2025-12-06 02:48:09.636 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 35ms | Client: ::1
+2025-12-06 02:48:09.785 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:09.791 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:09.799 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 8ms | Client: ::1
+2025-12-06 02:48:09.805 [INF] HTTP GET /Error/ServerError responded 200 in 14.3945 ms
+2025-12-06 02:48:09.816 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 30ms | Client: ::1
+2025-12-06 02:48:09.983 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:09.991 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:10.000 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 8ms | Client: ::1
+2025-12-06 02:48:10.013 [INF] HTTP GET /Error/ServerError responded 200 in 22.4154 ms
+2025-12-06 02:48:10.031 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 47ms | Client: ::1
+2025-12-06 02:48:49.872 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 02:48:49.975 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 02:48:53.041 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:53.140 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:53.225 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 85ms | Client: ::1
+2025-12-06 02:48:53.235 [INF] HTTP GET /Error/ServerError responded 200 in 177.7216 ms
+2025-12-06 02:48:53.256 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 231ms | Client: ::1
+2025-12-06 02:48:53.264 [WRN] Unable to configure Browser Link script injection on the response. 
+2025-12-06 02:48:53.271 [WRN] Unable to configure browser refresh script injection on the response. Consider manually adding '<script src="/_framework/aspnetcore-browser-refresh.js"></script>' to the body of the page.
+2025-12-06 02:48:56.668 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:56.692 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:56.723 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 30ms | Client: ::1
+2025-12-06 02:48:56.728 [INF] HTTP GET /Error/ServerError responded 200 in 52.5645 ms
+2025-12-06 02:48:56.738 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 70ms | Client: ::1
+2025-12-06 02:48:56.743 [WRN] Unable to configure Browser Link script injection on the response. 
+2025-12-06 02:48:56.747 [WRN] Unable to configure browser refresh script injection on the response. Consider manually adding '<script src="/_framework/aspnetcore-browser-refresh.js"></script>' to the body of the page.
+2025-12-06 02:48:56.773 [INF] >>> REQUEST: GET /favicon.ico | Client: ::1
+2025-12-06 02:48:56.788 [INF] HTTP GET /favicon.ico responded 304 in 10.1804 ms
+2025-12-06 02:48:56.804 [INF] <<< RESPONSE: GET /favicon.ico | Status: 304 | 30ms | Client: ::1
+2025-12-06 02:48:57.503 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:57.524 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:57.535 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 11ms | Client: ::1
+2025-12-06 02:48:57.545 [INF] HTTP GET /Error/ServerError responded 200 in 31.1581 ms
+2025-12-06 02:48:57.567 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 64ms | Client: ::1
+2025-12-06 02:48:57.576 [WRN] Unable to configure Browser Link script injection on the response. 
+2025-12-06 02:48:57.582 [WRN] Unable to configure browser refresh script injection on the response. Consider manually adding '<script src="/_framework/aspnetcore-browser-refresh.js"></script>' to the body of the page.
+2025-12-06 02:48:58.119 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:58.127 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 02:48:58.137 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 9ms | Client: ::1
+2025-12-06 02:48:58.148 [INF] HTTP GET /Error/ServerError responded 200 in 21.3118 ms
+2025-12-06 02:48:58.166 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 46ms | Client: ::1
+2025-12-06 02:48:58.173 [WRN] Unable to configure Browser Link script injection on the response. 
+2025-12-06 02:48:58.179 [WRN] Unable to configure browser refresh script injection on the response. Consider manually adding '<script src="/_framework/aspnetcore-browser-refresh.js"></script>' to the body of the page.
+2025-12-06 03:03:34.090 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 03:03:34.193 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 03:03:37.249 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 03:03:37.348 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 03:03:37.961 [INF] <<< RESPONSE: GET / | Status: 200 | 612ms | Client: ::1
+2025-12-06 03:03:37.975 [INF] HTTP GET / responded 200 in 707.5620 ms
+2025-12-06 03:03:37.996 [INF] <<< RESPONSE: GET / | Status: 200 | 765ms | Client: ::1
+2025-12-06 03:03:43.325 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:03:43.342 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:03:43.392 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 50ms | Client: ::1
+2025-12-06 03:03:43.398 [INF] HTTP GET /Error/ServerError responded 200 in 66.6881 ms
+2025-12-06 03:03:43.413 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 87ms | Client: ::1
+2025-12-06 03:04:02.805 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:04:02.826 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:04:02.834 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 8ms | Client: ::1
+2025-12-06 03:04:02.841 [INF] HTTP GET /Error/ServerError responded 200 in 28.1311 ms
+2025-12-06 03:04:02.851 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 45ms | Client: ::1
+2025-12-06 03:04:03.551 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:04:03.556 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:04:03.563 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 6ms | Client: ::1
+2025-12-06 03:04:03.568 [INF] HTTP GET /Error/ServerError responded 200 in 11.9746 ms
+2025-12-06 03:04:03.580 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 29ms | Client: ::1
+2025-12-06 03:19:47.938 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 03:19:47.944 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 03:19:48.088 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 144ms | Client: ::1
+2025-12-06 03:19:48.094 [INF] HTTP GET /Auth/Register responded 200 in 151.3456 ms
+2025-12-06 03:19:48.106 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 168ms | Client: ::1
+2025-12-06 03:19:48.124 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 03:19:48.135 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 03:19:48.175 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 39ms | Client: ::1
+2025-12-06 03:19:48.181 [INF] HTTP GET /Auth/Register responded 200 in 49.3746 ms
+2025-12-06 03:19:48.194 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 69ms | Client: ::1
+2025-12-06 03:19:51.010 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 03:19:51.016 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 03:19:51.040 [INF] Login page visited.
+2025-12-06 03:19:51.089 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 72ms | Client: ::1
+2025-12-06 03:19:51.095 [INF] HTTP GET /Auth/Login responded 200 in 78.8799 ms
+2025-12-06 03:19:51.106 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 95ms | Client: ::1
+2025-12-06 03:19:51.107 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 03:19:51.116 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 03:19:51.122 [INF] Login page visited.
+2025-12-06 03:19:51.134 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 17ms | Client: ::1
+2025-12-06 03:19:51.139 [INF] HTTP GET /Auth/Login responded 200 in 23.6180 ms
+2025-12-06 03:19:51.152 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 45ms | Client: ::1
+2025-12-06 03:20:07.055 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-06 03:20:07.062 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-06 03:20:07.779 [INF] User Login Successful email: herren.gmi@gmail.com
+2025-12-06 03:20:07.788 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 726ms | Client: ::1
+2025-12-06 03:20:07.794 [INF] HTTP POST /Auth/Login responded 302 in 731.9653 ms
+2025-12-06 03:20:07.806 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 751ms | Client: ::1
+2025-12-06 03:20:07.822 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 03:20:07.834 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 03:20:07.881 [INF] <<< RESPONSE: GET / | Status: 200 | 46ms | Client: ::1
+2025-12-06 03:20:07.887 [INF] HTTP GET / responded 200 in 59.3893 ms
+2025-12-06 03:20:07.900 [INF] <<< RESPONSE: GET / | Status: 200 | 77ms | Client: ::1
+2025-12-06 03:20:11.405 [INF] >>> REQUEST: GET /Profile | Client: ::1
+2025-12-06 03:20:11.413 [INF] >>> REQUEST: GET /Profile | Client: ::1
+2025-12-06 03:20:11.418 [INF] <<< RESPONSE: GET /Profile | Status: 404 | 4ms | Client: ::1
+2025-12-06 03:20:11.423 [INF] HTTP GET /Profile responded 404 in 13.6612 ms
+2025-12-06 03:20:11.436 [INF] <<< RESPONSE: GET /Profile | Status: 404 | 31ms | Client: ::1
+2025-12-06 03:20:11.460 [INF] >>> REQUEST: GET /Profile | Client: ::1
+2025-12-06 03:20:11.468 [INF] >>> REQUEST: GET /Profile | Client: ::1
+2025-12-06 03:20:11.474 [INF] <<< RESPONSE: GET /Profile | Status: 404 | 5ms | Client: ::1
+2025-12-06 03:20:11.480 [INF] HTTP GET /Profile responded 404 in 14.5392 ms
+2025-12-06 03:20:11.493 [INF] <<< RESPONSE: GET /Profile | Status: 404 | 33ms | Client: ::1
+2025-12-06 03:20:17.393 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 03:20:17.400 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 03:20:17.437 [INF] <<< RESPONSE: GET / | Status: 200 | 36ms | Client: ::1
+2025-12-06 03:20:17.444 [INF] HTTP GET / responded 200 in 45.8326 ms
+2025-12-06 03:20:17.456 [INF] <<< RESPONSE: GET / | Status: 200 | 62ms | Client: ::1
+2025-12-06 03:20:19.784 [INF] >>> REQUEST: GET /Account/Settings | Client: ::1
+2025-12-06 03:20:19.790 [INF] >>> REQUEST: GET /Account/Settings | Client: ::1
+2025-12-06 03:20:19.795 [INF] <<< RESPONSE: GET /Account/Settings | Status: 404 | 4ms | Client: ::1
+2025-12-06 03:20:19.800 [INF] HTTP GET /Account/Settings responded 404 in 10.2922 ms
+2025-12-06 03:20:19.812 [INF] <<< RESPONSE: GET /Account/Settings | Status: 404 | 28ms | Client: ::1
+2025-12-06 03:20:19.838 [INF] >>> REQUEST: GET /Account/Settings | Client: ::1
+2025-12-06 03:20:19.845 [INF] >>> REQUEST: GET /Account/Settings | Client: ::1
+2025-12-06 03:20:19.851 [INF] <<< RESPONSE: GET /Account/Settings | Status: 404 | 6ms | Client: ::1
+2025-12-06 03:20:19.858 [INF] HTTP GET /Account/Settings responded 404 in 14.9670 ms
+2025-12-06 03:20:19.871 [INF] <<< RESPONSE: GET /Account/Settings | Status: 404 | 33ms | Client: ::1
+2025-12-06 03:20:22.957 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 03:20:22.964 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 03:20:22.988 [INF] <<< RESPONSE: GET / | Status: 200 | 24ms | Client: ::1
+2025-12-06 03:20:22.992 [INF] HTTP GET / responded 200 in 30.1922 ms
+2025-12-06 03:20:23.006 [INF] <<< RESPONSE: GET / | Status: 200 | 49ms | Client: ::1
+2025-12-06 03:20:24.788 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 03:20:24.796 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 03:20:24.811 [INF] <<< RESPONSE: GET / | Status: 200 | 15ms | Client: ::1
+2025-12-06 03:20:24.817 [INF] HTTP GET / responded 200 in 22.6217 ms
+2025-12-06 03:20:24.829 [INF] <<< RESPONSE: GET / | Status: 200 | 40ms | Client: ::1
+2025-12-06 03:20:24.829 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 03:20:24.840 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 03:20:24.859 [INF] <<< RESPONSE: GET / | Status: 200 | 18ms | Client: ::1
+2025-12-06 03:20:24.864 [INF] HTTP GET / responded 200 in 25.2831 ms
+2025-12-06 03:20:24.876 [INF] <<< RESPONSE: GET / | Status: 200 | 46ms | Client: ::1
+2025-12-06 03:20:26.773 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-06 03:20:26.781 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-06 03:20:26.825 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 44ms | Client: ::1
+2025-12-06 03:20:26.831 [INF] HTTP GET /ProgramEvent responded 200 in 51.6262 ms
+2025-12-06 03:20:26.843 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 69ms | Client: ::1
+2025-12-06 03:20:26.847 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-06 03:20:26.855 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-06 03:20:26.871 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 15ms | Client: ::1
+2025-12-06 03:20:26.876 [INF] HTTP GET /ProgramEvent responded 200 in 22.1464 ms
+2025-12-06 03:20:26.890 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 42ms | Client: ::1
+2025-12-06 03:20:28.151 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-06 03:20:28.159 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-06 03:20:28.186 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 27ms | Client: ::1
+2025-12-06 03:20:28.191 [INF] HTTP GET /Gallery responded 200 in 33.6134 ms
+2025-12-06 03:20:28.203 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 51ms | Client: ::1
+2025-12-06 03:20:28.204 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-06 03:20:28.215 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-06 03:20:28.225 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 10ms | Client: ::1
+2025-12-06 03:20:28.231 [INF] HTTP GET /Gallery responded 200 in 17.5366 ms
+2025-12-06 03:20:28.243 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 39ms | Client: ::1
+2025-12-06 03:20:28.274 [INF] >>> REQUEST: GET /gallery/b96898df-59cc-41cf-a126-5131b16c0e1f.jpg | Client: ::1
+2025-12-06 03:20:28.284 [INF] >>> REQUEST: GET /gallery/e0980c4a-70c6-4689-a44e-8df165c445c8.jpg | Client: ::1
+2025-12-06 03:20:28.291 [INF] HTTP GET /gallery/b96898df-59cc-41cf-a126-5131b16c0e1f.jpg responded 304 in 11.2236 ms
+2025-12-06 03:20:28.293 [INF] HTTP GET /gallery/e0980c4a-70c6-4689-a44e-8df165c445c8.jpg responded 304 in 1.0990 ms
+2025-12-06 03:20:28.303 [INF] <<< RESPONSE: GET /gallery/b96898df-59cc-41cf-a126-5131b16c0e1f.jpg | Status: 304 | 28ms | Client: ::1
+2025-12-06 03:20:28.313 [INF] <<< RESPONSE: GET /gallery/e0980c4a-70c6-4689-a44e-8df165c445c8.jpg | Status: 304 | 28ms | Client: ::1
+2025-12-06 03:20:31.542 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-06 03:20:31.557 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-06 03:20:31.717 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 159ms | Client: ::1
+2025-12-06 03:20:31.722 [INF] HTTP GET /Donation/Donate responded 200 in 174.2257 ms
+2025-12-06 03:20:31.732 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 190ms | Client: ::1
+2025-12-06 03:20:31.736 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-06 03:20:31.749 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-06 03:20:31.769 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 20ms | Client: ::1
+2025-12-06 03:20:31.774 [INF] HTTP GET /Donation/Donate responded 200 in 34.3764 ms
+2025-12-06 03:20:31.785 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 49ms | Client: ::1
+2025-12-06 03:20:36.786 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-06 03:20:36.793 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-06 03:20:36.813 [INF] User Logout succesfull. email: 
+2025-12-06 03:20:36.827 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 33ms | Client: ::1
+2025-12-06 03:20:36.833 [INF] HTTP POST /Auth/Logout responded 302 in 40.9409 ms
+2025-12-06 03:20:36.846 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 59ms | Client: ::1
+2025-12-06 03:20:36.864 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 03:20:36.870 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 03:20:36.877 [INF] Login page visited.
+2025-12-06 03:20:36.887 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 16ms | Client: ::1
+2025-12-06 03:20:36.894 [INF] HTTP GET /Auth/Login responded 200 in 23.9766 ms
+2025-12-06 03:20:36.906 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 41ms | Client: ::1
+2025-12-06 03:20:46.493 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:20:46.498 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:20:46.506 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 8ms | Client: ::1
+2025-12-06 03:20:46.511 [INF] HTTP GET /Error/ServerError responded 200 in 13.6158 ms
+2025-12-06 03:20:46.526 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 32ms | Client: ::1
+2025-12-06 03:42:32.717 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:32.722 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:32.729 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 7ms | Client: ::1
+2025-12-06 03:42:32.734 [INF] HTTP GET /Error/ServerError responded 200 in 13.7697 ms
+2025-12-06 03:42:32.746 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 29ms | Client: ::1
+2025-12-06 03:42:33.442 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:33.447 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:33.451 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 4ms | Client: ::1
+2025-12-06 03:42:33.457 [INF] HTTP GET /Error/ServerError responded 200 in 10.3085 ms
+2025-12-06 03:42:33.468 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 26ms | Client: ::1
+2025-12-06 03:42:48.294 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:48.300 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:48.305 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 4ms | Client: ::1
+2025-12-06 03:42:48.309 [INF] HTTP GET /Error/ServerError responded 200 in 9.7337 ms
+2025-12-06 03:42:48.321 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 26ms | Client: ::1
+2025-12-06 03:42:48.907 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:48.912 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:48.918 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 5ms | Client: ::1
+2025-12-06 03:42:48.922 [INF] HTTP GET /Error/ServerError responded 200 in 9.7493 ms
+2025-12-06 03:42:48.946 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 38ms | Client: ::1
+2025-12-06 03:42:49.223 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:49.229 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:49.235 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 5ms | Client: ::1
+2025-12-06 03:42:49.239 [INF] HTTP GET /Error/ServerError responded 200 in 10.1433 ms
+2025-12-06 03:42:49.250 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 26ms | Client: ::1
+2025-12-06 03:42:49.423 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:49.429 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:49.434 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 5ms | Client: ::1
+2025-12-06 03:42:49.438 [INF] HTTP GET /Error/ServerError responded 200 in 9.2816 ms
+2025-12-06 03:42:49.451 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 27ms | Client: ::1
+2025-12-06 03:42:49.635 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:49.639 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:49.646 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 6ms | Client: ::1
+2025-12-06 03:42:49.650 [INF] HTTP GET /Error/ServerError responded 200 in 11.4402 ms
+2025-12-06 03:42:49.666 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 31ms | Client: ::1
+2025-12-06 03:42:49.838 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:49.844 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:49.849 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 4ms | Client: ::1
+2025-12-06 03:42:49.852 [INF] HTTP GET /Error/ServerError responded 200 in 8.5349 ms
+2025-12-06 03:42:49.863 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 25ms | Client: ::1
+2025-12-06 03:42:51.272 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 03:42:51.276 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 03:42:51.281 [INF] Login page visited.
+2025-12-06 03:42:51.294 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 17ms | Client: ::1
+2025-12-06 03:42:51.299 [INF] HTTP GET /Auth/Login responded 200 in 23.0833 ms
+2025-12-06 03:42:51.312 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 40ms | Client: ::1
+2025-12-06 03:42:52.979 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:52.983 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:52.988 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 4ms | Client: ::1
+2025-12-06 03:42:52.994 [INF] HTTP GET /Error/ServerError responded 200 in 11.0245 ms
+2025-12-06 03:42:53.003 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 24ms | Client: ::1
+2025-12-06 03:42:53.201 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:53.205 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:53.211 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 5ms | Client: ::1
+2025-12-06 03:42:53.215 [INF] HTTP GET /Error/ServerError responded 200 in 10.1243 ms
+2025-12-06 03:42:53.223 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 22ms | Client: ::1
+2025-12-06 03:42:53.444 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:53.449 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:53.455 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 5ms | Client: ::1
+2025-12-06 03:42:53.459 [INF] HTTP GET /Error/ServerError responded 200 in 11.0986 ms
+2025-12-06 03:42:53.469 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 24ms | Client: ::1
+2025-12-06 03:42:53.655 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:53.658 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:53.664 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 5ms | Client: ::1
+2025-12-06 03:42:53.668 [INF] HTTP GET /Error/ServerError responded 200 in 9.4659 ms
+2025-12-06 03:42:53.679 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 24ms | Client: ::1
+2025-12-06 03:42:53.872 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:53.877 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:42:53.882 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 4ms | Client: ::1
+2025-12-06 03:42:53.886 [INF] HTTP GET /Error/ServerError responded 200 in 9.6359 ms
+2025-12-06 03:42:53.896 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 24ms | Client: ::1
+2025-12-06 03:43:18.203 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 03:43:18.312 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 03:43:21.349 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:43:21.653 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:43:21.853 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 199ms | Client: ::1
+2025-12-06 03:43:21.862 [INF] HTTP GET /Error/ServerError responded 200 in 497.2119 ms
+2025-12-06 03:43:21.887 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 554ms | Client: ::1
+2025-12-06 03:43:21.957 [INF] >>> REQUEST: GET /Error/~/images/somethingwentwrong.png | Client: ::1
+2025-12-06 03:43:21.974 [INF] >>> REQUEST: GET /Error/~/images/somethingwentwrong.png | Client: ::1
+2025-12-06 03:43:21.978 [INF] <<< RESPONSE: GET /Error/~/images/somethingwentwrong.png | Status: 404 | 4ms | Client: ::1
+2025-12-06 03:43:21.983 [INF] HTTP GET /Error/~/images/somethingwentwrong.png responded 404 in 22.0582 ms
+2025-12-06 03:43:21.992 [INF] <<< RESPONSE: GET /Error/~/images/somethingwentwrong.png | Status: 404 | 35ms | Client: ::1
+2025-12-06 03:44:23.359 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:44:23.373 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:44:23.392 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 18ms | Client: ::1
+2025-12-06 03:44:23.396 [INF] HTTP GET /Error/ServerError responded 200 in 30.0654 ms
+2025-12-06 03:44:23.408 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 48ms | Client: ::1
+2025-12-06 03:44:23.476 [INF] >>> REQUEST: GET /Error/~/images/somethingwentwrong.png | Client: ::1
+2025-12-06 03:44:23.488 [INF] >>> REQUEST: GET /Error/~/images/somethingwentwrong.png | Client: ::1
+2025-12-06 03:44:23.492 [INF] <<< RESPONSE: GET /Error/~/images/somethingwentwrong.png | Status: 404 | 4ms | Client: ::1
+2025-12-06 03:44:23.497 [INF] HTTP GET /Error/~/images/somethingwentwrong.png responded 404 in 14.6605 ms
+2025-12-06 03:44:23.508 [INF] <<< RESPONSE: GET /Error/~/images/somethingwentwrong.png | Status: 404 | 31ms | Client: ::1
+2025-12-06 03:44:25.227 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:44:25.234 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:44:25.269 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 35ms | Client: ::1
+2025-12-06 03:44:25.274 [INF] HTTP GET /Error/ServerError responded 200 in 41.7201 ms
+2025-12-06 03:44:25.331 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 103ms | Client: ::1
+2025-12-06 03:44:25.367 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-06 03:44:25.452 [INF] HTTP GET /images/somethingwentwrong.png responded 200 in 79.6821 ms
+2025-12-06 03:44:25.461 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 200 | 93ms | Client: ::1
+2025-12-06 03:45:29.457 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:29.468 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:29.474 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 6ms | Client: ::1
+2025-12-06 03:45:29.479 [INF] HTTP GET /Error/ServerError responded 200 in 16.8580 ms
+2025-12-06 03:45:29.490 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 32ms | Client: ::1
+2025-12-06 03:45:29.550 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-06 03:45:29.557 [INF] HTTP GET /images/somethingwentwrong.png responded 304 in 2.4978 ms
+2025-12-06 03:45:29.567 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 304 | 17ms | Client: ::1
+2025-12-06 03:45:30.241 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:30.246 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:30.252 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 6ms | Client: ::1
+2025-12-06 03:45:30.256 [INF] HTTP GET /Error/ServerError responded 200 in 10.9865 ms
+2025-12-06 03:45:30.268 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 27ms | Client: ::1
+2025-12-06 03:45:37.343 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:37.349 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:37.355 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 6ms | Client: ::1
+2025-12-06 03:45:37.360 [INF] HTTP GET /Error/ServerError responded 200 in 12.0011 ms
+2025-12-06 03:45:37.372 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 28ms | Client: ::1
+2025-12-06 03:45:37.890 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:37.894 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:37.899 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 4ms | Client: ::1
+2025-12-06 03:45:37.903 [INF] HTTP GET /Error/ServerError responded 200 in 9.2320 ms
+2025-12-06 03:45:37.912 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 22ms | Client: ::1
+2025-12-06 03:45:42.048 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:42.055 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:42.061 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 5ms | Client: ::1
+2025-12-06 03:45:42.065 [INF] HTTP GET /Error/ServerError responded 200 in 10.2094 ms
+2025-12-06 03:45:42.076 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 27ms | Client: ::1
+2025-12-06 03:45:42.633 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:42.637 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:42.644 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 6ms | Client: ::1
+2025-12-06 03:45:42.648 [INF] HTTP GET /Error/ServerError responded 200 in 11.3142 ms
+2025-12-06 03:45:42.660 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 27ms | Client: ::1
+2025-12-06 03:45:42.980 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:42.986 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:42.992 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 5ms | Client: ::1
+2025-12-06 03:45:42.996 [INF] HTTP GET /Error/ServerError responded 200 in 10.0312 ms
+2025-12-06 03:45:43.009 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 29ms | Client: ::1
+2025-12-06 03:45:43.197 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:43.202 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:43.207 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 5ms | Client: ::1
+2025-12-06 03:45:43.212 [INF] HTTP GET /Error/ServerError responded 200 in 9.9442 ms
+2025-12-06 03:45:43.226 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 28ms | Client: ::1
+2025-12-06 03:45:43.400 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:43.404 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:43.410 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 6ms | Client: ::1
+2025-12-06 03:45:43.414 [INF] HTTP GET /Error/ServerError responded 200 in 10.5735 ms
+2025-12-06 03:45:43.427 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 26ms | Client: ::1
+2025-12-06 03:45:43.596 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:43.603 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:43.608 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 5ms | Client: ::1
+2025-12-06 03:45:43.613 [INF] HTTP GET /Error/ServerError responded 200 in 11.4555 ms
+2025-12-06 03:45:43.626 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 29ms | Client: ::1
+2025-12-06 03:45:49.700 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:49.705 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:49.713 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 7ms | Client: ::1
+2025-12-06 03:45:49.719 [INF] HTTP GET /Error/ServerError responded 200 in 14.3206 ms
+2025-12-06 03:45:49.732 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 32ms | Client: ::1
+2025-12-06 03:45:52.938 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:52.942 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:52.947 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 5ms | Client: ::1
+2025-12-06 03:45:52.951 [INF] HTTP GET /Error/ServerError responded 200 in 9.3166 ms
+2025-12-06 03:45:52.959 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 21ms | Client: ::1
+2025-12-06 03:45:53.575 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:53.581 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:53.587 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 5ms | Client: ::1
+2025-12-06 03:45:53.591 [INF] HTTP GET /Error/ServerError responded 200 in 10.4037 ms
+2025-12-06 03:45:53.602 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 26ms | Client: ::1
+2025-12-06 03:45:53.792 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:53.797 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:53.803 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 6ms | Client: ::1
+2025-12-06 03:45:53.808 [INF] HTTP GET /Error/ServerError responded 200 in 11.2838 ms
+2025-12-06 03:45:53.819 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 27ms | Client: ::1
+2025-12-06 03:45:54.031 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:54.037 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:54.043 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 6ms | Client: ::1
+2025-12-06 03:45:54.048 [INF] HTTP GET /Error/ServerError responded 200 in 12.6428 ms
+2025-12-06 03:45:54.060 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 28ms | Client: ::1
+2025-12-06 03:45:54.255 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:54.261 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:54.267 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 6ms | Client: ::1
+2025-12-06 03:45:54.271 [INF] HTTP GET /Error/ServerError responded 200 in 11.4101 ms
+2025-12-06 03:45:54.283 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 28ms | Client: ::1
+2025-12-06 03:45:55.232 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:55.236 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:55.243 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 7ms | Client: ::1
+2025-12-06 03:45:55.248 [INF] HTTP GET /Error/ServerError responded 200 in 12.3354 ms
+2025-12-06 03:45:55.261 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 29ms | Client: ::1
+2025-12-06 03:45:55.519 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:55.524 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:45:55.530 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 5ms | Client: ::1
+2025-12-06 03:45:55.535 [INF] HTTP GET /Error/ServerError responded 200 in 11.1572 ms
+2025-12-06 03:45:55.550 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 31ms | Client: ::1
+2025-12-06 03:46:16.060 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 03:46:16.194 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 03:46:19.450 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:46:19.540 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:46:19.680 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 139ms | Client: ::1
+2025-12-06 03:46:19.689 [INF] HTTP GET /Error/ServerError responded 200 in 222.2313 ms
+2025-12-06 03:46:19.708 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 273ms | Client: ::1
+2025-12-06 03:46:19.745 [INF] >>> REQUEST: GET /images/errorimg.png | Client: ::1
+2025-12-06 03:46:19.847 [INF] HTTP GET /images/errorimg.png responded 200 in 97.6794 ms
+2025-12-06 03:46:19.859 [INF] <<< RESPONSE: GET /images/errorimg.png | Status: 200 | 113ms | Client: ::1
+2025-12-06 03:46:37.477 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:46:37.495 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:46:37.511 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 16ms | Client: ::1
+2025-12-06 03:46:37.516 [INF] HTTP GET /Error/ServerError responded 200 in 34.2384 ms
+2025-12-06 03:46:37.528 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 51ms | Client: ::1
+2025-12-06 03:46:38.457 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:46:38.469 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:46:38.476 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 7ms | Client: ::1
+2025-12-06 03:46:38.481 [INF] HTTP GET /Error/ServerError responded 200 in 18.9323 ms
+2025-12-06 03:46:38.494 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 36ms | Client: ::1
+2025-12-06 03:46:39.212 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:46:39.218 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:46:39.257 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 39ms | Client: ::1
+2025-12-06 03:46:39.263 [INF] HTTP GET /Error/ServerError responded 200 in 45.5744 ms
+2025-12-06 03:46:39.276 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 63ms | Client: ::1
+2025-12-06 03:46:39.332 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-06 03:46:39.341 [INF] HTTP GET /images/somethingwentwrong.png responded 304 in 2.2778 ms
+2025-12-06 03:46:39.350 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 304 | 17ms | Client: ::1
+2025-12-06 03:52:50.194 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:52:50.218 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:52:50.229 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 10ms | Client: ::1
+2025-12-06 03:52:50.235 [INF] HTTP GET /Error/ServerError responded 200 in 27.3951 ms
+2025-12-06 03:52:50.247 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 52ms | Client: ::1
+2025-12-06 03:52:50.356 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-06 03:52:50.363 [INF] HTTP GET /images/somethingwentwrong.png responded 304 in 0.5266 ms
+2025-12-06 03:52:50.376 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 304 | 20ms | Client: ::1
+2025-12-06 03:52:51.038 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:52:51.045 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:52:51.054 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 9ms | Client: ::1
+2025-12-06 03:52:51.060 [INF] HTTP GET /Error/ServerError responded 200 in 16.1519 ms
+2025-12-06 03:52:51.075 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 36ms | Client: ::1
+2025-12-06 03:53:10.688 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 03:53:10.828 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 03:53:15.074 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:53:15.205 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:53:15.455 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 250ms | Client: ::1
+2025-12-06 03:53:15.492 [INF] HTTP GET /Error/ServerError responded 200 in 381.2115 ms
+2025-12-06 03:53:15.563 [INF] >>> REQUEST: GET /Error/images/hero-bg.jpg | Client: ::1
+2025-12-06 03:53:15.570 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 518ms | Client: ::1
+2025-12-06 03:53:15.633 [INF] >>> REQUEST: GET /Error/images/hero-bg.jpg | Client: ::1
+2025-12-06 03:53:15.651 [INF] <<< RESPONSE: GET /Error/images/hero-bg.jpg | Status: 404 | 18ms | Client: ::1
+2025-12-06 03:53:15.658 [INF] HTTP GET /Error/images/hero-bg.jpg responded 404 in 65.1673 ms
+2025-12-06 03:53:15.674 [INF] <<< RESPONSE: GET /Error/images/hero-bg.jpg | Status: 404 | 112ms | Client: ::1
+2025-12-06 03:53:42.626 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:53:42.636 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:53:42.661 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 25ms | Client: ::1
+2025-12-06 03:53:42.666 [INF] HTTP GET /Error/ServerError responded 200 in 35.3137 ms
+2025-12-06 03:53:42.688 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 62ms | Client: ::1
+2025-12-06 03:53:42.711 [INF] >>> REQUEST: GET /Error/images/hero-bg.jpg | Client: ::1
+2025-12-06 03:53:42.717 [INF] >>> REQUEST: GET /Error/images/hero-bg.jpg | Client: ::1
+2025-12-06 03:53:42.729 [INF] <<< RESPONSE: GET /Error/images/hero-bg.jpg | Status: 404 | 12ms | Client: ::1
+2025-12-06 03:53:42.740 [INF] HTTP GET /Error/images/hero-bg.jpg responded 404 in 24.1484 ms
+2025-12-06 03:53:42.750 [INF] <<< RESPONSE: GET /Error/images/hero-bg.jpg | Status: 404 | 39ms | Client: ::1
+2025-12-06 03:53:44.680 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:53:44.685 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:53:44.694 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 8ms | Client: ::1
+2025-12-06 03:53:44.700 [INF] HTTP GET /Error/ServerError responded 200 in 14.9848 ms
+2025-12-06 03:53:44.725 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 44ms | Client: ::1
+2025-12-06 03:53:44.744 [INF] >>> REQUEST: GET /Error/images/hero-bg.jpg | Client: ::1
+2025-12-06 03:53:44.755 [INF] >>> REQUEST: GET /Error/images/hero-bg.jpg | Client: ::1
+2025-12-06 03:53:44.765 [INF] <<< RESPONSE: GET /Error/images/hero-bg.jpg | Status: 404 | 9ms | Client: ::1
+2025-12-06 03:53:44.770 [INF] HTTP GET /Error/images/hero-bg.jpg responded 404 in 18.0846 ms
+2025-12-06 03:53:44.787 [INF] <<< RESPONSE: GET /Error/images/hero-bg.jpg | Status: 404 | 42ms | Client: ::1
+2025-12-06 03:53:44.862 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:53:44.871 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:53:44.885 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 13ms | Client: ::1
+2025-12-06 03:53:44.897 [INF] HTTP GET /Error/ServerError responded 200 in 27.7417 ms
+2025-12-06 03:53:44.948 [INF] >>> REQUEST: GET /Error/images/hero-bg.jpg | Client: ::1
+2025-12-06 03:53:44.950 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 87ms | Client: ::1
+2025-12-06 03:53:44.976 [INF] >>> REQUEST: GET /Error/images/hero-bg.jpg | Client: ::1
+2025-12-06 03:53:44.984 [INF] <<< RESPONSE: GET /Error/images/hero-bg.jpg | Status: 404 | 8ms | Client: ::1
+2025-12-06 03:53:44.989 [INF] HTTP GET /Error/images/hero-bg.jpg responded 404 in 13.8367 ms
+2025-12-06 03:53:44.999 [INF] <<< RESPONSE: GET /Error/images/hero-bg.jpg | Status: 404 | 50ms | Client: ::1
+2025-12-06 03:53:45.065 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:53:45.074 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:53:45.081 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 6ms | Client: ::1
+2025-12-06 03:53:45.098 [INF] HTTP GET /Error/ServerError responded 200 in 23.6496 ms
+2025-12-06 03:53:45.117 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 51ms | Client: ::1
+2025-12-06 03:53:45.156 [INF] >>> REQUEST: GET /Error/images/hero-bg.jpg | Client: ::1
+2025-12-06 03:53:45.168 [INF] >>> REQUEST: GET /Error/images/hero-bg.jpg | Client: ::1
+2025-12-06 03:53:45.176 [INF] <<< RESPONSE: GET /Error/images/hero-bg.jpg | Status: 404 | 8ms | Client: ::1
+2025-12-06 03:53:45.180 [INF] HTTP GET /Error/images/hero-bg.jpg responded 404 in 13.4808 ms
+2025-12-06 03:53:45.195 [INF] <<< RESPONSE: GET /Error/images/hero-bg.jpg | Status: 404 | 38ms | Client: ::1
+2025-12-06 03:54:33.910 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 03:54:34.037 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 03:54:37.536 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:54:37.647 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:54:37.824 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 177ms | Client: ::1
+2025-12-06 03:54:37.835 [INF] HTTP GET /Error/ServerError responded 200 in 279.4406 ms
+2025-12-06 03:54:37.887 [INF] >>> REQUEST: GET /Error/images/error.jpg | Client: ::1
+2025-12-06 03:54:37.899 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 383ms | Client: ::1
+2025-12-06 03:54:37.913 [INF] >>> REQUEST: GET /Error/images/error.jpg | Client: ::1
+2025-12-06 03:54:37.933 [INF] <<< RESPONSE: GET /Error/images/error.jpg | Status: 404 | 19ms | Client: ::1
+2025-12-06 03:54:37.937 [INF] HTTP GET /Error/images/error.jpg responded 404 in 38.1960 ms
+2025-12-06 03:54:37.948 [INF] <<< RESPONSE: GET /Error/images/error.jpg | Status: 404 | 61ms | Client: ::1
+2025-12-06 03:54:40.229 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:54:40.252 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:54:40.281 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 29ms | Client: ::1
+2025-12-06 03:54:40.289 [INF] HTTP GET /Error/ServerError responded 200 in 50.0966 ms
+2025-12-06 03:54:40.315 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 85ms | Client: ::1
+2025-12-06 03:54:40.359 [INF] >>> REQUEST: GET /Error/images/error.jpg | Client: ::1
+2025-12-06 03:54:40.380 [INF] >>> REQUEST: GET /Error/images/error.jpg | Client: ::1
+2025-12-06 03:54:40.398 [INF] <<< RESPONSE: GET /Error/images/error.jpg | Status: 404 | 18ms | Client: ::1
+2025-12-06 03:54:40.416 [INF] HTTP GET /Error/images/error.jpg responded 404 in 37.4806 ms
+2025-12-06 03:54:40.436 [INF] <<< RESPONSE: GET /Error/images/error.jpg | Status: 404 | 77ms | Client: ::1
+2025-12-06 03:55:03.269 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 03:55:03.396 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 03:55:08.662 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:55:08.886 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:55:09.225 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 339ms | Client: ::1
+2025-12-06 03:55:09.239 [INF] HTTP GET /Error/ServerError responded 200 in 545.6623 ms
+2025-12-06 03:55:09.262 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 636ms | Client: ::1
+2025-12-06 03:55:09.282 [INF] >>> REQUEST: GET /images/error.jpg | Client: ::1
+2025-12-06 03:55:09.355 [INF] HTTP GET /images/error.jpg responded 200 in 58.9792 ms
+2025-12-06 03:55:09.365 [INF] <<< RESPONSE: GET /images/error.jpg | Status: 200 | 82ms | Client: ::1
+2025-12-06 03:56:07.328 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 03:56:07.352 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 03:56:07.434 [INF] Login page visited.
+2025-12-06 03:56:07.895 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 543ms | Client: ::1
+2025-12-06 03:56:07.900 [INF] HTTP GET /Auth/Login responded 200 in 563.0920 ms
+2025-12-06 03:56:07.912 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 583ms | Client: ::1
+2025-12-06 03:56:09.989 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 03:56:10.015 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 03:56:10.071 [INF] Login page visited.
+2025-12-06 03:56:10.136 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 121ms | Client: ::1
+2025-12-06 03:56:10.150 [INF] HTTP GET /Auth/Login responded 200 in 151.8396 ms
+2025-12-06 03:56:10.171 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 182ms | Client: ::1
+2025-12-06 03:56:26.843 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:56:26.856 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:56:26.868 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 11ms | Client: ::1
+2025-12-06 03:56:26.879 [INF] HTTP GET /Error/ServerError responded 200 in 27.0621 ms
+2025-12-06 03:56:26.903 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 60ms | Client: ::1
+2025-12-06 03:56:26.942 [INF] >>> REQUEST: GET /images/error.jpg | Client: ::1
+2025-12-06 03:56:26.956 [INF] HTTP GET /images/error.jpg responded 304 in 4.4225 ms
+2025-12-06 03:56:26.980 [INF] <<< RESPONSE: GET /images/error.jpg | Status: 304 | 37ms | Client: ::1
+2025-12-06 03:56:27.828 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:56:27.834 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:56:27.846 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 11ms | Client: ::1
+2025-12-06 03:56:27.855 [INF] HTTP GET /Error/ServerError responded 200 in 18.1306 ms
+2025-12-06 03:56:27.933 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 104ms | Client: ::1
+2025-12-06 03:58:34.335 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 03:58:34.464 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 03:58:40.058 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:58:40.183 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:58:40.459 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 276ms | Client: ::1
+2025-12-06 03:58:40.478 [INF] HTTP GET /Error/ServerError responded 200 in 397.9387 ms
+2025-12-06 03:58:40.536 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 497ms | Client: ::1
+2025-12-06 03:58:40.556 [INF] >>> REQUEST: GET /images/error.jpg | Client: ::1
+2025-12-06 03:58:40.607 [INF] HTTP GET /images/error.jpg responded 304 in 36.9401 ms
+2025-12-06 03:58:40.702 [INF] <<< RESPONSE: GET /images/error.jpg | Status: 304 | 146ms | Client: ::1
+2025-12-06 03:59:09.560 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-06 03:59:09.577 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-06 03:59:09.581 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 4ms | Client: ::1
+2025-12-06 03:59:09.585 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 21.0593 ms
+2025-12-06 03:59:09.595 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 34ms | Client: ::1
+2025-12-06 03:59:34.155 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:59:34.170 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:59:34.187 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 16ms | Client: ::1
+2025-12-06 03:59:34.192 [INF] HTTP GET /Error/ServerError responded 200 in 31.7745 ms
+2025-12-06 03:59:34.204 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 48ms | Client: ::1
+2025-12-06 03:59:34.232 [INF] >>> REQUEST: GET /images/error.jpg | Client: ::1
+2025-12-06 03:59:34.239 [INF] HTTP GET /images/error.jpg responded 304 in 0.9009 ms
+2025-12-06 03:59:34.249 [INF] <<< RESPONSE: GET /images/error.jpg | Status: 304 | 16ms | Client: ::1
+2025-12-06 03:59:35.067 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:59:35.072 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 03:59:35.115 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 42ms | Client: ::1
+2025-12-06 03:59:35.120 [INF] HTTP GET /Error/ServerError responded 200 in 48.0233 ms
+2025-12-06 03:59:35.131 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 63ms | Client: ::1
+2025-12-06 04:06:38.290 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:06:38.332 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:06:39.748 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:06:39.789 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:06:39.850 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 61ms | Client: ::1
+2025-12-06 04:06:39.855 [INF] HTTP GET /Error/ServerError responded 200 in 98.2894 ms
+2025-12-06 04:06:39.865 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 123ms | Client: ::1
+2025-12-06 04:06:39.875 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-06 04:06:39.915 [INF] HTTP GET /images/somethingwentwrong.png responded 200 in 37.3740 ms
+2025-12-06 04:06:39.920 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 200 | 44ms | Client: ::1
+2025-12-06 04:07:12.556 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:07:12.564 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:07:12.599 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 35ms | Client: ::1
+2025-12-06 04:07:12.601 [INF] HTTP GET /Error/ServerError responded 200 in 41.8129 ms
+2025-12-06 04:07:12.606 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 49ms | Client: ::1
+2025-12-06 04:07:12.629 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-06 04:07:12.635 [INF] HTTP GET /images/somethingwentwrong.png responded 304 in 0.5594 ms
+2025-12-06 04:07:12.639 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 304 | 10ms | Client: ::1
+2025-12-06 04:07:25.643 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:07:25.652 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:07:25.657 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 4ms | Client: ::1
+2025-12-06 04:07:25.659 [INF] HTTP GET /Error/ServerError responded 200 in 13.4559 ms
+2025-12-06 04:07:25.665 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 21ms | Client: ::1
+2025-12-06 04:07:25.679 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-06 04:07:25.683 [INF] HTTP GET /images/somethingwentwrong.png responded 304 in 0.6128 ms
+2025-12-06 04:07:25.688 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 304 | 9ms | Client: ::1
+2025-12-06 04:07:26.418 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:07:26.423 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:07:26.427 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 4ms | Client: ::1
+2025-12-06 04:07:26.430 [INF] HTTP GET /Error/ServerError responded 200 in 8.4084 ms
+2025-12-06 04:07:26.437 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 19ms | Client: ::1
+2025-12-06 04:07:31.174 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:07:31.179 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:07:31.186 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 7ms | Client: ::1
+2025-12-06 04:07:31.189 [INF] HTTP GET /Error/ServerError responded 200 in 11.1360 ms
+2025-12-06 04:07:31.197 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 23ms | Client: ::1
+2025-12-06 04:07:31.716 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:07:31.719 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:07:31.722 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 3ms | Client: ::1
+2025-12-06 04:07:31.724 [INF] HTTP GET /Error/ServerError responded 200 in 5.8837 ms
+2025-12-06 04:07:31.731 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 15ms | Client: ::1
+2025-12-06 04:07:32.012 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:07:32.015 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:07:32.019 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 4ms | Client: ::1
+2025-12-06 04:07:32.021 [INF] HTTP GET /Error/ServerError responded 200 in 6.8738 ms
+2025-12-06 04:07:32.036 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 23ms | Client: ::1
+2025-12-06 04:07:32.199 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:07:32.204 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:07:32.210 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 5ms | Client: ::1
+2025-12-06 04:07:32.215 [INF] HTTP GET /Error/ServerError responded 200 in 11.1421 ms
+2025-12-06 04:07:32.226 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 26ms | Client: ::1
+2025-12-06 04:07:38.342 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:07:38.386 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:07:39.889 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:07:39.928 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:07:39.997 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 68ms | Client: ::1
+2025-12-06 04:07:40.002 [INF] HTTP GET /Error/ServerError responded 200 in 104.9401 ms
+2025-12-06 04:07:40.013 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 133ms | Client: ::1
+2025-12-06 04:07:40.022 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-06 04:07:40.027 [INF] HTTP GET /images/somethingwentwrong.png responded 304 in 3.7343 ms
+2025-12-06 04:07:40.033 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 304 | 11ms | Client: ::1
+2025-12-06 04:08:12.768 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:08:12.811 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:08:14.213 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:08:14.252 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:08:14.315 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 63ms | Client: ::1
+2025-12-06 04:08:14.319 [INF] HTTP GET /Error/ServerError responded 200 in 98.4995 ms
+2025-12-06 04:08:14.331 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 124ms | Client: ::1
+2025-12-06 04:08:14.339 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-06 04:08:14.345 [INF] HTTP GET /images/somethingwentwrong.png responded 304 in 3.2067 ms
+2025-12-06 04:08:14.353 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 304 | 13ms | Client: ::1
+2025-12-06 04:08:19.185 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:08:19.228 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:08:20.699 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:08:20.742 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:08:20.802 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 60ms | Client: ::1
+2025-12-06 04:08:20.808 [INF] HTTP GET /Error/ServerError responded 200 in 98.9040 ms
+2025-12-06 04:08:20.821 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 127ms | Client: ::1
+2025-12-06 04:08:52.133 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:08:52.180 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:08:53.629 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:08:53.667 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:08:53.727 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 60ms | Client: ::1
+2025-12-06 04:08:53.733 [INF] HTTP GET /Error/ServerError responded 200 in 95.3086 ms
+2025-12-06 04:08:53.743 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 120ms | Client: ::1
+2025-12-06 04:08:53.749 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-06 04:08:53.754 [INF] HTTP GET /images/somethingwentwrong.png responded 304 in 3.4014 ms
+2025-12-06 04:08:53.760 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 304 | 11ms | Client: ::1
+2025-12-06 04:09:06.653 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:09:06.662 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:09:06.671 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 9ms | Client: ::1
+2025-12-06 04:09:06.674 [INF] HTTP GET /Error/ServerError responded 200 in 18.4590 ms
+2025-12-06 04:09:06.679 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 25ms | Client: ::1
+2025-12-06 04:09:07.298 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:09:07.304 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:09:07.308 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 3ms | Client: ::1
+2025-12-06 04:09:07.311 [INF] HTTP GET /Error/ServerError responded 200 in 9.8149 ms
+2025-12-06 04:09:07.318 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 20ms | Client: ::1
+2025-12-06 04:09:07.910 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:09:07.912 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:09:07.916 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 3ms | Client: ::1
+2025-12-06 04:09:07.917 [INF] HTTP GET /Error/ServerError responded 200 in 5.5487 ms
+2025-12-06 04:09:07.922 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 12ms | Client: ::1
+2025-12-06 04:09:14.195 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:09:14.237 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:09:15.664 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:09:15.709 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:09:15.780 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 71ms | Client: ::1
+2025-12-06 04:09:15.785 [INF] HTTP GET /Error/ServerError responded 200 in 113.3742 ms
+2025-12-06 04:09:15.804 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 147ms | Client: ::1
+2025-12-06 04:09:15.815 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-06 04:09:15.820 [INF] HTTP GET /images/somethingwentwrong.png responded 304 in 2.3778 ms
+2025-12-06 04:09:15.830 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 304 | 14ms | Client: ::1
+2025-12-06 04:18:15.640 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:18:15.682 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:18:17.125 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:18:17.164 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:18:17.223 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 58ms | Client: ::1
+2025-12-06 04:18:17.228 [INF] HTTP GET /Error/ServerError responded 200 in 94.3507 ms
+2025-12-06 04:18:17.238 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 119ms | Client: ::1
+2025-12-06 04:18:17.249 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-06 04:18:17.259 [INF] HTTP GET /images/somethingwentwrong.png responded 304 in 3.8101 ms
+2025-12-06 04:18:17.268 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 304 | 19ms | Client: ::1
+2025-12-06 04:19:49.373 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:19:49.381 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:19:49.416 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 35ms | Client: ::1
+2025-12-06 04:19:49.419 [INF] HTTP GET /Error/ServerError responded 200 in 43.0965 ms
+2025-12-06 04:19:49.425 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 52ms | Client: ::1
+2025-12-06 04:19:49.446 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-06 04:19:49.448 [INF] HTTP GET /images/somethingwentwrong.png responded 304 in 0.4953 ms
+2025-12-06 04:19:49.459 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 304 | 13ms | Client: ::1
+2025-12-06 04:20:29.741 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:20:29.749 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:20:29.754 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 5ms | Client: ::1
+2025-12-06 04:20:29.758 [INF] HTTP GET /Error/ServerError responded 200 in 13.8284 ms
+2025-12-06 04:20:29.762 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 21ms | Client: ::1
+2025-12-06 04:20:30.412 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:20:30.415 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:20:30.418 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 3ms | Client: ::1
+2025-12-06 04:20:30.422 [INF] HTTP GET /Error/ServerError responded 200 in 6.5670 ms
+2025-12-06 04:20:30.427 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 14ms | Client: ::1
+2025-12-06 04:20:36.736 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:20:36.779 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:20:38.325 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:20:38.368 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:20:38.431 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 62ms | Client: ::1
+2025-12-06 04:20:38.436 [INF] HTTP GET /Error/ServerError responded 200 in 101.0987 ms
+2025-12-06 04:20:38.446 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 126ms | Client: ::1
+2025-12-06 04:23:42.485 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:23:42.494 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:23:42.539 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-06 04:23:42.545 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-06 04:23:42.555 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-06 04:23:42.561 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-06 04:23:42.607 [INF] HTTP GET /css/site.css responded 200 in 57.5805 ms
+2025-12-06 04:23:42.607 [INF] HTTP GET /css/site.css responded 200 in 62.0909 ms
+2025-12-06 04:23:42.611 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 116ms | Client: ::1
+2025-12-06 04:23:42.621 [INF] HTTP GET /css/site.css responded 200 in 55.1679 ms
+2025-12-06 04:23:42.621 [INF] HTTP GET /css/site.css responded 200 in 61.5493 ms
+2025-12-06 04:23:42.623 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 77ms | Client: ::1
+2025-12-06 04:23:42.639 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 99ms | Client: ::1
+2025-12-06 04:23:42.642 [INF] HTTP GET /Error/ServerError responded 200 in 151.8871 ms
+2025-12-06 04:23:42.652 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 90ms | Client: ::1
+2025-12-06 04:23:42.656 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-06 04:23:42.656 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 101ms | Client: ::1
+2025-12-06 04:23:42.669 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-06 04:23:42.670 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 184ms | Client: ::1
+2025-12-06 04:23:42.679 [INF] HTTP GET /css/site.css responded 200 in 2.5196 ms
+2025-12-06 04:23:42.687 [INF] HTTP GET /images/somethingwentwrong.png responded 304 in 3.1644 ms
+2025-12-06 04:23:42.697 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 41ms | Client: ::1
+2025-12-06 04:23:42.705 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 304 | 35ms | Client: ::1
+2025-12-06 04:24:17.687 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:24:17.702 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:24:17.710 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 8ms | Client: ::1
+2025-12-06 04:24:17.714 [INF] HTTP GET /Error/ServerError responded 200 in 22.1429 ms
+2025-12-06 04:24:17.726 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 38ms | Client: ::1
+2025-12-06 04:24:17.744 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-06 04:24:17.750 [INF] HTTP GET /css/site.css responded 304 in 2.0131 ms
+2025-12-06 04:24:17.761 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 16ms | Client: ::1
+2025-12-06 04:24:18.549 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:24:18.555 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:24:18.562 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 6ms | Client: ::1
+2025-12-06 04:24:18.566 [INF] HTTP GET /Error/ServerError responded 200 in 11.7799 ms
+2025-12-06 04:24:18.578 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 28ms | Client: ::1
+2025-12-06 04:24:28.647 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:24:28.744 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:24:31.736 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:24:31.822 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:24:32.024 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 202ms | Client: ::1
+2025-12-06 04:24:32.033 [INF] HTTP GET /Error/ServerError responded 200 in 281.3960 ms
+2025-12-06 04:24:32.050 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 329ms | Client: ::1
+2025-12-06 04:24:32.062 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-06 04:24:32.072 [INF] HTTP GET /css/site.css responded 304 in 6.3834 ms
+2025-12-06 04:24:32.080 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 17ms | Client: ::1
+2025-12-06 04:24:51.624 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:24:51.633 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:24:51.687 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 54ms | Client: ::1
+2025-12-06 04:24:51.692 [INF] HTTP GET /Error/ServerError responded 200 in 62.7584 ms
+2025-12-06 04:24:51.701 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 77ms | Client: ::1
+2025-12-06 04:24:51.745 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-06 04:24:51.751 [INF] HTTP GET /css/site.css responded 304 in 0.7801 ms
+2025-12-06 04:24:51.761 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 16ms | Client: ::1
+2025-12-06 04:25:46.659 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:25:46.780 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:25:50.206 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:25:50.327 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:25:50.617 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 289ms | Client: ::1
+2025-12-06 04:25:50.626 [INF] HTTP GET /Error/ServerError responded 200 in 401.7582 ms
+2025-12-06 04:25:50.645 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 461ms | Client: ::1
+2025-12-06 04:25:50.655 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-06 04:25:50.660 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-06 04:25:50.666 [INF] HTTP GET /css/site.css responded 304 in 5.0195 ms
+2025-12-06 04:25:50.666 [INF] HTTP GET /images/somethingwentwrong.png responded 304 in 2.8283 ms
+2025-12-06 04:25:50.675 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 20ms | Client: ::1
+2025-12-06 04:25:50.683 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 304 | 22ms | Client: ::1
+2025-12-06 04:26:36.224 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:26:36.316 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:26:39.215 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:26:39.300 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:26:39.472 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 172ms | Client: ::1
+2025-12-06 04:26:39.482 [INF] HTTP GET /Error/ServerError responded 200 in 250.9910 ms
+2025-12-06 04:26:39.504 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 304ms | Client: ::1
+2025-12-06 04:26:39.511 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-06 04:26:39.522 [INF] HTTP GET /css/site.css responded 304 in 5.6778 ms
+2025-12-06 04:26:39.530 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 19ms | Client: ::1
+2025-12-06 04:28:47.512 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:28:47.625 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:28:50.295 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:28:50.382 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:28:50.547 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 165ms | Client: ::1
+2025-12-06 04:28:50.557 [INF] HTTP GET /Error/ServerError responded 200 in 246.4908 ms
+2025-12-06 04:28:50.580 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 299ms | Client: ::1
+2025-12-06 04:28:50.593 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-06 04:28:50.600 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-06 04:28:50.607 [INF] HTTP GET /css/site.css responded 304 in 8.7763 ms
+2025-12-06 04:28:50.614 [INF] HTTP GET /images/somethingwentwrong.png responded 304 in 1.2137 ms
+2025-12-06 04:28:50.621 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 28ms | Client: ::1
+2025-12-06 04:28:50.630 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 304 | 30ms | Client: ::1
+2025-12-06 04:30:37.425 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:30:37.553 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:30:40.178 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:30:40.265 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:30:40.433 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 168ms | Client: ::1
+2025-12-06 04:30:40.442 [INF] HTTP GET /Error/ServerError responded 200 in 248.6306 ms
+2025-12-06 04:30:40.459 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 296ms | Client: ::1
+2025-12-06 04:30:40.471 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-06 04:30:40.479 [INF] HTTP GET /css/site.css responded 304 in 4.9384 ms
+2025-12-06 04:30:40.489 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 18ms | Client: ::1
+2025-12-06 04:34:43.247 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:34:43.401 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:34:46.551 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:34:46.649 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:34:46.842 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 192ms | Client: ::1
+2025-12-06 04:34:46.853 [INF] HTTP GET /Error/ServerError responded 200 in 284.7823 ms
+2025-12-06 04:34:46.877 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 200 | 342ms | Client: ::1
+2025-12-06 04:34:46.889 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-06 04:34:46.897 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-06 04:34:46.903 [INF] HTTP GET /images/somethingwentwrong.png responded 304 in 1.4352 ms
+2025-12-06 04:34:46.903 [INF] HTTP GET /css/site.css responded 304 in 7.5019 ms
+2025-12-06 04:34:46.913 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 304 | 16ms | Client: ::1
+2025-12-06 04:34:46.922 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 32ms | Client: ::1
+2025-12-06 04:34:48.158 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 04:34:48.172 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 04:34:48.209 [INF] Login page visited.
+2025-12-06 04:34:48.410 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 237ms | Client: ::1
+2025-12-06 04:34:48.417 [INF] HTTP GET /Auth/Login responded 200 in 253.5071 ms
+2025-12-06 04:34:48.423 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 264ms | Client: ::1
+2025-12-06 04:51:21.323 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:51:21.331 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:51:21.361 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 29ms | Client: ::1
+2025-12-06 04:51:21.366 [ERR] HTTP GET /Error/ServerError responded 500 in 38.5521 ms
+2025-12-06 04:51:21.376 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 53ms | Client: ::1
+2025-12-06 04:51:21.405 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-06 04:51:21.411 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-06 04:51:21.414 [INF] HTTP GET /css/site.css responded 304 in 0.5476 ms
+2025-12-06 04:51:21.419 [INF] HTTP GET /images/somethingwentwrong.png responded 304 in 0.6675 ms
+2025-12-06 04:51:21.430 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 25ms | Client: ::1
+2025-12-06 04:51:21.443 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 304 | 31ms | Client: ::1
+2025-12-06 04:51:52.011 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:51:52.022 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:51:52.030 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 8ms | Client: ::1
+2025-12-06 04:51:52.035 [ERR] HTTP GET /Error/ServerError responded 500 in 18.3857 ms
+2025-12-06 04:51:52.045 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 33ms | Client: ::1
+2025-12-06 04:51:52.826 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:51:52.831 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:51:52.838 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 6ms | Client: ::1
+2025-12-06 04:51:52.842 [ERR] HTTP GET /Error/ServerError responded 500 in 11.4057 ms
+2025-12-06 04:51:52.854 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 28ms | Client: ::1
+2025-12-06 04:51:53.643 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:51:53.648 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:51:53.655 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 6ms | Client: ::1
+2025-12-06 04:51:53.661 [ERR] HTTP GET /Error/ServerError responded 500 in 13.5924 ms
+2025-12-06 04:51:53.676 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 33ms | Client: ::1
+2025-12-06 04:51:53.938 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:51:53.942 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:51:53.949 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 6ms | Client: ::1
+2025-12-06 04:51:53.953 [ERR] HTTP GET /Error/ServerError responded 500 in 10.8422 ms
+2025-12-06 04:51:53.974 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 35ms | Client: ::1
+2025-12-06 04:51:54.116 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:51:54.121 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:51:54.127 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 5ms | Client: ::1
+2025-12-06 04:51:54.131 [ERR] HTTP GET /Error/ServerError responded 500 in 11.0128 ms
+2025-12-06 04:51:54.143 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 26ms | Client: ::1
+2025-12-06 04:51:54.296 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:51:54.301 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:51:54.308 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 6ms | Client: ::1
+2025-12-06 04:51:54.314 [ERR] HTTP GET /Error/ServerError responded 500 in 13.9544 ms
+2025-12-06 04:51:54.329 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 32ms | Client: ::1
+2025-12-06 04:51:54.446 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:51:54.452 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:51:54.459 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 6ms | Client: ::1
+2025-12-06 04:51:54.464 [ERR] HTTP GET /Error/ServerError responded 500 in 13.1179 ms
+2025-12-06 04:51:54.478 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 31ms | Client: ::1
+2025-12-06 04:51:54.616 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:51:54.622 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:51:54.628 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 6ms | Client: ::1
+2025-12-06 04:51:54.632 [ERR] HTTP GET /Error/ServerError responded 500 in 11.6604 ms
+2025-12-06 04:51:54.647 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 30ms | Client: ::1
+2025-12-06 04:52:30.685 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:52:30.779 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:52:34.450 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:52:34.694 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:52:35.201 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 507ms | Client: ::1
+2025-12-06 04:52:35.217 [ERR] HTTP GET /Error/ServerError responded 500 in 729.8615 ms
+2025-12-06 04:52:35.266 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 861ms | Client: ::1
+2025-12-06 04:54:44.321 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:54:44.441 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:54:48.216 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:54:48.415 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:54:48.875 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 460ms | Client: ::1
+2025-12-06 04:54:48.892 [ERR] HTTP GET /Error/ServerError responded 500 in 649.0648 ms
+2025-12-06 04:54:48.941 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 756ms | Client: ::1
+2025-12-06 04:54:48.943 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-06 04:54:48.974 [INF] HTTP GET /css/site.css responded 304 in 16.4390 ms
+2025-12-06 04:54:48.994 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 51ms | Client: ::1
+2025-12-06 04:55:55.111 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:55:55.140 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:55:55.172 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 31ms | Client: ::1
+2025-12-06 04:55:55.182 [ERR] HTTP GET /Error/ServerError responded 500 in 60.3064 ms
+2025-12-06 04:55:55.202 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 90ms | Client: ::1
+2025-12-06 04:55:55.252 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-06 04:55:55.267 [INF] HTTP GET /images/somethingwentwrong.png responded 304 in 1.6913 ms
+2025-12-06 04:55:55.286 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 304 | 33ms | Client: ::1
+2025-12-06 04:55:56.790 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:55:56.809 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:55:56.824 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 14ms | Client: ::1
+2025-12-06 04:55:56.832 [ERR] HTTP GET /Error/ServerError responded 500 in 33.5521 ms
+2025-12-06 04:55:56.853 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 62ms | Client: ::1
+2025-12-06 04:55:57.655 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:55:57.661 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:55:57.667 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 6ms | Client: ::1
+2025-12-06 04:55:57.672 [ERR] HTTP GET /Error/ServerError responded 500 in 11.5752 ms
+2025-12-06 04:55:57.692 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 36ms | Client: ::1
+2025-12-06 04:56:24.442 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:56:24.594 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:56:27.477 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:56:27.566 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:56:27.842 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 503 | 275ms | Client: ::1
+2025-12-06 04:56:27.851 [ERR] HTTP GET /Error/ServerError responded 503 in 357.0194 ms
+2025-12-06 04:56:27.868 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 503 | 405ms | Client: ::1
+2025-12-06 04:56:30.978 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:56:30.992 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:56:31.009 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 503 | 17ms | Client: ::1
+2025-12-06 04:56:31.015 [ERR] HTTP GET /Error/ServerError responded 503 in 31.4257 ms
+2025-12-06 04:56:31.026 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 503 | 47ms | Client: ::1
+2025-12-06 04:56:31.682 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:56:31.691 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:56:31.697 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 503 | 6ms | Client: ::1
+2025-12-06 04:56:31.702 [ERR] HTTP GET /Error/ServerError responded 503 in 15.0472 ms
+2025-12-06 04:56:31.712 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 503 | 30ms | Client: ::1
+2025-12-06 04:57:45.551 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:57:45.696 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 04:57:49.386 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 04:57:49.470 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 04:57:50.039 [INF] <<< RESPONSE: GET / | Status: 200 | 568ms | Client: ::1
+2025-12-06 04:57:50.053 [INF] HTTP GET / responded 200 in 649.8841 ms
+2025-12-06 04:57:50.074 [INF] <<< RESPONSE: GET / | Status: 200 | 704ms | Client: ::1
+2025-12-06 04:57:53.976 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:57:53.990 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:57:54.208 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 218ms | Client: ::1
+2025-12-06 04:57:54.213 [ERR] HTTP GET /Error/ServerError responded 500 in 232.0754 ms
+2025-12-06 04:57:54.224 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 248ms | Client: ::1
+2025-12-06 04:58:04.750 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:58:04.762 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 04:58:04.811 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 48ms | Client: ::1
+2025-12-06 04:58:04.816 [ERR] HTTP GET /Error/ServerError responded 500 in 61.7873 ms
+2025-12-06 04:58:04.827 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 76ms | Client: ::1
+2025-12-06 04:58:04.845 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-06 04:58:04.861 [INF] HTTP GET /css/site.css responded 304 in 9.8908 ms
+2025-12-06 04:58:04.869 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 24ms | Client: ::1
+2025-12-06 05:07:26.396 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 05:07:26.559 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-06 05:07:29.850 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 05:07:29.940 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 05:07:30.232 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 292ms | Client: ::1
+2025-12-06 05:07:30.241 [ERR] HTTP GET /Error/ServerError responded 500 in 376.0449 ms
+2025-12-06 05:07:30.264 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 429ms | Client: ::1
+2025-12-06 05:07:30.289 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-06 05:07:30.291 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-06 05:07:30.299 [INF] HTTP GET /css/site.css responded 304 in 5.9329 ms
+2025-12-06 05:07:30.299 [INF] HTTP GET /images/somethingwentwrong.png responded 304 in 2.0358 ms
+2025-12-06 05:07:30.309 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 19ms | Client: ::1
+2025-12-06 05:07:30.317 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 304 | 26ms | Client: ::1
+2025-12-06 05:07:47.644 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-06 05:07:47.655 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-06 05:07:48.097 [WRN] Invalid Login Attempt. Wrong Password. email: herren.gmi@gmail.com
+2025-12-06 05:07:48.361 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 706ms | Client: ::1
+2025-12-06 05:07:48.376 [INF] HTTP POST /Auth/Login responded 200 in 727.5657 ms
+2025-12-06 05:07:48.401 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 757ms | Client: ::1
+2025-12-06 05:07:53.794 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-06 05:07:53.810 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-06 05:07:54.404 [INF] User Login Successful email: herren.gmi@gmail.com
+2025-12-06 05:07:54.411 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 601ms | Client: ::1
+2025-12-06 05:07:54.416 [INF] HTTP POST /Auth/Login responded 302 in 617.9278 ms
+2025-12-06 05:07:54.427 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 632ms | Client: ::1
+2025-12-06 05:07:54.442 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 05:07:54.454 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 05:07:54.690 [INF] <<< RESPONSE: GET / | Status: 200 | 235ms | Client: ::1
+2025-12-06 05:07:54.696 [INF] HTTP GET / responded 200 in 248.8488 ms
+2025-12-06 05:07:54.708 [INF] <<< RESPONSE: GET / | Status: 200 | 266ms | Client: ::1
+2025-12-06 05:08:06.140 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-06 05:08:06.153 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-06 05:08:06.186 [INF] User Logout succesfull. email: 
+2025-12-06 05:08:06.203 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 50ms | Client: ::1
+2025-12-06 05:08:06.210 [INF] HTTP POST /Auth/Logout responded 302 in 63.2230 ms
+2025-12-06 05:08:06.226 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 85ms | Client: ::1
+2025-12-06 05:08:06.248 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 05:08:06.255 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 05:08:06.279 [INF] Login page visited.
+2025-12-06 05:08:06.303 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 47ms | Client: ::1
+2025-12-06 05:08:06.310 [INF] HTTP GET /Auth/Login responded 200 in 55.4257 ms
+2025-12-06 05:08:06.328 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 80ms | Client: ::1
+2025-12-06 05:08:10.143 [INF] >>> REQUEST: GET /Auth/ForgotPassword | Client: ::1
+2025-12-06 05:08:10.148 [INF] >>> REQUEST: GET /Auth/ForgotPassword | Client: ::1
+2025-12-06 05:08:10.173 [INF] <<< RESPONSE: GET /Auth/ForgotPassword | Status: 200 | 24ms | Client: ::1
+2025-12-06 05:08:10.178 [INF] HTTP GET /Auth/ForgotPassword responded 200 in 29.5104 ms
+2025-12-06 05:08:10.187 [INF] <<< RESPONSE: GET /Auth/ForgotPassword | Status: 200 | 43ms | Client: ::1
+2025-12-06 05:08:10.190 [INF] >>> REQUEST: GET /Auth/ForgotPassword | Client: ::1
+2025-12-06 05:08:10.195 [INF] >>> REQUEST: GET /Auth/ForgotPassword | Client: ::1
+2025-12-06 05:08:10.204 [INF] <<< RESPONSE: GET /Auth/ForgotPassword | Status: 200 | 9ms | Client: ::1
+2025-12-06 05:08:10.209 [INF] HTTP GET /Auth/ForgotPassword responded 200 in 14.2370 ms
+2025-12-06 05:08:10.220 [INF] <<< RESPONSE: GET /Auth/ForgotPassword | Status: 200 | 30ms | Client: ::1
+2025-12-06 05:08:16.759 [INF] >>> REQUEST: POST /Auth/ForgotPassword | Client: ::1
+2025-12-06 05:08:16.765 [INF] >>> REQUEST: POST /Auth/ForgotPassword | Client: ::1
+2025-12-06 05:08:16.786 [INF] ForgotPassword request started for email: herren.gmi@gmail.com
+2025-12-06 05:08:16.803 [INF] Generating reset token for email: herren.gmi@gmail.com
+2025-12-06 05:08:16.812 [INF] Reset link generated for herren.gmi@gmail.com
+2025-12-06 05:08:16.864 [ERR] Failed to send password reset email to: herren.gmi@gmail.com
+System.Net.Mail.SmtpException: Failure sending mail.
+ ---> System.Net.Sockets.SocketException (11001): No such host is known.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Threading.Tasks.ValueTask.ValueTaskSourceAsTask.<>c.<.cctor>b__4_0(Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.Tasks.TaskToAsyncResult.End(IAsyncResult asyncResult)
+   at System.Net.Sockets.TcpClient.EndConnect(IAsyncResult asyncResult)
+   at System.Net.Mail.SmtpConnection.ConnectAndHandshakeAsyncResult.InitializeConnectionCallback(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at System.Net.Mail.SmtpClient.ConnectCallback(IAsyncResult result)
+   --- End of inner exception stack trace ---
+   at GiveAid.Infrastructure.Services.EmailService.SendEmailAsync(String toEmail, String subject, String body) in D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Infrastructure\Services\EmailService.cs:line 38
+   at GiveAid.Web.Controllers.AuthController.ForgotPassword(ForgotPasswordRequestDto model) in D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Web\Controllers\Auth\AuthController.cs:line 296
+2025-12-06 05:08:16.953 [INF] <<< RESPONSE: POST /Auth/ForgotPassword | Status: 302 | 187ms | Client: ::1
+2025-12-06 05:08:16.958 [INF] HTTP POST /Auth/ForgotPassword responded 302 in 193.7041 ms
+2025-12-06 05:08:16.968 [INF] <<< RESPONSE: POST /Auth/ForgotPassword | Status: 302 | 209ms | Client: ::1
+2025-12-06 05:08:16.981 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 05:08:16.986 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 05:08:16.991 [INF] Login page visited.
+2025-12-06 05:08:17.005 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 19ms | Client: ::1
+2025-12-06 05:08:17.010 [INF] HTTP GET /Auth/Login responded 200 in 24.4834 ms
+2025-12-06 05:08:17.020 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 39ms | Client: ::1
+2025-12-06 05:08:53.403 [INF] >>> REQUEST: GET /Auth/ResetPassword | Client: ::1
+2025-12-06 05:08:53.409 [INF] >>> REQUEST: GET /Auth/ResetPassword | Client: ::1
+2025-12-06 05:08:53.473 [INF] <<< RESPONSE: GET /Auth/ResetPassword | Status: 200 | 64ms | Client: ::1
+2025-12-06 05:08:53.477 [INF] HTTP GET /Auth/ResetPassword responded 200 in 69.4358 ms
+2025-12-06 05:08:53.485 [INF] <<< RESPONSE: GET /Auth/ResetPassword | Status: 200 | 82ms | Client: ::1
+2025-12-06 05:09:12.907 [INF] >>> REQUEST: POST /Auth/ResetPassword | Client: ::1
+2025-12-06 05:09:12.914 [INF] >>> REQUEST: POST /Auth/ResetPassword | Client: ::1
+2025-12-06 05:09:12.997 [INF] <<< RESPONSE: POST /Auth/ResetPassword | Status: 200 | 82ms | Client: ::1
+2025-12-06 05:09:13.004 [INF] HTTP POST /Auth/ResetPassword responded 200 in 90.4991 ms
+2025-12-06 05:09:13.021 [INF] <<< RESPONSE: POST /Auth/ResetPassword | Status: 200 | 114ms | Client: ::1
+2025-12-06 05:09:22.038 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 05:09:22.043 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 05:09:22.108 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 64ms | Client: ::1
+2025-12-06 05:09:22.113 [INF] HTTP GET /Auth/Register responded 200 in 71.1084 ms
+2025-12-06 05:09:22.123 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 84ms | Client: ::1
+2025-12-06 05:09:22.128 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 05:09:22.134 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 05:09:22.143 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 8ms | Client: ::1
+2025-12-06 05:09:22.148 [INF] HTTP GET /Auth/Register responded 200 in 14.5349 ms
+2025-12-06 05:09:22.168 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 39ms | Client: ::1
+2025-12-06 05:09:22.233 [INF] >>> REQUEST: GET /images/b3.jpg | Client: ::1
+2025-12-06 05:09:22.239 [INF] HTTP GET /images/b3.jpg responded 304 in 0.3920 ms
+2025-12-06 05:09:22.250 [INF] <<< RESPONSE: GET /images/b3.jpg | Status: 304 | 16ms | Client: ::1
+2025-12-06 05:09:46.760 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-06 05:09:46.764 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-06 05:09:47.299 [INF] New user registered successfully. Email: herren.i@gmail.com
+2025-12-06 05:09:47.440 [INF] Role 'User' assigned to Email: herren.i@gmail.com
+2025-12-06 05:09:47.449 [ERR] Error for internet issue or maybe connection databse: herren.i@gmail.com
+System.Net.Mail.SmtpException: Failure sending mail.
+ ---> System.Net.Sockets.SocketException (11001): No such host is known.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Threading.Tasks.ValueTask.ValueTaskSourceAsTask.<>c.<.cctor>b__4_0(Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.Tasks.TaskToAsyncResult.End(IAsyncResult asyncResult)
+   at System.Net.Sockets.TcpClient.EndConnect(IAsyncResult asyncResult)
+   at System.Net.Mail.SmtpConnection.ConnectAndHandshakeAsyncResult.InitializeConnectionCallback(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at System.Net.Mail.SmtpClient.ConnectCallback(IAsyncResult result)
+   --- End of inner exception stack trace ---
+   at GiveAid.Infrastructure.Services.EmailService.SendEmailAsync(String toEmail, String subject, String body) in D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Infrastructure\Services\EmailService.cs:line 38
+   at GiveAid.Web.Controllers.AuthController.Register(RegisterDto model) in D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Web\Controllers\Auth\AuthController.cs:line 114
+2025-12-06 05:09:47.469 [INF] <<< RESPONSE: POST /Auth/Register | Status: 302 | 704ms | Client: ::1
+2025-12-06 05:09:47.474 [INF] HTTP POST /Auth/Register responded 302 in 709.9257 ms
+2025-12-06 05:09:47.484 [INF] <<< RESPONSE: POST /Auth/Register | Status: 302 | 723ms | Client: ::1
+2025-12-06 05:09:47.498 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 05:09:47.504 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 05:09:47.511 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 7ms | Client: ::1
+2025-12-06 05:09:47.516 [ERR] HTTP GET /Error/ServerError responded 500 in 14.2463 ms
+2025-12-06 05:09:47.526 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 28ms | Client: ::1
+2025-12-06 05:09:59.635 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 05:09:59.640 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 05:09:59.644 [INF] Login page visited.
+2025-12-06 05:09:59.655 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 14ms | Client: ::1
+2025-12-06 05:09:59.659 [INF] HTTP GET /Auth/Login responded 200 in 20.0107 ms
+2025-12-06 05:09:59.672 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 36ms | Client: ::1
+2025-12-06 05:10:02.654 [INF] >>> REQUEST: GET /Auth/ForgotPassword | Client: ::1
+2025-12-06 05:10:02.658 [INF] >>> REQUEST: GET /Auth/ForgotPassword | Client: ::1
+2025-12-06 05:10:02.667 [INF] <<< RESPONSE: GET /Auth/ForgotPassword | Status: 200 | 8ms | Client: ::1
+2025-12-06 05:10:02.671 [INF] HTTP GET /Auth/ForgotPassword responded 200 in 12.8831 ms
+2025-12-06 05:10:02.679 [INF] <<< RESPONSE: GET /Auth/ForgotPassword | Status: 200 | 25ms | Client: ::1
+2025-12-06 05:10:02.684 [INF] >>> REQUEST: GET /Auth/ForgotPassword | Client: ::1
+2025-12-06 05:10:02.688 [INF] >>> REQUEST: GET /Auth/ForgotPassword | Client: ::1
+2025-12-06 05:10:02.695 [INF] <<< RESPONSE: GET /Auth/ForgotPassword | Status: 200 | 7ms | Client: ::1
+2025-12-06 05:10:02.699 [INF] HTTP GET /Auth/ForgotPassword responded 200 in 11.2164 ms
+2025-12-06 05:10:02.710 [INF] <<< RESPONSE: GET /Auth/ForgotPassword | Status: 200 | 26ms | Client: ::1
+2025-12-06 05:10:05.605 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 05:10:05.609 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 05:10:05.613 [INF] Login page visited.
+2025-12-06 05:10:05.620 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 11ms | Client: ::1
+2025-12-06 05:10:05.624 [INF] HTTP GET /Auth/Login responded 200 in 15.0931 ms
+2025-12-06 05:10:05.637 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 32ms | Client: ::1
+2025-12-06 05:10:07.373 [INF] >>> REQUEST: GET /Auth/ForgotPassword | Client: ::1
+2025-12-06 05:10:07.377 [INF] >>> REQUEST: GET /Auth/ForgotPassword | Client: ::1
+2025-12-06 05:10:07.384 [INF] <<< RESPONSE: GET /Auth/ForgotPassword | Status: 200 | 6ms | Client: ::1
+2025-12-06 05:10:07.388 [INF] HTTP GET /Auth/ForgotPassword responded 200 in 10.9192 ms
+2025-12-06 05:10:07.397 [INF] <<< RESPONSE: GET /Auth/ForgotPassword | Status: 200 | 23ms | Client: ::1
+2025-12-06 05:10:07.401 [INF] >>> REQUEST: GET /Auth/ForgotPassword | Client: ::1
+2025-12-06 05:10:07.405 [INF] >>> REQUEST: GET /Auth/ForgotPassword | Client: ::1
+2025-12-06 05:10:07.413 [INF] <<< RESPONSE: GET /Auth/ForgotPassword | Status: 200 | 8ms | Client: ::1
+2025-12-06 05:10:07.417 [INF] HTTP GET /Auth/ForgotPassword responded 200 in 11.7731 ms
+2025-12-06 05:10:07.427 [INF] <<< RESPONSE: GET /Auth/ForgotPassword | Status: 200 | 25ms | Client: ::1
+2025-12-06 05:10:09.820 [INF] >>> REQUEST: POST /Auth/ForgotPassword | Client: ::1
+2025-12-06 05:10:09.824 [INF] >>> REQUEST: POST /Auth/ForgotPassword | Client: ::1
+2025-12-06 05:10:09.830 [INF] ForgotPassword request started for email: herren.gmi@gmail.com
+2025-12-06 05:10:09.847 [INF] Generating reset token for email: herren.gmi@gmail.com
+2025-12-06 05:10:09.854 [INF] Reset link generated for herren.gmi@gmail.com
+2025-12-06 05:10:09.867 [ERR] Failed to send password reset email to: herren.gmi@gmail.com
+System.Net.Mail.SmtpException: Failure sending mail.
+ ---> System.Net.Sockets.SocketException (11001): No such host is known.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Threading.Tasks.ValueTask.ValueTaskSourceAsTask.<>c.<.cctor>b__4_0(Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.Tasks.TaskToAsyncResult.End(IAsyncResult asyncResult)
+   at System.Net.Sockets.TcpClient.EndConnect(IAsyncResult asyncResult)
+   at System.Net.Mail.SmtpConnection.ConnectAndHandshakeAsyncResult.InitializeConnectionCallback(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at System.Net.Mail.SmtpClient.ConnectCallback(IAsyncResult result)
+   --- End of inner exception stack trace ---
+   at GiveAid.Infrastructure.Services.EmailService.SendEmailAsync(String toEmail, String subject, String body) in D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Infrastructure\Services\EmailService.cs:line 38
+   at GiveAid.Web.Controllers.AuthController.ForgotPassword(ForgotPasswordRequestDto model) in D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Web\Controllers\Auth\AuthController.cs:line 296
+2025-12-06 05:10:09.903 [INF] <<< RESPONSE: POST /Auth/ForgotPassword | Status: 302 | 78ms | Client: ::1
+2025-12-06 05:10:09.911 [INF] HTTP POST /Auth/ForgotPassword responded 302 in 86.5641 ms
+2025-12-06 05:10:09.930 [INF] <<< RESPONSE: POST /Auth/ForgotPassword | Status: 302 | 110ms | Client: ::1
+2025-12-06 05:10:09.956 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 05:10:09.964 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 05:10:09.974 [INF] Login page visited.
+2025-12-06 05:10:09.987 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 22ms | Client: ::1
+2025-12-06 05:10:09.994 [INF] HTTP GET /Auth/Login responded 200 in 30.0287 ms
+2025-12-06 05:10:10.017 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 61ms | Client: ::1
+2025-12-06 05:11:03.567 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 05:11:03.572 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 05:11:03.585 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 12ms | Client: ::1
+2025-12-06 05:11:03.589 [INF] HTTP GET /Auth/Register responded 200 in 17.3178 ms
+2025-12-06 05:11:03.599 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 31ms | Client: ::1
+2025-12-06 05:11:03.606 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 05:11:03.613 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 05:11:03.623 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 9ms | Client: ::1
+2025-12-06 05:11:03.630 [INF] HTTP GET /Auth/Register responded 200 in 19.0607 ms
+2025-12-06 05:11:03.642 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 35ms | Client: ::1
+2025-12-06 05:11:22.770 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-06 05:11:22.775 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-06 05:11:22.797 [WRN] Register attempt blocked. Email already exists: herren.gmi@gmail.com
+2025-12-06 05:11:22.808 [INF] <<< RESPONSE: POST /Auth/Register | Status: 200 | 33ms | Client: ::1
+2025-12-06 05:11:22.812 [INF] HTTP POST /Auth/Register responded 200 in 38.1828 ms
+2025-12-06 05:11:22.823 [INF] <<< RESPONSE: POST /Auth/Register | Status: 200 | 53ms | Client: ::1
+2025-12-06 05:11:39.747 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-06 05:11:39.752 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-06 05:11:40.066 [INF] New user registered successfully. Email: heen.gmi@gmail.com
+2025-12-06 05:11:40.114 [INF] Role 'User' assigned to Email: heen.gmi@gmail.com
+2025-12-06 05:11:40.123 [ERR] Error for internet issue or maybe connection databse: heen.gmi@gmail.com
+System.Net.Mail.SmtpException: Failure sending mail.
+ ---> System.Net.Sockets.SocketException (11001): No such host is known.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Threading.Tasks.ValueTask.ValueTaskSourceAsTask.<>c.<.cctor>b__4_0(Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.Tasks.TaskToAsyncResult.End(IAsyncResult asyncResult)
+   at System.Net.Sockets.TcpClient.EndConnect(IAsyncResult asyncResult)
+   at System.Net.Mail.SmtpConnection.ConnectAndHandshakeAsyncResult.InitializeConnectionCallback(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at System.Net.Mail.SmtpClient.ConnectCallback(IAsyncResult result)
+   --- End of inner exception stack trace ---
+   at GiveAid.Infrastructure.Services.EmailService.SendEmailAsync(String toEmail, String subject, String body) in D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Infrastructure\Services\EmailService.cs:line 38
+   at GiveAid.Web.Controllers.AuthController.Register(RegisterDto model) in D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Web\Controllers\Auth\AuthController.cs:line 114
+2025-12-06 05:11:40.143 [INF] <<< RESPONSE: POST /Auth/Register | Status: 302 | 390ms | Client: ::1
+2025-12-06 05:11:40.147 [INF] HTTP POST /Auth/Register responded 302 in 395.7463 ms
+2025-12-06 05:11:40.157 [INF] <<< RESPONSE: POST /Auth/Register | Status: 302 | 410ms | Client: ::1
+2025-12-06 05:11:40.172 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 05:11:40.176 [INF] >>> REQUEST: GET /Error/ServerError | Client: ::1
+2025-12-06 05:11:40.182 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 5ms | Client: ::1
+2025-12-06 05:11:40.187 [ERR] HTTP GET /Error/ServerError responded 500 in 11.1546 ms
+2025-12-06 05:11:40.198 [INF] <<< RESPONSE: GET /Error/ServerError | Status: 500 | 26ms | Client: ::1
+2025-12-06 05:11:59.146 [INF] >>> REQUEST: GET /Error/StatusCode | Client: ::1
+2025-12-06 05:11:59.153 [INF] >>> REQUEST: GET /Error/StatusCode | Client: ::1
+2025-12-06 05:11:59.157 [INF] <<< RESPONSE: GET /Error/StatusCode | Status: 404 | 3ms | Client: ::1
+2025-12-06 05:11:59.160 [INF] HTTP GET /Error/StatusCode responded 404 in 9.9345 ms
+2025-12-06 05:11:59.171 [INF] <<< RESPONSE: GET /Error/StatusCode | Status: 404 | 24ms | Client: ::1
+2025-12-06 05:12:07.974 [INF] >>> REQUEST: GET /Error/StatusCode/400 | Client: ::1
+2025-12-06 05:12:07.977 [INF] >>> REQUEST: GET /Error/StatusCode/400 | Client: ::1
+2025-12-06 05:12:08.021 [INF] <<< RESPONSE: GET /Error/StatusCode/400 | Status: 400 | 43ms | Client: ::1
+2025-12-06 05:12:08.025 [INF] HTTP GET /Error/StatusCode/400 responded 400 in 48.2997 ms
+2025-12-06 05:12:08.035 [INF] <<< RESPONSE: GET /Error/StatusCode/400 | Status: 400 | 61ms | Client: ::1
+2025-12-06 05:12:08.090 [INF] >>> REQUEST: GET /images/error-generic.png | Client: ::1
+2025-12-06 05:12:08.091 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-06 05:12:08.100 [INF] >>> REQUEST: GET /images/error-generic.png | Client: ::1
+2025-12-06 05:12:08.101 [INF] HTTP GET /css/site.css responded 304 in 0.4267 ms
+2025-12-06 05:12:08.104 [INF] <<< RESPONSE: GET /images/error-generic.png | Status: 404 | 4ms | Client: ::1
+2025-12-06 05:12:08.111 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 19ms | Client: ::1
+2025-12-06 05:12:08.115 [INF] HTTP GET /images/error-generic.png responded 404 in 16.6225 ms
+2025-12-06 05:12:08.126 [INF] <<< RESPONSE: GET /images/error-generic.png | Status: 404 | 35ms | Client: ::1
+2025-12-06 05:12:41.825 [INF] >>> REQUEST: GET /Error/StatusCode/400 | Client: ::1
+2025-12-06 05:12:41.830 [INF] >>> REQUEST: GET /Error/StatusCode/400 | Client: ::1
+2025-12-06 05:12:41.874 [INF] <<< RESPONSE: GET /Error/StatusCode/400 | Status: 400 | 43ms | Client: ::1
+2025-12-06 05:12:41.879 [INF] HTTP GET /Error/StatusCode/400 responded 400 in 50.0876 ms
+2025-12-06 05:12:41.889 [INF] <<< RESPONSE: GET /Error/StatusCode/400 | Status: 400 | 64ms | Client: ::1
+2025-12-06 05:12:51.093 [INF] >>> REQUEST: GET /Error/StatusCode/404 | Client: ::1
+2025-12-06 05:12:51.103 [INF] >>> REQUEST: GET /Error/StatusCode/404 | Client: ::1
+2025-12-06 05:12:51.109 [INF] <<< RESPONSE: GET /Error/StatusCode/404 | Status: 404 | 5ms | Client: ::1
+2025-12-06 05:12:51.113 [INF] HTTP GET /Error/StatusCode/404 responded 404 in 15.9676 ms
+2025-12-06 05:12:51.122 [INF] <<< RESPONSE: GET /Error/StatusCode/404 | Status: 404 | 28ms | Client: ::1
+2025-12-06 05:12:59.906 [INF] >>> REQUEST: GET /Error/StatusCode/403 | Client: ::1
+2025-12-06 05:12:59.912 [INF] >>> REQUEST: GET /Error/StatusCode/403 | Client: ::1
+2025-12-06 05:12:59.918 [INF] <<< RESPONSE: GET /Error/StatusCode/403 | Status: 403 | 6ms | Client: ::1
+2025-12-06 05:12:59.924 [INF] HTTP GET /Error/StatusCode/403 responded 403 in 12.8458 ms
+2025-12-06 05:12:59.936 [INF] <<< RESPONSE: GET /Error/StatusCode/403 | Status: 403 | 29ms | Client: ::1
+2025-12-06 05:13:08.570 [INF] >>> REQUEST: GET /Error/StatusCode/402 | Client: ::1
+2025-12-06 05:13:08.574 [INF] >>> REQUEST: GET /Error/StatusCode/402 | Client: ::1
+2025-12-06 05:13:08.580 [INF] <<< RESPONSE: GET /Error/StatusCode/402 | Status: 402 | 6ms | Client: ::1
+2025-12-06 05:13:08.584 [INF] HTTP GET /Error/StatusCode/402 responded 402 in 10.3404 ms
+2025-12-06 05:13:08.592 [INF] <<< RESPONSE: GET /Error/StatusCode/402 | Status: 402 | 22ms | Client: ::1
+2025-12-06 05:13:16.682 [INF] >>> REQUEST: GET /Error/StatusCode/403 | Client: ::1
+2025-12-06 05:13:16.686 [INF] >>> REQUEST: GET /Error/StatusCode/403 | Client: ::1
+2025-12-06 05:13:16.693 [INF] <<< RESPONSE: GET /Error/StatusCode/403 | Status: 403 | 6ms | Client: ::1
+2025-12-06 05:13:16.697 [INF] HTTP GET /Error/StatusCode/403 responded 403 in 11.3050 ms
+2025-12-06 05:13:16.707 [INF] <<< RESPONSE: GET /Error/StatusCode/403 | Status: 403 | 25ms | Client: ::1
+2025-12-06 05:13:20.210 [INF] >>> REQUEST: GET /Error/StatusCode/404 | Client: ::1
+2025-12-06 05:13:20.214 [INF] >>> REQUEST: GET /Error/StatusCode/404 | Client: ::1
+2025-12-06 05:13:20.222 [INF] <<< RESPONSE: GET /Error/StatusCode/404 | Status: 404 | 8ms | Client: ::1
+2025-12-06 05:13:20.227 [INF] HTTP GET /Error/StatusCode/404 responded 404 in 13.8384 ms
+2025-12-06 05:13:20.238 [INF] <<< RESPONSE: GET /Error/StatusCode/404 | Status: 404 | 28ms | Client: ::1
+2025-12-06 05:13:22.844 [INF] >>> REQUEST: GET /Error/StatusCode/403 | Client: ::1
+2025-12-06 05:13:22.848 [INF] >>> REQUEST: GET /Error/StatusCode/403 | Client: ::1
+2025-12-06 05:13:22.855 [INF] <<< RESPONSE: GET /Error/StatusCode/403 | Status: 403 | 6ms | Client: ::1
+2025-12-06 05:13:22.858 [INF] HTTP GET /Error/StatusCode/403 responded 403 in 10.2037 ms
+2025-12-06 05:13:22.868 [INF] <<< RESPONSE: GET /Error/StatusCode/403 | Status: 403 | 23ms | Client: ::1
+2025-12-06 05:13:23.596 [INF] >>> REQUEST: GET /Error/StatusCode/402 | Client: ::1
+2025-12-06 05:13:23.599 [INF] >>> REQUEST: GET /Error/StatusCode/402 | Client: ::1
+2025-12-06 05:13:23.605 [INF] <<< RESPONSE: GET /Error/StatusCode/402 | Status: 402 | 5ms | Client: ::1
+2025-12-06 05:13:23.609 [INF] HTTP GET /Error/StatusCode/402 responded 402 in 9.7740 ms
+2025-12-06 05:13:23.619 [INF] <<< RESPONSE: GET /Error/StatusCode/402 | Status: 402 | 23ms | Client: ::1
+2025-12-06 05:13:23.985 [INF] >>> REQUEST: GET /Error/StatusCode/403 | Client: ::1
+2025-12-06 05:13:23.990 [INF] >>> REQUEST: GET /Error/StatusCode/403 | Client: ::1
+2025-12-06 05:13:23.996 [INF] <<< RESPONSE: GET /Error/StatusCode/403 | Status: 403 | 5ms | Client: ::1
+2025-12-06 05:13:24.000 [INF] HTTP GET /Error/StatusCode/403 responded 403 in 10.3165 ms
+2025-12-06 05:13:24.008 [INF] <<< RESPONSE: GET /Error/StatusCode/403 | Status: 403 | 23ms | Client: ::1
+2025-12-06 05:13:24.492 [INF] >>> REQUEST: GET /Error/StatusCode/404 | Client: ::1
+2025-12-06 05:13:24.497 [INF] >>> REQUEST: GET /Error/StatusCode/404 | Client: ::1
+2025-12-06 05:13:24.502 [INF] <<< RESPONSE: GET /Error/StatusCode/404 | Status: 404 | 5ms | Client: ::1
+2025-12-06 05:13:24.506 [INF] HTTP GET /Error/StatusCode/404 responded 404 in 8.9184 ms
+2025-12-06 05:13:24.516 [INF] <<< RESPONSE: GET /Error/StatusCode/404 | Status: 404 | 24ms | Client: ::1
+2025-12-06 05:13:24.924 [INF] >>> REQUEST: GET /Error/StatusCode/400 | Client: ::1
+2025-12-06 05:13:24.929 [INF] >>> REQUEST: GET /Error/StatusCode/400 | Client: ::1
+2025-12-06 05:13:24.934 [INF] <<< RESPONSE: GET /Error/StatusCode/400 | Status: 400 | 4ms | Client: ::1
+2025-12-06 05:13:24.937 [INF] HTTP GET /Error/StatusCode/400 responded 400 in 8.6312 ms
+2025-12-06 05:13:24.947 [INF] <<< RESPONSE: GET /Error/StatusCode/400 | Status: 400 | 23ms | Client: ::1
+2025-12-06 05:13:28.891 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 05:13:28.895 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-06 05:13:28.921 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 26ms | Client: ::1
+2025-12-06 05:13:28.925 [INF] HTTP GET /Auth/Register responded 200 in 30.6568 ms
+2025-12-06 05:13:28.936 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 44ms | Client: ::1
+2025-12-06 05:13:33.769 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 05:13:33.776 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 05:13:33.784 [INF] Login page visited.
+2025-12-06 05:13:33.797 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 20ms | Client: ::1
+2025-12-06 05:13:33.800 [INF] HTTP GET /Auth/Login responded 200 in 27.4856 ms
+2025-12-06 05:13:33.809 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 39ms | Client: ::1
+2025-12-06 05:13:33.816 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 05:13:33.820 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 05:13:33.829 [INF] Login page visited.
+2025-12-06 05:13:33.835 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 15ms | Client: ::1
+2025-12-06 05:13:33.843 [INF] HTTP GET /Auth/Login responded 200 in 22.7616 ms
+2025-12-06 05:13:33.858 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 40ms | Client: ::1
+2025-12-06 05:13:33.893 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-06 05:13:33.921 [INF] HTTP GET /css/site.css responded 304 in 1.0720 ms
+2025-12-06 05:13:33.929 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 36ms | Client: ::1
+2025-12-06 05:13:39.507 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-06 05:13:39.512 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-06 05:13:39.752 [INF] User Login Successful email: herren.gmi@gmail.com
+2025-12-06 05:13:39.758 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 245ms | Client: ::1
+2025-12-06 05:13:39.762 [INF] HTTP POST /Auth/Login responded 302 in 250.2160 ms
+2025-12-06 05:13:39.772 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 264ms | Client: ::1
+2025-12-06 05:13:39.784 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 05:13:39.793 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 05:13:39.829 [INF] <<< RESPONSE: GET / | Status: 200 | 36ms | Client: ::1
+2025-12-06 05:13:39.834 [INF] HTTP GET / responded 200 in 45.6222 ms
+2025-12-06 05:13:39.842 [INF] <<< RESPONSE: GET / | Status: 200 | 58ms | Client: ::1
+2025-12-06 05:13:45.286 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-06 05:13:45.297 [INF] >>> REQUEST: GET /auth/register | Client: ::1
+2025-12-06 05:13:45.334 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 36ms | Client: ::1
+2025-12-06 05:13:45.347 [INF] HTTP GET /auth/register responded 200 in 53.9281 ms
+2025-12-06 05:13:45.373 [INF] <<< RESPONSE: GET /auth/register | Status: 200 | 86ms | Client: ::1
+2025-12-06 05:13:47.645 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 05:13:47.651 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 05:13:47.674 [INF] <<< RESPONSE: GET / | Status: 200 | 23ms | Client: ::1
+2025-12-06 05:13:47.678 [INF] HTTP GET / responded 200 in 28.1332 ms
+2025-12-06 05:13:47.689 [INF] <<< RESPONSE: GET / | Status: 200 | 44ms | Client: ::1
+2025-12-06 05:13:50.886 [INF] >>> REQUEST: GET /admin/Aboutsection/ | Client: ::1
+2025-12-06 05:13:50.956 [INF] HTTP GET /admin/Aboutsection/ responded 302 in 55.6272 ms
+2025-12-06 05:13:50.973 [INF] <<< RESPONSE: GET /admin/Aboutsection/ | Status: 302 | 86ms | Client: ::1
+2025-12-06 05:13:50.995 [INF] >>> REQUEST: GET /Auth/AccessDenied | Client: ::1
+2025-12-06 05:13:51.001 [INF] >>> REQUEST: GET /Auth/AccessDenied | Client: ::1
+2025-12-06 05:13:51.005 [INF] <<< RESPONSE: GET /Auth/AccessDenied | Status: 404 | 3ms | Client: ::1
+2025-12-06 05:13:51.010 [INF] HTTP GET /Auth/AccessDenied responded 404 in 9.8154 ms
+2025-12-06 05:13:51.018 [INF] <<< RESPONSE: GET /Auth/AccessDenied | Status: 404 | 22ms | Client: ::1
+2025-12-06 05:13:55.081 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 05:13:55.087 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 05:13:55.091 [INF] Login page visited.
+2025-12-06 05:13:55.099 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 11ms | Client: ::1
+2025-12-06 05:13:55.102 [INF] HTTP GET /Auth/Login responded 200 in 17.5574 ms
+2025-12-06 05:13:55.112 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 31ms | Client: ::1
+2025-12-06 05:14:00.536 [INF] >>> REQUEST: GET /admin/Aboutsection/ | Client: ::1
+2025-12-06 05:14:00.573 [INF] HTTP GET /admin/Aboutsection/ responded 302 in 28.0744 ms
+2025-12-06 05:14:00.592 [INF] <<< RESPONSE: GET /admin/Aboutsection/ | Status: 302 | 56ms | Client: ::1
+2025-12-06 05:14:00.623 [INF] >>> REQUEST: GET /Auth/AccessDenied | Client: ::1
+2025-12-06 05:14:00.633 [INF] >>> REQUEST: GET /Auth/AccessDenied | Client: ::1
+2025-12-06 05:14:00.640 [INF] <<< RESPONSE: GET /Auth/AccessDenied | Status: 404 | 7ms | Client: ::1
+2025-12-06 05:14:00.647 [INF] HTTP GET /Auth/AccessDenied responded 404 in 17.2908 ms
+2025-12-06 05:14:00.664 [INF] <<< RESPONSE: GET /Auth/AccessDenied | Status: 404 | 41ms | Client: ::1
+2025-12-06 05:14:02.286 [INF] >>> REQUEST: GET /admin/Aboutsection/ | Client: ::1
+2025-12-06 05:14:02.297 [INF] HTTP GET /admin/Aboutsection/ responded 302 in 7.2155 ms
+2025-12-06 05:14:02.308 [INF] <<< RESPONSE: GET /admin/Aboutsection/ | Status: 302 | 21ms | Client: ::1
+2025-12-06 05:14:02.324 [INF] >>> REQUEST: GET /Auth/AccessDenied | Client: ::1
+2025-12-06 05:14:02.330 [INF] >>> REQUEST: GET /Auth/AccessDenied | Client: ::1
+2025-12-06 05:14:02.336 [INF] <<< RESPONSE: GET /Auth/AccessDenied | Status: 404 | 5ms | Client: ::1
+2025-12-06 05:14:02.341 [INF] HTTP GET /Auth/AccessDenied responded 404 in 11.3490 ms
+2025-12-06 05:14:02.350 [INF] <<< RESPONSE: GET /Auth/AccessDenied | Status: 404 | 26ms | Client: ::1
+2025-12-06 05:14:13.849 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 05:14:13.855 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-06 05:14:13.859 [INF] Login page visited.
+2025-12-06 05:14:13.865 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 10ms | Client: ::1
+2025-12-06 05:14:13.870 [INF] HTTP GET /Auth/Login responded 200 in 16.9198 ms
+2025-12-06 05:14:13.880 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 30ms | Client: ::1
+2025-12-06 05:14:16.085 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 05:14:16.090 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 05:14:16.112 [INF] <<< RESPONSE: GET / | Status: 200 | 22ms | Client: ::1
+2025-12-06 05:14:16.117 [INF] HTTP GET / responded 200 in 27.8293 ms
+2025-12-06 05:14:16.127 [INF] <<< RESPONSE: GET / | Status: 200 | 42ms | Client: ::1
+2025-12-06 05:14:16.132 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 05:14:16.137 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-06 05:14:16.151 [INF] <<< RESPONSE: GET / | Status: 200 | 13ms | Client: ::1
+2025-12-06 05:14:16.155 [INF] HTTP GET / responded 200 in 18.9918 ms
+2025-12-06 05:14:16.164 [INF] <<< RESPONSE: GET / | Status: 200 | 32ms | Client: ::1
+2025-12-06 05:14:36.649 [INF] >>> REQUEST: GET /error/statuscode | Client: ::1
+2025-12-06 05:14:36.656 [INF] >>> REQUEST: GET /error/statuscode | Client: ::1
+2025-12-06 05:14:36.661 [INF] <<< RESPONSE: GET /error/statuscode | Status: 404 | 4ms | Client: ::1
+2025-12-06 05:14:36.665 [INF] HTTP GET /error/statuscode responded 404 in 10.5740 ms
+2025-12-06 05:14:36.679 [INF] <<< RESPONSE: GET /error/statuscode | Status: 404 | 29ms | Client: ::1
+2025-12-06 05:14:41.127 [INF] >>> REQUEST: GET /error/statuscode/200 | Client: ::1
+2025-12-06 05:14:41.133 [INF] >>> REQUEST: GET /error/statuscode/200 | Client: ::1
+2025-12-06 05:14:41.138 [INF] <<< RESPONSE: GET /error/statuscode/200 | Status: 200 | 4ms | Client: ::1
+2025-12-06 05:14:41.141 [INF] HTTP GET /error/statuscode/200 responded 200 in 9.4278 ms
+2025-12-06 05:14:41.153 [INF] <<< RESPONSE: GET /error/statuscode/200 | Status: 200 | 26ms | Client: ::1
+2025-12-06 05:14:41.209 [INF] >>> REQUEST: GET /images/somethingwentwrong.png | Client: ::1
+2025-12-06 05:14:41.213 [INF] HTTP GET /images/somethingwentwrong.png responded 304 in 0.4527 ms
+2025-12-06 05:14:41.225 [INF] <<< RESPONSE: GET /images/somethingwentwrong.png | Status: 304 | 16ms | Client: ::1

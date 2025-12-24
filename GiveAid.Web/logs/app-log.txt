@@ -1,0 +1,101 @@
+29/11/2025 03:35:43 [Warning] Microsoft.EntityFrameworkCore.Model.Validation: No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+29/11/2025 03:35:43 [Warning] Microsoft.EntityFrameworkCore.Model.Validation: No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+29/11/2025 03:35:44 [Information] Microsoft.EntityFrameworkCore.Database.Command: Executed DbCommand (99ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+29/11/2025 03:35:44 [Information] Microsoft.EntityFrameworkCore.Database.Command: Executed DbCommand (3ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+29/11/2025 03:35:44 [Information] Microsoft.EntityFrameworkCore.Database.Command: Executed DbCommand (6ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[City], [a].[ConcurrencyStamp], [a].[Country], [a].[CreatedAt], [a].[DeletedAt], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[IsActive], [a].[IsDeleted], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[ProfileImageUrl], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+29/11/2025 03:35:44 [Information] Microsoft.Hosting.Lifetime: Now listening on: https://localhost:7209
+29/11/2025 03:35:44 [Information] Microsoft.Hosting.Lifetime: Now listening on: http://localhost:5033
+29/11/2025 03:35:45 [Information] Microsoft.Hosting.Lifetime: Application started. Press Ctrl+C to shut down.
+29/11/2025 03:35:45 [Information] Microsoft.Hosting.Lifetime: Hosting environment: Development
+29/11/2025 03:35:45 [Information] Microsoft.Hosting.Lifetime: Content root path: D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Web
+29/11/2025 03:35:45 [Information] GiveAid.Web.Controllers.AboutController: AboutController Index action called
+29/11/2025 03:35:45 [Information] Microsoft.EntityFrameworkCore.Database.Command: Executed DbCommand (17ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[Content], [a].[DeletedAt], [a].[ImageUrl], [a].[IsDeleted], [a].[Key], [a].[Title], [a].[UpdatedAt], [t].[Id], [t].[AboutSectionId], [t].[CreatedAt], [t].[DeletedAt], [t].[ImageUrl], [t].[IsDeleted]
+FROM [AboutSections] AS [a]
+LEFT JOIN (
+    SELECT [a0].[Id], [a0].[AboutSectionId], [a0].[CreatedAt], [a0].[DeletedAt], [a0].[ImageUrl], [a0].[IsDeleted]
+    FROM [AboutSectionImages] AS [a0]
+    WHERE [a0].[IsDeleted] = CAST(0 AS bit)
+) AS [t] ON [a].[Id] = [t].[AboutSectionId]
+WHERE [a].[IsDeleted] = CAST(0 AS bit)
+ORDER BY [a].[Id]
+29/11/2025 03:36:10 [Warning] Microsoft.EntityFrameworkCore.Model.Validation: No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+29/11/2025 03:36:10 [Warning] Microsoft.EntityFrameworkCore.Model.Validation: No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+29/11/2025 03:36:11 [Information] Microsoft.EntityFrameworkCore.Database.Command: Executed DbCommand (106ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+29/11/2025 03:36:11 [Information] Microsoft.EntityFrameworkCore.Database.Command: Executed DbCommand (3ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+29/11/2025 03:36:11 [Information] Microsoft.EntityFrameworkCore.Database.Command: Executed DbCommand (8ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[City], [a].[ConcurrencyStamp], [a].[Country], [a].[CreatedAt], [a].[DeletedAt], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[IsActive], [a].[IsDeleted], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[ProfileImageUrl], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+29/11/2025 03:36:12 [Information] Microsoft.Hosting.Lifetime: Now listening on: https://localhost:7209
+29/11/2025 03:36:12 [Information] Microsoft.Hosting.Lifetime: Now listening on: http://localhost:5033
+29/11/2025 03:36:12 [Information] Microsoft.Hosting.Lifetime: Application started. Press Ctrl+C to shut down.
+29/11/2025 03:36:12 [Information] Microsoft.Hosting.Lifetime: Hosting environment: Development
+29/11/2025 03:36:12 [Information] Microsoft.Hosting.Lifetime: Content root path: D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Web
+29/11/2025 03:36:13 [Information] GiveAid.Web.Controllers.AboutController: AboutController Index action called
+29/11/2025 03:36:13 [Information] Microsoft.EntityFrameworkCore.Database.Command: Executed DbCommand (15ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[Content], [a].[DeletedAt], [a].[ImageUrl], [a].[IsDeleted], [a].[Key], [a].[Title], [a].[UpdatedAt], [t].[Id], [t].[AboutSectionId], [t].[CreatedAt], [t].[DeletedAt], [t].[ImageUrl], [t].[IsDeleted]
+FROM [AboutSections] AS [a]
+LEFT JOIN (
+    SELECT [a0].[Id], [a0].[AboutSectionId], [a0].[CreatedAt], [a0].[DeletedAt], [a0].[ImageUrl], [a0].[IsDeleted]
+    FROM [AboutSectionImages] AS [a0]
+    WHERE [a0].[IsDeleted] = CAST(0 AS bit)
+) AS [t] ON [a].[Id] = [t].[AboutSectionId]
+WHERE [a].[IsDeleted] = CAST(0 AS bit)
+ORDER BY [a].[Id]
+29/11/2025 03:36:16 [Information] GiveAid.Web.Controllers.AboutController: AboutController Index action called
+29/11/2025 03:36:16 [Information] Microsoft.EntityFrameworkCore.Database.Command: Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[Content], [a].[DeletedAt], [a].[ImageUrl], [a].[IsDeleted], [a].[Key], [a].[Title], [a].[UpdatedAt], [t].[Id], [t].[AboutSectionId], [t].[CreatedAt], [t].[DeletedAt], [t].[ImageUrl], [t].[IsDeleted]
+FROM [AboutSections] AS [a]
+LEFT JOIN (
+    SELECT [a0].[Id], [a0].[AboutSectionId], [a0].[CreatedAt], [a0].[DeletedAt], [a0].[ImageUrl], [a0].[IsDeleted]
+    FROM [AboutSectionImages] AS [a0]
+    WHERE [a0].[IsDeleted] = CAST(0 AS bit)
+) AS [t] ON [a].[Id] = [t].[AboutSectionId]
+WHERE [a].[IsDeleted] = CAST(0 AS bit)
+ORDER BY [a].[Id]
+29/11/2025 03:37:44 [Warning] Microsoft.EntityFrameworkCore.Model.Validation: No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+29/11/2025 03:37:45 [Warning] Microsoft.EntityFrameworkCore.Model.Validation: No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+29/11/2025 03:37:46 [Information] Microsoft.EntityFrameworkCore.Database.Command: Executed DbCommand (98ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+29/11/2025 03:37:46 [Information] Microsoft.EntityFrameworkCore.Database.Command: Executed DbCommand (3ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+29/11/2025 03:37:46 [Information] Microsoft.EntityFrameworkCore.Database.Command: Executed DbCommand (9ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[City], [a].[ConcurrencyStamp], [a].[Country], [a].[CreatedAt], [a].[DeletedAt], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[IsActive], [a].[IsDeleted], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[ProfileImageUrl], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+29/11/2025 03:37:47 [Information] Microsoft.Hosting.Lifetime: Now listening on: https://localhost:7209
+29/11/2025 03:37:47 [Information] Microsoft.Hosting.Lifetime: Now listening on: http://localhost:5033
+29/11/2025 03:37:47 [Information] Microsoft.Hosting.Lifetime: Application started. Press Ctrl+C to shut down.
+29/11/2025 03:37:47 [Information] Microsoft.Hosting.Lifetime: Hosting environment: Development
+29/11/2025 03:37:47 [Information] Microsoft.Hosting.Lifetime: Content root path: D:\Projects\Dot Net Core\MVC CORE\GiveAid\GiveAid.Web
+29/11/2025 03:37:48 [Information] GiveAid.Web.Controllers.AboutController: AboutController Index action called
+29/11/2025 03:37:48 [Information] Microsoft.EntityFrameworkCore.Database.Command: Executed DbCommand (17ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[Content], [a].[DeletedAt], [a].[ImageUrl], [a].[IsDeleted], [a].[Key], [a].[Title], [a].[UpdatedAt], [t].[Id], [t].[AboutSectionId], [t].[CreatedAt], [t].[DeletedAt], [t].[ImageUrl], [t].[IsDeleted]
+FROM [AboutSections] AS [a]
+LEFT JOIN (
+    SELECT [a0].[Id], [a0].[AboutSectionId], [a0].[CreatedAt], [a0].[DeletedAt], [a0].[ImageUrl], [a0].[IsDeleted]
+    FROM [AboutSectionImages] AS [a0]
+    WHERE [a0].[IsDeleted] = CAST(0 AS bit)
+) AS [t] ON [a].[Id] = [t].[AboutSectionId]
+WHERE [a].[IsDeleted] = CAST(0 AS bit)
+ORDER BY [a].[Id]

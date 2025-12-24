@@ -1,0 +1,42 @@
+﻿@model IEnumerable<GiveAid.Domain.Models.Ngo>
+
+@{
+    ViewData["Title"] = "NGOs";
+}
+
+<h1>NGOs</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Add New NGO</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Logo</th>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var ngo in Model)
+{
+        <tr>
+           
+            <td>
+                @if(!string.IsNullOrEmpty(ngo.LogoUrl))
+                {
+                    <img src="@ngo.LogoUrl" alt="@ngo.Name" width="50" height="50" />
+                }
+            </td>
+             <td>@ngo.Name</td>
+            <td>@ngo.Description</td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@ngo.Id" class="btn btn-sm btn-warning">Edit</a>
+                <a asp-action="Delete" asp-route-id="@ngo.Id" class="btn btn-sm btn-danger">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

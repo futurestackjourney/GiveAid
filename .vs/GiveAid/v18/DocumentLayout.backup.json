@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\Dot Net Core\\MVC CORE\\GiveAid\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3190C08B-B64B-40CF-871D-D74F786A8715}|GiveAid.Application\\GiveAid.Application.csproj|d:\\projects\\dot net core\\mvc core\\giveaid\\giveaid.application\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3190C08B-B64B-40CF-871D-D74F786A8715}|GiveAid.Application\\GiveAid.Application.csproj|solutionrelative:giveaid.application\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{965FF0B7-9DCB-4995-8DF5-57F1ED7C735C}|GiveAid.Web\\GiveAid.Web.csproj|d:\\projects\\dot net core\\mvc core\\giveaid\\giveaid.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{965FF0B7-9DCB-4995-8DF5-57F1ED7C735C}|GiveAid.Web\\GiveAid.Web.csproj|solutionrelative:giveaid.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{965FF0B7-9DCB-4995-8DF5-57F1ED7C735C}|GiveAid.Web\\GiveAid.Web.csproj|d:\\projects\\dot net core\\mvc core\\giveaid\\giveaid.web\\views\\donation\\donate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{965FF0B7-9DCB-4995-8DF5-57F1ED7C735C}|GiveAid.Web\\GiveAid.Web.csproj|solutionrelative:giveaid.web\\views\\donation\\donate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3190C08B-B64B-40CF-871D-D74F786A8715}|GiveAid.Application\\GiveAid.Application.csproj|d:\\projects\\dot net core\\mvc core\\giveaid\\giveaid.application\\dtos\\donationcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3190C08B-B64B-40CF-871D-D74F786A8715}|GiveAid.Application\\GiveAid.Application.csproj|solutionrelative:giveaid.application\\dtos\\donationcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\Projects\\Dot Net Core\\MVC CORE\\GiveAid\\GiveAid.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "GiveAid.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "ToolTip": "D:\\Projects\\Dot Net Core\\MVC CORE\\GiveAid\\GiveAid.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeToolTip": "GiveAid.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:55:05.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Projects\\Dot Net Core\\MVC CORE\\GiveAid\\GiveAid.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "GiveAid.Web\\appsettings.json",
+              "ToolTip": "D:\\Projects\\Dot Net Core\\MVC CORE\\GiveAid\\GiveAid.Web\\appsettings.json",
+              "RelativeToolTip": "GiveAid.Web\\appsettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-05T13:55:05.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Donate.cshtml",
+              "DocumentMoniker": "D:\\Projects\\Dot Net Core\\MVC CORE\\GiveAid\\GiveAid.Web\\Views\\Donation\\Donate.cshtml",
+              "RelativeDocumentMoniker": "GiveAid.Web\\Views\\Donation\\Donate.cshtml",
+              "ToolTip": "D:\\Projects\\Dot Net Core\\MVC CORE\\GiveAid\\GiveAid.Web\\Views\\Donation\\Donate.cshtml",
+              "RelativeToolTip": "GiveAid.Web\\Views\\Donation\\Donate.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T13:55:05.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DonationCreateDto.cs",
+              "DocumentMoniker": "D:\\Projects\\Dot Net Core\\MVC CORE\\GiveAid\\GiveAid.Application\\DTOs\\DonationCreateDto.cs",
+              "RelativeDocumentMoniker": "GiveAid.Application\\DTOs\\DonationCreateDto.cs",
+              "ToolTip": "D:\\Projects\\Dot Net Core\\MVC CORE\\GiveAid\\GiveAid.Application\\DTOs\\DonationCreateDto.cs",
+              "RelativeToolTip": "GiveAid.Application\\DTOs\\DonationCreateDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwBcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:55:05.761Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

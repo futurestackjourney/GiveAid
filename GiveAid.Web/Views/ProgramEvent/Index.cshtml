@@ -1,0 +1,61 @@
+﻿@model IEnumerable<GiveAid.Application.DTOs.ProgramEventListDto>
+
+@{
+    ViewData["Title"] = "Program Events";
+}
+
+<div class="custom-container pb-5">
+    @if (!Model.Any())
+    {
+        <p>No upcoming events available at the moment.</p>
+    }
+    else
+    {
+
+        <h2 class="section-title pt-9 animate-on-scroll animate-left">Upcoming Program Events</h2>
+        <p class="section-title-second animate-on-scroll animate-left">Join us as we bring hope, action, and change to communities.</p>
+
+
+        @* TempData Alerts *@
+        @if (TempData["success"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show " role="alert">
+        @TempData["success"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+@if (TempData["warning"] != null)
+{
+    <div class="alert alert-warning alert-dismissible fade show " role="alert">
+        @TempData["warning"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+
+        <div class="custom-card-grid-3">
+            @foreach (var evt in Model)
+            {
+                <div class="custom-card animate-on-scroll animate-bottom">
+                    @if (!string.IsNullOrEmpty(evt.ImageUrl))
+                    {
+                        <img src="@evt.ImageUrl" class="card-img-top animate-on-scroll animate-bottom" alt="@evt.Title" style="width:330px; object-fit:cover; border-radius:8px;" />
+                    }
+                    <h3 class="animate-on-scroll animate-left">@evt.Title</h3>
+                    <p class="animate-on-scroll animate-left">@evt.Description</p>
+                    <p class="text-muted animate-on-scroll animate-left"><strong>Date:</strong> @evt.EventDate.ToString("yyyy-MM-dd")</p>
+
+                    <form asp-action="SendInterest" method="post">
+                        <input type="hidden" name="eventId" value="@evt.Id" />
+                        <button type="submit" class="btn-small btn-pri animate-on-scroll animate-bottom" data-auth-check>
+                            I'm Interested
+                        </button>
+                    </form>
+
+                    @* <p><strong>@evt.InterestCount</strong> people are interested in this event</p> *@
+                </div>
+            }
+        </div>
+    }
+</div>

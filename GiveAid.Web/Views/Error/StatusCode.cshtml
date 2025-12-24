@@ -1,0 +1,68 @@
+﻿@{
+    Layout = "_NewLayout";
+    int code = ViewBag.StatusCode ?? 0;
+
+    string title = "Unexpected Error";
+    string subtitle = "Something went wrong. Please try again.";
+
+    switch (code)
+    {
+        case 400:
+            title = "Bad Request";
+            subtitle = "Your request could not be processed.";
+            break;
+        case 401:
+            title = "Unauthorized";
+            subtitle = "You must log in to access this page.";
+            break;
+        case 403:
+            title = "Access Denied";
+            subtitle = "You do not have permission to view this page.";
+            break;
+        case 404:
+            title = "Page Not Found";
+            subtitle = "The page you are looking for does not exist.";
+            break;
+        default:
+            title = "Something went wrong";
+            subtitle = "An unexpected error has occurred.";
+            break;
+    }
+}
+
+<style>
+    .error-title {
+        color: #1ABC9C;
+        font-size: 28px;
+        margin-bottom: 4px;
+    }
+
+    .error-subtitle {
+        color: #000005;
+        font-size: 14px;
+        margin-bottom: 4px;
+    }
+
+    .error-code {
+        color: #1ABC9C;
+        font-size: 14px;
+        margin-bottom: 8px;
+    }
+</style>
+
+<div class="custom-container d-flex justify-content-center align-items-center" style="height:100vh;">
+    <div class="text-center">
+        <div>
+            <img src="~/images/somethingwentwrong.png" width="300" alt="Error Image" />
+        </div>
+
+        <h1 class="error-title">@title</h1>
+        <p class="error-subtitle">@subtitle</p>
+
+        <p class="error-code">Error Code: <span>@code</span></p>
+
+        <a asp-controller="Auth" asp-action="Login" class="btn-small btn-pri">
+            Back to Home
+        </a>
+    </div>
+</div>

@@ -1,0 +1,55 @@
+﻿@model GiveAid.Application.DTOs.ProgramEventUpdateDto
+
+@{
+    ViewData["Title"] = "Edit Program Event";
+}
+
+<h2>Edit Program Event</h2>
+
+<form asp-action="Edit" enctype="multipart/form-data" method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="mb-3">
+        <label asp-for="Title" class="form-label"></label>
+        <input asp-for="Title" class="form-control" />
+        <span asp-validation-for="Title" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Description" class="form-label"></label>
+        <textarea asp-for="Description" class="form-control"></textarea>
+        <span asp-validation-for="Description" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="EventDate" class="form-label"></label>
+        <input asp-for="EventDate" type="date" class="form-control" />
+        <span asp-validation-for="EventDate" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label>Current Image</label><br />
+        @if (!string.IsNullOrEmpty(Model.OldImageUrl))
+        {
+            <img src="@Model.OldImageUrl" alt="@Model.Title" style="height:60px" />
+        }
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="ImageFile" class="form-label">Change Image (optional)</label>
+        <input asp-for="ImageFile" type="file" class="form-control" />
+        <span asp-validation-for="ImageFile" class="text-danger"></span>
+    </div>
+
+    <div class="form-check mb-3">
+        <input asp-for="IsDeleted" class="form-check-input" />
+        <label asp-for="IsDeleted" class="form-check-label">Soft Delete</label>
+    </div>
+
+    <button type="submit" class="btn btn-success">Update</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

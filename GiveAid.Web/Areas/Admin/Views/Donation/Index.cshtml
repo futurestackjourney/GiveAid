@@ -1,0 +1,104 @@
+﻿@model GiveAid.Application.DTOs.AdminDonationFilter
+
+
+<h2>Donations</h2>
+
+<form method="get" class="row g-3 mb-3">
+
+    <div class="col-md-3">
+        <label>Start Date</label>
+        <input type="date" name="startDate" value="@Model.StartDate?.ToString("yyyy-MM-dd")" class="form-control" />
+    </div>
+
+    <div class="col-md-3">
+        <label>End Date</label>
+        <input type="date" name="endDate" value="@Model.EndDate?.ToString("yyyy-MM-dd")" class="form-control" />
+    </div>
+
+    <div class="col-md-3">
+        <label>User</label>
+        <input type="text" name="userName" value="@Model.UserName" class="form-control" placeholder="Search by user name" />
+    </div>
+
+    <div class="col-md-3">
+        <label>Cause</label>
+        <select name="causeId" class="form-control">
+            <option value="">All Causes</option>
+            @foreach (var c in Model.Causes)
+            {
+                <option value="@c.Id" selected="@(Model.CauseId == c.Id)">
+                    @c.Name
+                </option>
+            }
+        </select>
+    </div>
+
+    @* <div class="col-12">
+        <button class="btn btn-primary">Filter</button>
+    </div> *@
+
+</form>
+
+
+ <table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Donated At</th>
+            <th>User</th>
+            <th>Cause</th>
+            <th>Amount</th>
+            <th>Transaction</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var d in Model.Donations)
+        {
+            <tr>
+                <td>@d.DonatedAt.ToString("yyyy-MM-dd")</td>
+                <td>@d.UserName</td>
+                <td>@d.CauseName</td>
+                <td>@d.Amount.ToString("C")</td>
+                <td>@d.TransactionId</td>
+            </tr>
+        }
+    </tbody>
+</table> 
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const startDateInput = document.querySelector('input[name="startDate"]');
+        const endDateInput = document.querySelector('input[name="endDate"]');
+        const userNameInput = document.querySelector('input[name="userName"]');
+        const causeSelect = document.querySelector('select[name="causeId"]');
+
+        const form = document.querySelector('form');
+
+        // Function to fetch filtered donations
+        async function fetchDonations() {
+            const params = new URLSearchParams();
+            if (startDateInput.value) params.append('startDate', startDateInput.value);
+            if (endDateInput.value) params.append('endDate', endDateInput.value);
+            if (userNameInput.value) params.append('userName', userNameInput.value);
+            if (causeSelect.value) params.append('causeId', causeSelect.value);
+
+            const response = await fetch(`/Admin/Donation/Index?${params.toString()}`, {
+                headers: { 'X-Requested-With': 'XMLHttpRequest' }
+            });
+
+            const html = await response.text();
+            // Replace the table body with new content
+            const parser = new DOMParser();
+            const doc = parser.parseFromString(html, 'text/html');
+            const newTable = doc.querySelector('table tbody');
+            document.querySelector('table tbody').innerHTML = newTable.innerHTML;
+        }
+
+        // Add event listeners for live filtering
+        [startDateInput, endDateInput, userNameInput, causeSelect].forEach(el => {
+            el.addEventListener('input', fetchDonations);
+            el.addEventListener('change', fetchDonations); // For dropdown
+        });
+
+    });
+</script>

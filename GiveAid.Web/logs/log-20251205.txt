@@ -1,0 +1,888 @@
+2025-12-05 19:17:41.345 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-05 19:17:41.454 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-05 19:17:45.611 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert.
+2025-12-05 19:17:56.474 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-05 19:17:56.550 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-05 19:17:57.218 [INF] <<< RESPONSE: GET / | Status: 200 | 668ms | Client: ::1
+2025-12-05 19:17:57.230 [INF] HTTP GET / responded 200 in 736.0859 ms
+2025-12-05 19:17:57.248 [INF] >>> REQUEST: GET /images/logo.png | Client: ::1
+2025-12-05 19:17:57.248 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-05 19:17:57.248 [INF] >>> REQUEST: GET /lib/bootstrap/dist/css/bootstrap.min.css | Client: ::1
+2025-12-05 19:17:57.248 [INF] >>> REQUEST: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Client: ::1
+2025-12-05 19:17:57.257 [INF] <<< RESPONSE: GET / | Status: 200 | 809ms | Client: ::1
+2025-12-05 19:17:57.264 [INF] HTTP GET /images/logo.png responded 304 in 7.4879 ms
+2025-12-05 19:17:57.264 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 304 in 1.4542 ms
+2025-12-05 19:17:57.264 [INF] HTTP GET /css/site.css responded 304 in 4.8175 ms
+2025-12-05 19:17:57.265 [INF] HTTP GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png responded 304 in 0.3427 ms
+2025-12-05 19:17:57.278 [INF] <<< RESPONSE: GET /images/logo.png | Status: 304 | 29ms | Client: ::1
+2025-12-05 19:17:57.291 [INF] >>> REQUEST: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Client: ::1
+2025-12-05 19:17:57.292 [INF] >>> REQUEST: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Client: ::1
+2025-12-05 19:17:57.292 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/css/bootstrap.min.css | Status: 304 | 44ms | Client: ::1
+2025-12-05 19:17:57.292 [INF] >>> REQUEST: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Client: ::1
+2025-12-05 19:17:57.293 [INF] >>> REQUEST: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Client: ::1
+2025-12-05 19:17:57.299 [INF] <<< RESPONSE: GET /css/site.css | Status: 304 | 51ms | Client: ::1
+2025-12-05 19:17:57.304 [INF] >>> REQUEST: GET /lib/jquery/dist/jquery.min.js | Client: ::1
+2025-12-05 19:17:57.306 [INF] <<< RESPONSE: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Status: 304 | 58ms | Client: ::1
+2025-12-05 19:17:57.310 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-05 19:17:57.313 [INF] HTTP GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png responded 304 in 0.3243 ms
+2025-12-05 19:17:57.317 [INF] HTTP GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png responded 304 in 0.4897 ms
+2025-12-05 19:17:57.325 [INF] HTTP GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png responded 304 in 0.3809 ms
+2025-12-05 19:17:57.329 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 304 in 0.2333 ms
+2025-12-05 19:17:57.334 [INF] >>> REQUEST: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Client: ::1
+2025-12-05 19:17:57.338 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 304 in 0.3229 ms
+2025-12-05 19:17:57.342 [INF] >>> REQUEST: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Client: ::1
+2025-12-05 19:17:57.346 [INF] HTTP GET /js/site.js responded 304 in 0.2658 ms
+2025-12-05 19:17:57.355 [INF] <<< RESPONSE: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Status: 304 | 63ms | Client: ::1
+2025-12-05 19:17:57.363 [INF] <<< RESPONSE: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Status: 304 | 71ms | Client: ::1
+2025-12-05 19:17:57.372 [INF] <<< RESPONSE: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Status: 304 | 79ms | Client: ::1
+2025-12-05 19:17:57.381 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Status: 304 | 87ms | Client: ::1
+2025-12-05 19:17:57.387 [INF] HTTP GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png responded 304 in 0.3584 ms
+2025-12-05 19:17:57.397 [INF] <<< RESPONSE: GET /lib/jquery/dist/jquery.min.js | Status: 304 | 93ms | Client: ::1
+2025-12-05 19:17:57.403 [INF] HTTP GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png responded 304 in 0.3008 ms
+2025-12-05 19:17:57.413 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 102ms | Client: ::1
+2025-12-05 19:17:57.423 [INF] >>> REQUEST: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Client: ::1
+2025-12-05 19:17:57.424 [INF] >>> REQUEST: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Client: ::1
+2025-12-05 19:17:57.426 [INF] >>> REQUEST: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Client: ::1
+2025-12-05 19:17:57.431 [INF] >>> REQUEST: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Client: ::1
+2025-12-05 19:17:57.441 [INF] <<< RESPONSE: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Status: 304 | 107ms | Client: ::1
+2025-12-05 19:17:57.447 [INF] >>> REQUEST: GET /images/orphans.jpg | Client: ::1
+2025-12-05 19:17:57.457 [INF] <<< RESPONSE: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Status: 304 | 114ms | Client: ::1
+2025-12-05 19:17:57.461 [INF] >>> REQUEST: GET /images/flood.jpg | Client: ::1
+2025-12-05 19:17:57.466 [INF] HTTP GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png responded 304 in 0.8113 ms
+2025-12-05 19:17:57.471 [INF] HTTP GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg responded 304 in 0.4748 ms
+2025-12-05 19:17:57.475 [INF] HTTP GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg responded 304 in 0.3207 ms
+2025-12-05 19:17:57.480 [INF] HTTP GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg responded 304 in 0.3285 ms
+2025-12-05 19:17:57.485 [INF] >>> REQUEST: GET /images/education.jpg | Client: ::1
+2025-12-05 19:17:57.490 [INF] HTTP GET /images/orphans.jpg responded 304 in 0.3187 ms
+2025-12-05 19:17:57.495 [INF] >>> REQUEST: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Client: ::1
+2025-12-05 19:17:57.498 [INF] HTTP GET /images/flood.jpg responded 304 in 0.3524 ms
+2025-12-05 19:17:57.509 [INF] <<< RESPONSE: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Status: 304 | 86ms | Client: ::1
+2025-12-05 19:17:57.519 [INF] <<< RESPONSE: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Status: 304 | 95ms | Client: ::1
+2025-12-05 19:17:57.529 [INF] <<< RESPONSE: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Status: 304 | 103ms | Client: ::1
+2025-12-05 19:17:57.539 [INF] <<< RESPONSE: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Status: 304 | 107ms | Client: ::1
+2025-12-05 19:17:57.544 [INF] HTTP GET /images/education.jpg responded 304 in 0.2912 ms
+2025-12-05 19:17:57.553 [INF] <<< RESPONSE: GET /images/orphans.jpg | Status: 304 | 105ms | Client: ::1
+2025-12-05 19:17:57.558 [INF] HTTP GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg responded 304 in 0.3393 ms
+2025-12-05 19:17:57.589 [INF] <<< RESPONSE: GET /images/flood.jpg | Status: 304 | 127ms | Client: ::1
+2025-12-05 19:17:57.593 [INF] >>> REQUEST: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Client: ::1
+2025-12-05 19:17:57.598 [INF] >>> REQUEST: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Client: ::1
+2025-12-05 19:17:57.601 [INF] >>> REQUEST: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Client: ::1
+2025-12-05 19:17:57.614 [INF] <<< RESPONSE: GET /images/education.jpg | Status: 304 | 129ms | Client: ::1
+2025-12-05 19:17:57.630 [INF] <<< RESPONSE: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Status: 304 | 134ms | Client: ::1
+2025-12-05 19:17:57.639 [INF] HTTP GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg responded 304 in 0.4174 ms
+2025-12-05 19:17:57.643 [INF] HTTP GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg responded 304 in 0.2738 ms
+2025-12-05 19:17:57.648 [INF] HTTP GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg responded 304 in 0.5321 ms
+2025-12-05 19:17:57.659 [INF] >>> REQUEST: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Client: ::1
+2025-12-05 19:17:57.662 [INF] <<< RESPONSE: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Status: 304 | 68ms | Client: ::1
+2025-12-05 19:17:57.672 [INF] <<< RESPONSE: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Status: 304 | 73ms | Client: ::1
+2025-12-05 19:17:57.680 [INF] <<< RESPONSE: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Status: 304 | 78ms | Client: ::1
+2025-12-05 19:17:57.716 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 32.0255 ms
+2025-12-05 19:17:57.726 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Status: 200 | 66ms | Client: ::1
+2025-12-05 19:17:57.742 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-05 19:17:57.751 [INF] HTTP GET /js/site.js responded 200 in 4.7063 ms
+2025-12-05 19:17:57.760 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 17ms | Client: ::1
+2025-12-05 19:17:57.847 [INF] >>> REQUEST: GET /images/headlogo.png | Client: ::1
+2025-12-05 19:17:57.860 [INF] >>> REQUEST: GET /images/headlogo.png | Client: ::1
+2025-12-05 19:17:57.865 [INF] <<< RESPONSE: GET /images/headlogo.png | Status: 404 | 4ms | Client: ::1
+2025-12-05 19:17:57.870 [INF] HTTP GET /images/headlogo.png responded 404 in 18.3584 ms
+2025-12-05 19:17:57.880 [INF] <<< RESPONSE: GET /images/headlogo.png | Status: 404 | 32ms | Client: ::1
+2025-12-05 19:17:59.918 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-05 19:17:59.933 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-05 19:18:00.019 [INF] <<< RESPONSE: GET / | Status: 200 | 85ms | Client: ::1
+2025-12-05 19:18:00.024 [INF] HTTP GET / responded 200 in 101.1084 ms
+2025-12-05 19:18:00.047 [INF] <<< RESPONSE: GET / | Status: 200 | 128ms | Client: ::1
+2025-12-05 19:18:00.055 [INF] >>> REQUEST: GET /lib/bootstrap/dist/css/bootstrap.min.css | Client: ::1
+2025-12-05 19:18:00.070 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-05 19:18:00.070 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 6.5117 ms
+2025-12-05 19:18:00.071 [INF] >>> REQUEST: GET /images/logo.png | Client: ::1
+2025-12-05 19:18:00.072 [INF] >>> REQUEST: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Client: ::1
+2025-12-05 19:18:00.075 [INF] HTTP GET /css/site.css responded 200 in 2.1180 ms
+2025-12-05 19:18:00.076 [INF] >>> REQUEST: GET /lib/jquery/dist/jquery.min.js | Client: ::1
+2025-12-05 19:18:00.076 [INF] >>> REQUEST: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Client: ::1
+2025-12-05 19:18:00.076 [INF] >>> REQUEST: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Client: ::1
+2025-12-05 19:18:00.077 [INF] >>> REQUEST: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Client: ::1
+2025-12-05 19:18:00.081 [INF] >>> REQUEST: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Client: ::1
+2025-12-05 19:18:00.081 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/css/bootstrap.min.css | Status: 200 | 26ms | Client: ::1
+2025-12-05 19:18:00.088 [INF] >>> REQUEST: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Client: ::1
+2025-12-05 19:18:00.088 [INF] >>> REQUEST: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Client: ::1
+2025-12-05 19:18:00.094 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 24ms | Client: ::1
+2025-12-05 19:18:00.099 [INF] >>> REQUEST: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Client: ::1
+2025-12-05 19:18:00.102 [INF] >>> REQUEST: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Client: ::1
+2025-12-05 19:18:00.106 [INF] >>> REQUEST: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Client: ::1
+2025-12-05 19:18:00.110 [INF] >>> REQUEST: GET /images/flood.jpg | Client: ::1
+2025-12-05 19:18:00.113 [INF] HTTP GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png responded 200 in 1.0660 ms
+2025-12-05 19:18:00.116 [INF] >>> REQUEST: GET /images/orphans.jpg | Client: ::1
+2025-12-05 19:18:00.125 [INF] HTTP GET /images/logo.png responded 200 in 40.4379 ms
+2025-12-05 19:18:00.131 [INF] HTTP GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png responded 200 in 29.5172 ms
+2025-12-05 19:18:00.138 [INF] >>> REQUEST: GET /images/education.jpg | Client: ::1
+2025-12-05 19:18:00.139 [INF] >>> REQUEST: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Client: ::1
+2025-12-05 19:18:00.144 [INF] >>> REQUEST: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Client: ::1
+2025-12-05 19:18:00.144 [INF] >>> REQUEST: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Client: ::1
+2025-12-05 19:18:00.148 [INF] >>> REQUEST: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Client: ::1
+2025-12-05 19:18:00.157 [INF] <<< RESPONSE: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Status: 200 | 76ms | Client: ::1
+2025-12-05 19:18:00.174 [INF] <<< RESPONSE: GET /images/logo.png | Status: 200 | 102ms | Client: ::1
+2025-12-05 19:18:00.217 [INF] HTTP GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png responded 200 in 129.2614 ms
+2025-12-05 19:18:00.195 [INF] HTTP GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png responded 200 in 90.3580 ms
+2025-12-05 19:18:00.200 [INF] HTTP GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png responded 200 in 80.9896 ms
+2025-12-05 19:18:00.202 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 105.2933 ms
+2025-12-05 19:18:00.188 [INF] <<< RESPONSE: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Status: 200 | 111ms | Client: ::1
+2025-12-05 19:18:00.226 [INF] <<< RESPONSE: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Status: 200 | 154ms | Client: ::1
+2025-12-05 19:18:00.234 [INF] <<< RESPONSE: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Status: 200 | 157ms | Client: ::1
+2025-12-05 19:18:00.242 [INF] <<< RESPONSE: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Status: 200 | 154ms | Client: ::1
+2025-12-05 19:18:00.254 [INF] <<< RESPONSE: GET /lib/jquery/dist/jquery.min.js | Status: 200 | 177ms | Client: ::1
+2025-12-05 19:18:00.310 [INF] HTTP GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png responded 200 in 201.8305 ms
+2025-12-05 19:18:00.320 [INF] <<< RESPONSE: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Status: 200 | 243ms | Client: ::1
+2025-12-05 19:18:00.332 [INF] HTTP GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png responded 200 in 208.2657 ms
+2025-12-05 19:18:00.339 [INF] <<< RESPONSE: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Status: 200 | 250ms | Client: ::1
+2025-12-05 19:18:00.350 [INF] >>> REQUEST: GET /images/hero-bg.jpg | Client: ::1
+2025-12-05 19:18:00.353 [INF] HTTP GET /images/hero-bg.jpg responded 304 in 0.2547 ms
+2025-12-05 19:18:00.365 [INF] <<< RESPONSE: GET /images/hero-bg.jpg | Status: 304 | 15ms | Client: ::1
+2025-12-05 19:18:00.430 [INF] HTTP GET /images/education.jpg responded 200 in 239.8752 ms
+2025-12-05 19:18:00.437 [INF] <<< RESPONSE: GET /images/education.jpg | Status: 200 | 299ms | Client: ::1
+2025-12-05 19:18:00.467 [INF] HTTP GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg responded 200 in 273.7145 ms
+2025-12-05 19:18:00.491 [INF] <<< RESPONSE: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Status: 200 | 351ms | Client: ::1
+2025-12-05 19:18:00.497 [INF] HTTP GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg responded 200 in 288.9995 ms
+2025-12-05 19:18:00.497 [INF] HTTP GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg responded 200 in 358.5913 ms
+2025-12-05 19:18:00.503 [INF] HTTP GET /images/flood.jpg responded 200 in 356.8374 ms
+2025-12-05 19:18:00.508 [INF] HTTP GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg responded 200 in 373.0584 ms
+2025-12-05 19:18:00.508 [INF] HTTP GET /images/orphans.jpg responded 200 in 345.3968 ms
+2025-12-05 19:18:00.530 [INF] HTTP GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg responded 200 in 329.5231 ms
+2025-12-05 19:18:00.533 [INF] <<< RESPONSE: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Status: 200 | 385ms | Client: ::1
+2025-12-05 19:18:00.540 [INF] <<< RESPONSE: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Status: 200 | 438ms | Client: ::1
+2025-12-05 19:18:00.540 [INF] HTTP GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg responded 200 in 334.5700 ms
+2025-12-05 19:18:00.546 [INF] <<< RESPONSE: GET /images/flood.jpg | Status: 200 | 435ms | Client: ::1
+2025-12-05 19:18:00.553 [INF] <<< RESPONSE: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Status: 200 | 454ms | Client: ::1
+2025-12-05 19:18:00.559 [INF] <<< RESPONSE: GET /images/orphans.jpg | Status: 200 | 442ms | Client: ::1
+2025-12-05 19:18:00.567 [INF] <<< RESPONSE: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Status: 200 | 422ms | Client: ::1
+2025-12-05 19:18:00.576 [INF] <<< RESPONSE: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Status: 200 | 431ms | Client: ::1
+2025-12-05 19:18:00.616 [INF] HTTP GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg responded 200 in 473.2703 ms
+2025-12-05 19:18:00.623 [INF] <<< RESPONSE: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Status: 200 | 517ms | Client: ::1
+2025-12-05 19:18:28.180 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-05 19:18:28.186 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-05 19:18:28.227 [INF] <<< RESPONSE: GET / | Status: 200 | 41ms | Client: ::1
+2025-12-05 19:18:28.232 [INF] HTTP GET / responded 200 in 46.5410 ms
+2025-12-05 19:18:28.257 [INF] <<< RESPONSE: GET / | Status: 200 | 76ms | Client: ::1
+2025-12-05 19:18:28.307 [INF] >>> REQUEST: GET /images/hero-bg.jpg | Client: ::1
+2025-12-05 19:18:28.394 [INF] HTTP GET /images/hero-bg.jpg responded 200 in 83.0237 ms
+2025-12-05 19:18:28.403 [INF] <<< RESPONSE: GET /images/hero-bg.jpg | Status: 200 | 95ms | Client: ::1
+2025-12-05 19:19:07.085 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:19:07.094 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:19:07.276 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 182ms | Client: ::1
+2025-12-05 19:19:07.281 [INF] HTTP GET /Auth/Register responded 200 in 190.5835 ms
+2025-12-05 19:19:07.291 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 206ms | Client: ::1
+2025-12-05 19:19:07.297 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:19:07.304 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:19:07.343 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 39ms | Client: ::1
+2025-12-05 19:19:07.348 [INF] HTTP GET /Auth/Register responded 200 in 47.1876 ms
+2025-12-05 19:19:07.357 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 60ms | Client: ::1
+2025-12-05 19:19:07.389 [INF] >>> REQUEST: GET /lib/jquery-validation/dist/jquery.validate.min.js | Client: ::1
+2025-12-05 19:19:07.390 [INF] >>> REQUEST: GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js | Client: ::1
+2025-12-05 19:19:07.395 [INF] HTTP GET /lib/jquery-validation/dist/jquery.validate.min.js responded 304 in 1.3841 ms
+2025-12-05 19:19:07.399 [INF] HTTP GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js responded 304 in 0.3553 ms
+2025-12-05 19:19:07.404 [INF] <<< RESPONSE: GET /lib/jquery-validation/dist/jquery.validate.min.js | Status: 304 | 15ms | Client: ::1
+2025-12-05 19:19:07.414 [INF] <<< RESPONSE: GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js | Status: 304 | 23ms | Client: ::1
+2025-12-05 19:19:07.415 [INF] >>> REQUEST: GET /images/b3.jpg | Client: ::1
+2025-12-05 19:19:07.426 [INF] HTTP GET /images/b3.jpg responded 304 in 0.2277 ms
+2025-12-05 19:19:07.436 [INF] <<< RESPONSE: GET /images/b3.jpg | Status: 304 | 20ms | Client: ::1
+2025-12-05 19:19:07.439 [INF] >>> REQUEST: GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js | Client: ::1
+2025-12-05 19:19:07.445 [INF] HTTP GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js responded 200 in 1.5543 ms
+2025-12-05 19:19:07.456 [INF] <<< RESPONSE: GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js | Status: 200 | 16ms | Client: ::1
+2025-12-05 19:19:21.943 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-05 19:19:21.949 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-05 19:19:22.040 [WRN] Register failed. ModelState invalid for Email: herren.gmi@gmail.com
+2025-12-05 19:19:22.053 [INF] <<< RESPONSE: POST /Auth/Register | Status: 200 | 104ms | Client: ::1
+2025-12-05 19:19:22.058 [INF] HTTP POST /Auth/Register responded 200 in 110.6654 ms
+2025-12-05 19:19:22.069 [INF] <<< RESPONSE: POST /Auth/Register | Status: 200 | 126ms | Client: ::1
+2025-12-05 19:19:22.091 [INF] >>> REQUEST: GET /lib/jquery-validation/dist/jquery.validate.min.js | Client: ::1
+2025-12-05 19:19:22.099 [INF] HTTP GET /lib/jquery-validation/dist/jquery.validate.min.js responded 200 in 2.7222 ms
+2025-12-05 19:19:22.113 [INF] <<< RESPONSE: GET /lib/jquery-validation/dist/jquery.validate.min.js | Status: 200 | 22ms | Client: ::1
+2025-12-05 19:19:22.125 [INF] >>> REQUEST: GET /images/b3.jpg | Client: ::1
+2025-12-05 19:19:22.151 [INF] HTTP GET /images/b3.jpg responded 200 in 20.9950 ms
+2025-12-05 19:19:22.158 [INF] <<< RESPONSE: GET /images/b3.jpg | Status: 200 | 33ms | Client: ::1
+2025-12-05 19:21:55.234 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-05 19:21:55.238 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-05 19:21:55.248 [WRN] Register failed. ModelState invalid for Email: herren.gmi@gmail.com
+2025-12-05 19:21:55.260 [INF] <<< RESPONSE: POST /Auth/Register | Status: 200 | 21ms | Client: ::1
+2025-12-05 19:21:55.264 [INF] HTTP POST /Auth/Register responded 200 in 25.5049 ms
+2025-12-05 19:21:55.275 [INF] <<< RESPONSE: POST /Auth/Register | Status: 200 | 41ms | Client: ::1
+2025-12-05 19:21:58.875 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-05 19:21:58.893 [INF] HTTP GET /Donation/Donate responded 302 in 15.0456 ms
+2025-12-05 19:21:58.903 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 28ms | Client: ::1
+2025-12-05 19:21:58.912 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-05 19:21:58.917 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-05 19:21:58.925 [INF] Login page visited.
+2025-12-05 19:21:58.963 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 46ms | Client: ::1
+2025-12-05 19:21:58.967 [INF] HTTP GET /Auth/Login responded 200 in 50.9231 ms
+2025-12-05 19:21:58.977 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 65ms | Client: ::1
+2025-12-05 19:22:02.019 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-05 19:22:02.025 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-05 19:22:02.058 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 33ms | Client: ::1
+2025-12-05 19:22:02.063 [INF] HTTP GET /PartnerCompany responded 200 in 39.5493 ms
+2025-12-05 19:22:02.073 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 53ms | Client: ::1
+2025-12-05 19:22:02.075 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-05 19:22:02.080 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-05 19:22:02.091 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 10ms | Client: ::1
+2025-12-05 19:22:02.095 [INF] HTTP GET /PartnerCompany responded 200 in 15.1518 ms
+2025-12-05 19:22:02.106 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 30ms | Client: ::1
+2025-12-05 19:22:02.127 [INF] >>> REQUEST: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Client: ::1
+2025-12-05 19:22:02.136 [INF] HTTP GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png responded 200 in 4.9662 ms
+2025-12-05 19:22:02.138 [INF] >>> REQUEST: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Client: ::1
+2025-12-05 19:22:02.141 [INF] >>> REQUEST: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Client: ::1
+2025-12-05 19:22:02.141 [INF] >>> REQUEST: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Client: ::1
+2025-12-05 19:22:02.143 [INF] <<< RESPONSE: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Status: 200 | 16ms | Client: ::1
+2025-12-05 19:22:02.147 [INF] >>> REQUEST: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Client: ::1
+2025-12-05 19:22:02.147 [INF] >>> REQUEST: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Client: ::1
+2025-12-05 19:22:02.148 [INF] >>> REQUEST: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Client: ::1
+2025-12-05 19:22:02.153 [INF] HTTP GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png responded 200 in 2.1836 ms
+2025-12-05 19:22:02.157 [INF] HTTP GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png responded 200 in 1.7495 ms
+2025-12-05 19:22:02.160 [INF] HTTP GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png responded 200 in 13.1790 ms
+2025-12-05 19:22:02.166 [INF] HTTP GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png responded 200 in 1.8719 ms
+2025-12-05 19:22:02.167 [INF] HTTP GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png responded 200 in 1.1591 ms
+2025-12-05 19:22:02.172 [INF] HTTP GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png responded 200 in 10.7788 ms
+2025-12-05 19:22:02.172 [INF] <<< RESPONSE: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Status: 200 | 31ms | Client: ::1
+2025-12-05 19:22:02.180 [INF] <<< RESPONSE: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Status: 200 | 38ms | Client: ::1
+2025-12-05 19:22:02.189 [INF] <<< RESPONSE: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Status: 200 | 50ms | Client: ::1
+2025-12-05 19:22:02.194 [INF] <<< RESPONSE: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Status: 200 | 47ms | Client: ::1
+2025-12-05 19:22:02.204 [INF] <<< RESPONSE: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Status: 200 | 56ms | Client: ::1
+2025-12-05 19:22:02.213 [INF] <<< RESPONSE: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Status: 200 | 66ms | Client: ::1
+2025-12-05 19:22:03.266 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:22:03.271 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:22:03.281 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 9ms | Client: ::1
+2025-12-05 19:22:03.285 [INF] HTTP GET /Auth/Register responded 200 in 14.0513 ms
+2025-12-05 19:22:03.295 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 28ms | Client: ::1
+2025-12-05 19:22:03.298 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:22:03.304 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:22:03.314 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 9ms | Client: ::1
+2025-12-05 19:22:03.320 [INF] HTTP GET /Auth/Register responded 200 in 16.2345 ms
+2025-12-05 19:22:03.332 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 34ms | Client: ::1
+2025-12-05 19:24:13.816 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:24:13.821 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:24:13.855 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 33ms | Client: ::1
+2025-12-05 19:24:13.860 [INF] HTTP GET /Auth/Register responded 200 in 39.3984 ms
+2025-12-05 19:24:13.868 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 52ms | Client: ::1
+2025-12-05 19:25:09.794 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-05 19:25:09.886 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-05 19:25:12.509 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-05 19:25:12.578 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-05 19:25:13.109 [INF] <<< RESPONSE: GET / | Status: 200 | 531ms | Client: ::1
+2025-12-05 19:25:13.119 [INF] HTTP GET / responded 200 in 596.0836 ms
+2025-12-05 19:25:13.134 [INF] <<< RESPONSE: GET / | Status: 200 | 641ms | Client: ::1
+2025-12-05 19:25:13.137 [INF] >>> REQUEST: GET /lib/bootstrap/dist/css/bootstrap.min.css | Client: ::1
+2025-12-05 19:25:13.137 [INF] >>> REQUEST: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Client: ::1
+2025-12-05 19:25:13.137 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-05 19:25:13.137 [INF] >>> REQUEST: GET /images/logo.png | Client: ::1
+2025-12-05 19:25:13.162 [INF] HTTP GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png responded 200 in 16.0821 ms
+2025-12-05 19:25:13.162 [INF] HTTP GET /css/site.css responded 200 in 12.5898 ms
+2025-12-05 19:25:13.162 [INF] HTTP GET /images/logo.png responded 200 in 9.4494 ms
+2025-12-05 19:25:13.162 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 19.1814 ms
+2025-12-05 19:25:13.171 [INF] <<< RESPONSE: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Status: 200 | 34ms | Client: ::1
+2025-12-05 19:25:13.173 [INF] >>> REQUEST: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Client: ::1
+2025-12-05 19:25:13.173 [INF] >>> REQUEST: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Client: ::1
+2025-12-05 19:25:13.173 [INF] >>> REQUEST: GET /lib/jquery/dist/jquery.min.js | Client: ::1
+2025-12-05 19:25:13.173 [INF] >>> REQUEST: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Client: ::1
+2025-12-05 19:25:13.173 [INF] >>> REQUEST: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Client: ::1
+2025-12-05 19:25:13.179 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 41ms | Client: ::1
+2025-12-05 19:25:13.187 [INF] <<< RESPONSE: GET /images/logo.png | Status: 200 | 50ms | Client: ::1
+2025-12-05 19:25:13.197 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/css/bootstrap.min.css | Status: 200 | 60ms | Client: ::1
+2025-12-05 19:25:13.205 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-05 19:25:13.211 [INF] HTTP GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png responded 200 in 3.6641 ms
+2025-12-05 19:25:13.216 [INF] >>> REQUEST: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Client: ::1
+2025-12-05 19:25:13.219 [INF] >>> REQUEST: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Client: ::1
+2025-12-05 19:25:13.219 [INF] >>> REQUEST: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Client: ::1
+2025-12-05 19:25:13.222 [INF] >>> REQUEST: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Client: ::1
+2025-12-05 19:25:13.226 [INF] >>> REQUEST: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Client: ::1
+2025-12-05 19:25:13.231 [INF] >>> REQUEST: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Client: ::1
+2025-12-05 19:25:13.236 [INF] >>> REQUEST: GET /images/flood.jpg | Client: ::1
+2025-12-05 19:25:13.246 [INF] <<< RESPONSE: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Status: 200 | 72ms | Client: ::1
+2025-12-05 19:25:13.251 [INF] HTTP GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png responded 200 in 1.0630 ms
+2025-12-05 19:25:13.256 [INF] >>> REQUEST: GET /images/orphans.jpg | Client: ::1
+2025-12-05 19:25:13.262 [INF] >>> REQUEST: GET /images/education.jpg | Client: ::1
+2025-12-05 19:25:13.266 [INF] >>> REQUEST: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Client: ::1
+2025-12-05 19:25:13.270 [INF] >>> REQUEST: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Client: ::1
+2025-12-05 19:25:13.275 [INF] >>> REQUEST: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Client: ::1
+2025-12-05 19:25:13.279 [INF] >>> REQUEST: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Client: ::1
+2025-12-05 19:25:13.292 [INF] <<< RESPONSE: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Status: 200 | 75ms | Client: ::1
+2025-12-05 19:25:13.307 [INF] HTTP GET /js/site.js responded 200 in 72.1119 ms
+2025-12-05 19:25:13.347 [INF] HTTP GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png responded 200 in 131.7188 ms
+2025-12-05 19:25:13.350 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 132.4778 ms
+2025-12-05 19:25:13.351 [INF] HTTP GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png responded 200 in 96.3014 ms
+2025-12-05 19:25:13.352 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 146ms | Client: ::1
+2025-12-05 19:25:13.355 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 143.2021 ms
+2025-12-05 19:25:13.362 [INF] <<< RESPONSE: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Status: 200 | 188ms | Client: ::1
+2025-12-05 19:25:13.368 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Status: 200 | 194ms | Client: ::1
+2025-12-05 19:25:13.372 [INF] <<< RESPONSE: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Status: 200 | 153ms | Client: ::1
+2025-12-05 19:25:13.384 [INF] >>> REQUEST: GET /images/hero-bg.jpg | Client: ::1
+2025-12-05 19:25:13.396 [INF] <<< RESPONSE: GET /lib/jquery/dist/jquery.min.js | Status: 200 | 223ms | Client: ::1
+2025-12-05 19:25:13.400 [INF] HTTP GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png responded 200 in 196.7067 ms
+2025-12-05 19:25:13.417 [INF] HTTP GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png responded 200 in 157.8645 ms
+2025-12-05 19:25:13.420 [INF] <<< RESPONSE: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Status: 200 | 246ms | Client: ::1
+2025-12-05 19:25:13.427 [INF] <<< RESPONSE: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Status: 200 | 207ms | Client: ::1
+2025-12-05 19:25:13.540 [INF] HTTP GET /images/education.jpg responded 200 in 239.3189 ms
+2025-12-05 19:25:13.568 [INF] HTTP GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg responded 200 in 264.4632 ms
+2025-12-05 19:25:13.575 [INF] HTTP GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg responded 200 in 238.7781 ms
+2025-12-05 19:25:13.584 [INF] HTTP GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg responded 200 in 315.5425 ms
+2025-12-05 19:25:13.586 [INF] <<< RESPONSE: GET /images/education.jpg | Status: 200 | 324ms | Client: ::1
+2025-12-05 19:25:13.599 [INF] <<< RESPONSE: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Status: 200 | 333ms | Client: ::1
+2025-12-05 19:25:13.603 [INF] HTTP GET /images/flood.jpg responded 200 in 325.3394 ms
+2025-12-05 19:25:13.612 [INF] HTTP GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg responded 200 in 347.2062 ms
+2025-12-05 19:25:13.614 [INF] HTTP GET /images/orphans.jpg responded 200 in 316.9198 ms
+2025-12-05 19:25:13.618 [INF] <<< RESPONSE: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Status: 200 | 339ms | Client: ::1
+2025-12-05 19:25:13.635 [INF] <<< RESPONSE: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Status: 200 | 408ms | Client: ::1
+2025-12-05 19:25:13.660 [INF] <<< RESPONSE: GET /images/flood.jpg | Status: 200 | 424ms | Client: ::1
+2025-12-05 19:25:13.666 [INF] <<< RESPONSE: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Status: 200 | 444ms | Client: ::1
+2025-12-05 19:25:13.669 [INF] HTTP GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg responded 200 in 348.1460 ms
+2025-12-05 19:25:13.676 [INF] <<< RESPONSE: GET /images/orphans.jpg | Status: 200 | 420ms | Client: ::1
+2025-12-05 19:25:13.690 [INF] HTTP GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg responded 200 in 378.4630 ms
+2025-12-05 19:25:13.697 [INF] <<< RESPONSE: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Status: 200 | 421ms | Client: ::1
+2025-12-05 19:25:13.704 [INF] <<< RESPONSE: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Status: 200 | 433ms | Client: ::1
+2025-12-05 19:25:13.793 [INF] HTTP GET /images/hero-bg.jpg responded 200 in 384.6138 ms
+2025-12-05 19:25:13.801 [INF] <<< RESPONSE: GET /images/hero-bg.jpg | Status: 200 | 416ms | Client: ::1
+2025-12-05 19:25:13.815 [INF] HTTP GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg responded 200 in 542.5045 ms
+2025-12-05 19:25:13.822 [INF] <<< RESPONSE: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Status: 200 | 591ms | Client: ::1
+2025-12-05 19:25:26.204 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:25:26.218 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:25:26.345 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 127ms | Client: ::1
+2025-12-05 19:25:26.351 [INF] HTTP GET /Auth/Register responded 200 in 140.8975 ms
+2025-12-05 19:25:26.360 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 155ms | Client: ::1
+2025-12-05 19:25:26.371 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:25:26.389 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:25:26.431 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 41ms | Client: ::1
+2025-12-05 19:25:26.436 [INF] HTTP GET /Auth/Register responded 200 in 59.9829 ms
+2025-12-05 19:25:26.447 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 75ms | Client: ::1
+2025-12-05 19:25:26.468 [INF] >>> REQUEST: GET /lib/jquery-validation/dist/jquery.validate.min.js | Client: ::1
+2025-12-05 19:25:26.474 [INF] HTTP GET /lib/jquery-validation/dist/jquery.validate.min.js responded 200 in 1.9028 ms
+2025-12-05 19:25:26.479 [INF] >>> REQUEST: GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js | Client: ::1
+2025-12-05 19:25:26.487 [INF] <<< RESPONSE: GET /lib/jquery-validation/dist/jquery.validate.min.js | Status: 200 | 18ms | Client: ::1
+2025-12-05 19:25:26.492 [INF] HTTP GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js responded 200 in 1.7986 ms
+2025-12-05 19:25:26.522 [INF] <<< RESPONSE: GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js | Status: 200 | 43ms | Client: ::1
+2025-12-05 19:25:26.523 [INF] >>> REQUEST: GET /images/b3.jpg | Client: ::1
+2025-12-05 19:25:26.575 [INF] HTTP GET /images/b3.jpg responded 200 in 43.4663 ms
+2025-12-05 19:25:26.584 [INF] <<< RESPONSE: GET /images/b3.jpg | Status: 200 | 61ms | Client: ::1
+2025-12-05 19:25:49.959 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-05 19:25:49.966 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-05 19:25:50.120 [WRN] User registration failed for Email: hesrren.gmi@gmail.com. Errors: Passwords must have at least one non alphanumeric character., Passwords must have at least one digit ('0'-'9').
+2025-12-05 19:25:50.139 [INF] <<< RESPONSE: POST /Auth/Register | Status: 200 | 172ms | Client: ::1
+2025-12-05 19:25:50.144 [INF] HTTP POST /Auth/Register responded 200 in 179.8445 ms
+2025-12-05 19:25:50.153 [INF] <<< RESPONSE: POST /Auth/Register | Status: 200 | 193ms | Client: ::1
+2025-12-05 19:27:43.371 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-05 19:27:43.463 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-05 19:27:46.254 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-05 19:27:46.360 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-05 19:27:47.007 [INF] <<< RESPONSE: GET / | Status: 200 | 647ms | Client: ::1
+2025-12-05 19:27:47.019 [INF] HTTP GET / responded 200 in 744.2543 ms
+2025-12-05 19:27:47.026 [INF] >>> REQUEST: GET /lib/bootstrap/dist/css/bootstrap.min.css | Client: ::1
+2025-12-05 19:27:47.034 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-05 19:27:47.034 [INF] >>> REQUEST: GET /images/logo.png | Client: ::1
+2025-12-05 19:27:47.037 [INF] >>> REQUEST: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Client: ::1
+2025-12-05 19:27:47.037 [INF] <<< RESPONSE: GET / | Status: 200 | 816ms | Client: ::1
+2025-12-05 19:27:47.057 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 19.9781 ms
+2025-12-05 19:27:47.057 [INF] HTTP GET /css/site.css responded 200 in 17.1433 ms
+2025-12-05 19:27:47.057 [INF] HTTP GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png responded 200 in 11.3896 ms
+2025-12-05 19:27:47.057 [INF] HTTP GET /images/logo.png responded 200 in 14.4674 ms
+2025-12-05 19:27:47.065 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/css/bootstrap.min.css | Status: 200 | 39ms | Client: ::1
+2025-12-05 19:27:47.074 [INF] >>> REQUEST: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Client: ::1
+2025-12-05 19:27:47.074 [INF] >>> REQUEST: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Client: ::1
+2025-12-05 19:27:47.075 [INF] >>> REQUEST: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Client: ::1
+2025-12-05 19:27:47.075 [INF] >>> REQUEST: GET /lib/jquery/dist/jquery.min.js | Client: ::1
+2025-12-05 19:27:47.075 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 41ms | Client: ::1
+2025-12-05 19:27:47.082 [INF] <<< RESPONSE: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Status: 200 | 45ms | Client: ::1
+2025-12-05 19:27:47.090 [INF] <<< RESPONSE: GET /images/logo.png | Status: 200 | 56ms | Client: ::1
+2025-12-05 19:27:47.095 [INF] >>> REQUEST: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Client: ::1
+2025-12-05 19:27:47.099 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-05 19:27:47.104 [INF] HTTP GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png responded 200 in 6.7833 ms
+2025-12-05 19:27:47.109 [INF] >>> REQUEST: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Client: ::1
+2025-12-05 19:27:47.111 [INF] >>> REQUEST: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Client: ::1
+2025-12-05 19:27:47.116 [INF] >>> REQUEST: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Client: ::1
+2025-12-05 19:27:47.118 [INF] >>> REQUEST: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Client: ::1
+2025-12-05 19:27:47.120 [INF] >>> REQUEST: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Client: ::1
+2025-12-05 19:27:47.125 [INF] >>> REQUEST: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Client: ::1
+2025-12-05 19:27:47.130 [INF] >>> REQUEST: GET /images/flood.jpg | Client: ::1
+2025-12-05 19:27:47.139 [INF] <<< RESPONSE: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Status: 200 | 64ms | Client: ::1
+2025-12-05 19:27:47.145 [INF] HTTP GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png responded 200 in 1.0307 ms
+2025-12-05 19:27:47.149 [INF] >>> REQUEST: GET /images/orphans.jpg | Client: ::1
+2025-12-05 19:27:47.155 [INF] >>> REQUEST: GET /images/education.jpg | Client: ::1
+2025-12-05 19:27:47.159 [INF] >>> REQUEST: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Client: ::1
+2025-12-05 19:27:47.163 [INF] >>> REQUEST: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Client: ::1
+2025-12-05 19:27:47.168 [INF] >>> REQUEST: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Client: ::1
+2025-12-05 19:27:47.173 [INF] >>> REQUEST: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Client: ::1
+2025-12-05 19:27:47.188 [INF] <<< RESPONSE: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Status: 200 | 78ms | Client: ::1
+2025-12-05 19:27:47.209 [INF] HTTP GET /js/site.js responded 200 in 80.3808 ms
+2025-12-05 19:27:47.246 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 147ms | Client: ::1
+2025-12-05 19:27:47.254 [INF] HTTP GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png responded 200 in 149.1025 ms
+2025-12-05 19:27:47.259 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 134.3223 ms
+2025-12-05 19:27:47.259 [INF] HTTP GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png responded 200 in 111.2831 ms
+2025-12-05 19:27:47.261 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 152.4424 ms
+2025-12-05 19:27:47.291 [INF] >>> REQUEST: GET /images/hero-bg.jpg | Client: ::1
+2025-12-05 19:27:47.295 [INF] <<< RESPONSE: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Status: 200 | 219ms | Client: ::1
+2025-12-05 19:27:47.308 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Status: 200 | 212ms | Client: ::1
+2025-12-05 19:27:47.314 [INF] <<< RESPONSE: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Status: 200 | 202ms | Client: ::1
+2025-12-05 19:27:47.323 [INF] <<< RESPONSE: GET /lib/jquery/dist/jquery.min.js | Status: 200 | 248ms | Client: ::1
+2025-12-05 19:27:47.344 [INF] HTTP GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png responded 200 in 241.4586 ms
+2025-12-05 19:27:47.374 [INF] <<< RESPONSE: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Status: 200 | 299ms | Client: ::1
+2025-12-05 19:27:47.377 [INF] HTTP GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png responded 200 in 223.4126 ms
+2025-12-05 19:27:47.389 [INF] <<< RESPONSE: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Status: 200 | 272ms | Client: ::1
+2025-12-05 19:27:47.481 [INF] HTTP GET /images/education.jpg responded 200 in 285.6875 ms
+2025-12-05 19:27:47.507 [INF] <<< RESPONSE: GET /images/education.jpg | Status: 200 | 352ms | Client: ::1
+2025-12-05 19:27:47.525 [INF] HTTP GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg responded 200 in 320.3315 ms
+2025-12-05 19:27:47.530 [INF] HTTP GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg responded 200 in 305.0329 ms
+2025-12-05 19:27:47.539 [INF] HTTP GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg responded 200 in 376.8205 ms
+2025-12-05 19:27:47.550 [INF] HTTP GET /images/flood.jpg responded 200 in 378.2824 ms
+2025-12-05 19:27:47.551 [INF] HTTP GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg responded 200 in 394.0842 ms
+2025-12-05 19:27:47.553 [INF] HTTP GET /images/orphans.jpg responded 200 in 361.1327 ms
+2025-12-05 19:27:47.572 [INF] <<< RESPONSE: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Status: 200 | 413ms | Client: ::1
+2025-12-05 19:27:47.577 [INF] HTTP GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg responded 200 in 359.3567 ms
+2025-12-05 19:27:47.581 [INF] <<< RESPONSE: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Status: 200 | 407ms | Client: ::1
+2025-12-05 19:27:47.588 [INF] <<< RESPONSE: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Status: 200 | 467ms | Client: ::1
+2025-12-05 19:27:47.595 [INF] <<< RESPONSE: GET /images/flood.jpg | Status: 200 | 465ms | Client: ::1
+2025-12-05 19:27:47.604 [INF] HTTP GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg responded 200 in 394.0073 ms
+2025-12-05 19:27:47.608 [INF] <<< RESPONSE: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Status: 200 | 489ms | Client: ::1
+2025-12-05 19:27:47.615 [INF] <<< RESPONSE: GET /images/orphans.jpg | Status: 200 | 465ms | Client: ::1
+2025-12-05 19:27:47.626 [INF] <<< RESPONSE: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Status: 200 | 458ms | Client: ::1
+2025-12-05 19:27:47.644 [INF] <<< RESPONSE: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Status: 200 | 480ms | Client: ::1
+2025-12-05 19:27:47.757 [INF] HTTP GET /images/hero-bg.jpg responded 200 in 430.8263 ms
+2025-12-05 19:27:47.765 [INF] <<< RESPONSE: GET /images/hero-bg.jpg | Status: 200 | 473ms | Client: ::1
+2025-12-05 19:27:47.775 [INF] HTTP GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg responded 200 in 608.6290 ms
+2025-12-05 19:27:47.781 [INF] <<< RESPONSE: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Status: 200 | 655ms | Client: ::1
+2025-12-05 19:27:52.668 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:27:52.709 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:27:52.933 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 223ms | Client: ::1
+2025-12-05 19:27:52.938 [INF] HTTP GET /Auth/Register responded 200 in 247.2807 ms
+2025-12-05 19:27:52.949 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 280ms | Client: ::1
+2025-12-05 19:27:52.957 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:27:52.975 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:27:53.014 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 39ms | Client: ::1
+2025-12-05 19:27:53.020 [INF] HTTP GET /Auth/Register responded 200 in 57.3879 ms
+2025-12-05 19:27:53.033 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 75ms | Client: ::1
+2025-12-05 19:27:53.056 [INF] >>> REQUEST: GET /lib/jquery-validation/dist/jquery.validate.min.js | Client: ::1
+2025-12-05 19:27:53.064 [INF] HTTP GET /lib/jquery-validation/dist/jquery.validate.min.js responded 200 in 2.9675 ms
+2025-12-05 19:27:53.070 [INF] >>> REQUEST: GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js | Client: ::1
+2025-12-05 19:27:53.072 [INF] <<< RESPONSE: GET /lib/jquery-validation/dist/jquery.validate.min.js | Status: 200 | 16ms | Client: ::1
+2025-12-05 19:27:53.080 [INF] HTTP GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js responded 200 in 2.9222 ms
+2025-12-05 19:27:53.093 [INF] <<< RESPONSE: GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js | Status: 200 | 22ms | Client: ::1
+2025-12-05 19:27:53.101 [INF] >>> REQUEST: GET /images/b3.jpg | Client: ::1
+2025-12-05 19:27:53.131 [INF] HTTP GET /images/b3.jpg responded 200 in 26.9925 ms
+2025-12-05 19:27:53.146 [INF] <<< RESPONSE: GET /images/b3.jpg | Status: 200 | 44ms | Client: ::1
+2025-12-05 19:35:29.406 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-05 19:35:29.487 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-05 19:35:32.318 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-05 19:35:32.385 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-05 19:35:32.924 [INF] <<< RESPONSE: GET / | Status: 200 | 538ms | Client: ::1
+2025-12-05 19:35:32.933 [INF] HTTP GET / responded 200 in 601.6148 ms
+2025-12-05 19:35:32.947 [INF] >>> REQUEST: GET /images/logo.png | Client: ::1
+2025-12-05 19:35:32.948 [INF] >>> REQUEST: GET /lib/bootstrap/dist/css/bootstrap.min.css | Client: ::1
+2025-12-05 19:35:32.948 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-05 19:35:32.947 [INF] >>> REQUEST: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Client: ::1
+2025-12-05 19:35:32.953 [INF] <<< RESPONSE: GET / | Status: 200 | 650ms | Client: ::1
+2025-12-05 19:35:32.976 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 19.1918 ms
+2025-12-05 19:35:32.976 [INF] HTTP GET /css/site.css responded 200 in 15.6272 ms
+2025-12-05 19:35:32.976 [INF] HTTP GET /images/logo.png responded 200 in 22.9943 ms
+2025-12-05 19:35:32.976 [INF] HTTP GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png responded 200 in 12.0130 ms
+2025-12-05 19:35:32.984 [INF] >>> REQUEST: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Client: ::1
+2025-12-05 19:35:32.984 [INF] >>> REQUEST: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Client: ::1
+2025-12-05 19:35:32.986 [INF] >>> REQUEST: GET /lib/jquery/dist/jquery.min.js | Client: ::1
+2025-12-05 19:35:32.986 [INF] >>> REQUEST: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Client: ::1
+2025-12-05 19:35:32.987 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/css/bootstrap.min.css | Status: 200 | 39ms | Client: ::1
+2025-12-05 19:35:32.993 [INF] >>> REQUEST: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Client: ::1
+2025-12-05 19:35:32.993 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 45ms | Client: ::1
+2025-12-05 19:35:33.002 [INF] <<< RESPONSE: GET /images/logo.png | Status: 200 | 54ms | Client: ::1
+2025-12-05 19:35:33.012 [INF] <<< RESPONSE: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Status: 200 | 64ms | Client: ::1
+2025-12-05 19:35:33.018 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-05 19:35:33.025 [INF] >>> REQUEST: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Client: ::1
+2025-12-05 19:35:33.027 [INF] >>> REQUEST: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Client: ::1
+2025-12-05 19:35:33.029 [INF] >>> REQUEST: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Client: ::1
+2025-12-05 19:35:33.039 [INF] HTTP GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png responded 200 in 22.6182 ms
+2025-12-05 19:35:33.043 [INF] >>> REQUEST: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Client: ::1
+2025-12-05 19:35:33.044 [INF] >>> REQUEST: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Client: ::1
+2025-12-05 19:35:33.047 [INF] >>> REQUEST: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Client: ::1
+2025-12-05 19:35:33.049 [INF] >>> REQUEST: GET /images/flood.jpg | Client: ::1
+2025-12-05 19:35:33.054 [INF] >>> REQUEST: GET /images/orphans.jpg | Client: ::1
+2025-12-05 19:35:33.057 [INF] HTTP GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png responded 200 in 0.9975 ms
+2025-12-05 19:35:33.061 [INF] >>> REQUEST: GET /images/education.jpg | Client: ::1
+2025-12-05 19:35:33.066 [INF] >>> REQUEST: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Client: ::1
+2025-12-05 19:35:33.075 [INF] <<< RESPONSE: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Status: 200 | 91ms | Client: ::1
+2025-12-05 19:35:33.080 [INF] >>> REQUEST: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Client: ::1
+2025-12-05 19:35:33.158 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 121.2255 ms
+2025-12-05 19:35:33.087 [INF] >>> REQUEST: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Client: ::1
+2025-12-05 19:35:33.090 [INF] >>> REQUEST: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Client: ::1
+2025-12-05 19:35:33.108 [INF] <<< RESPONSE: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Status: 200 | 83ms | Client: ::1
+2025-12-05 19:35:33.113 [INF] HTTP GET /js/site.js responded 200 in 60.4271 ms
+2025-12-05 19:35:33.151 [INF] HTTP GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png responded 200 in 123.9916 ms
+2025-12-05 19:35:33.166 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 142.3470 ms
+2025-12-05 19:35:33.175 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Status: 200 | 181ms | Client: ::1
+2025-12-05 19:35:33.184 [INF] HTTP GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png responded 200 in 123.4868 ms
+2025-12-05 19:35:33.196 [INF] >>> REQUEST: GET /images/hero-bg.jpg | Client: ::1
+2025-12-05 19:35:33.200 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 182ms | Client: ::1
+2025-12-05 19:35:33.211 [INF] <<< RESPONSE: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Status: 200 | 225ms | Client: ::1
+2025-12-05 19:35:33.227 [INF] <<< RESPONSE: GET /lib/jquery/dist/jquery.min.js | Status: 200 | 241ms | Client: ::1
+2025-12-05 19:35:33.242 [INF] <<< RESPONSE: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Status: 200 | 214ms | Client: ::1
+2025-12-05 19:35:33.287 [INF] HTTP GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png responded 200 in 265.7228 ms
+2025-12-05 19:35:33.304 [INF] <<< RESPONSE: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Status: 200 | 320ms | Client: ::1
+2025-12-05 19:35:33.309 [INF] HTTP GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png responded 200 in 244.0679 ms
+2025-12-05 19:35:33.319 [INF] <<< RESPONSE: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Status: 200 | 289ms | Client: ::1
+2025-12-05 19:35:33.405 [INF] HTTP GET /images/education.jpg responded 200 in 290.9692 ms
+2025-12-05 19:35:33.424 [INF] <<< RESPONSE: GET /images/education.jpg | Status: 200 | 362ms | Client: ::1
+2025-12-05 19:35:33.432 [INF] HTTP GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg responded 200 in 307.9944 ms
+2025-12-05 19:35:33.447 [INF] <<< RESPONSE: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Status: 200 | 380ms | Client: ::1
+2025-12-05 19:35:33.460 [INF] HTTP GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg responded 200 in 276.7645 ms
+2025-12-05 19:35:33.465 [INF] HTTP GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg responded 200 in 381.5278 ms
+2025-12-05 19:35:33.470 [INF] <<< RESPONSE: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Status: 200 | 379ms | Client: ::1
+2025-12-05 19:35:33.475 [INF] HTTP GET /images/flood.jpg responded 200 in 381.5120 ms
+2025-12-05 19:35:33.475 [INF] HTTP GET /images/orphans.jpg responded 200 in 378.1919 ms
+2025-12-05 19:35:33.476 [INF] HTTP GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg responded 200 in 397.2698 ms
+2025-12-05 19:35:33.480 [INF] <<< RESPONSE: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Status: 200 | 436ms | Client: ::1
+2025-12-05 19:35:33.492 [INF] HTTP GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg responded 200 in 313.0134 ms
+2025-12-05 19:35:33.493 [INF] <<< RESPONSE: GET /images/flood.jpg | Status: 200 | 444ms | Client: ::1
+2025-12-05 19:35:33.503 [INF] <<< RESPONSE: GET /images/orphans.jpg | Status: 200 | 449ms | Client: ::1
+2025-12-05 19:35:33.508 [INF] HTTP GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg responded 200 in 350.0377 ms
+2025-12-05 19:35:33.514 [INF] <<< RESPONSE: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Status: 200 | 470ms | Client: ::1
+2025-12-05 19:35:33.533 [INF] <<< RESPONSE: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Status: 200 | 446ms | Client: ::1
+2025-12-05 19:35:33.573 [INF] <<< RESPONSE: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Status: 200 | 493ms | Client: ::1
+2025-12-05 19:35:33.624 [INF] HTTP GET /images/hero-bg.jpg responded 200 in 379.1472 ms
+2025-12-05 19:35:33.638 [INF] <<< RESPONSE: GET /images/hero-bg.jpg | Status: 200 | 442ms | Client: ::1
+2025-12-05 19:35:33.650 [INF] HTTP GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg responded 200 in 560.4831 ms
+2025-12-05 19:35:33.658 [INF] <<< RESPONSE: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Status: 200 | 610ms | Client: ::1
+2025-12-05 19:36:47.425 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:36:47.451 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:36:47.645 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 194ms | Client: ::1
+2025-12-05 19:36:47.650 [INF] HTTP GET /Auth/Register responded 200 in 214.7110 ms
+2025-12-05 19:36:47.662 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 236ms | Client: ::1
+2025-12-05 19:36:47.674 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:36:47.690 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:36:47.730 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 40ms | Client: ::1
+2025-12-05 19:36:47.736 [INF] HTTP GET /Auth/Register responded 200 in 56.6488 ms
+2025-12-05 19:36:47.746 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 72ms | Client: ::1
+2025-12-05 19:36:47.792 [INF] >>> REQUEST: GET /lib/jquery-validation/dist/jquery.validate.min.js | Client: ::1
+2025-12-05 19:36:47.798 [INF] >>> REQUEST: GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js | Client: ::1
+2025-12-05 19:36:47.805 [INF] HTTP GET /lib/jquery-validation/dist/jquery.validate.min.js responded 200 in 3.8670 ms
+2025-12-05 19:36:47.817 [INF] HTTP GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js responded 200 in 1.1372 ms
+2025-12-05 19:36:47.830 [INF] <<< RESPONSE: GET /lib/jquery-validation/dist/jquery.validate.min.js | Status: 200 | 38ms | Client: ::1
+2025-12-05 19:36:47.831 [INF] >>> REQUEST: GET /images/b3.jpg | Client: ::1
+2025-12-05 19:36:47.838 [INF] <<< RESPONSE: GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js | Status: 200 | 39ms | Client: ::1
+2025-12-05 19:36:47.894 [INF] HTTP GET /images/b3.jpg responded 200 in 48.7102 ms
+2025-12-05 19:36:47.906 [INF] <<< RESPONSE: GET /images/b3.jpg | Status: 200 | 75ms | Client: ::1
+2025-12-05 19:37:21.589 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-05 19:37:21.593 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-05 19:37:21.709 [WRN] Register attempt blocked. Email already exists: ali@mail.com
+2025-12-05 19:37:21.725 [INF] <<< RESPONSE: POST /Auth/Register | Status: 200 | 131ms | Client: ::1
+2025-12-05 19:37:21.730 [INF] HTTP POST /Auth/Register responded 200 in 137.9058 ms
+2025-12-05 19:37:21.738 [INF] <<< RESPONSE: POST /Auth/Register | Status: 200 | 149ms | Client: ::1
+2025-12-05 19:50:03.131 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-05 19:50:03.225 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-05 19:50:05.778 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-05 19:50:05.889 [INF] HTTP GET /Query responded 302 in 93.1690 ms
+2025-12-05 19:50:05.909 [INF] <<< RESPONSE: GET /Query | Status: 302 | 155ms | Client: ::1
+2025-12-05 19:50:05.929 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-05 19:50:05.929 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-05 19:50:05.947 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-05 19:50:05.950 [INF] HTTP GET /Query responded 302 in 12.8378 ms
+2025-12-05 19:50:05.961 [INF] <<< RESPONSE: GET /Query | Status: 302 | 31ms | Client: ::1
+2025-12-05 19:50:05.989 [INF] Login page visited.
+2025-12-05 19:50:06.273 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-05 19:50:06.275 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 328ms | Client: ::1
+2025-12-05 19:50:06.281 [INF] HTTP GET /Auth/Login responded 200 in 347.9701 ms
+2025-12-05 19:50:06.283 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-05 19:50:06.289 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 359ms | Client: ::1
+2025-12-05 19:50:06.327 [INF] Login page visited.
+2025-12-05 19:50:06.394 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 110ms | Client: ::1
+2025-12-05 19:50:06.403 [INF] HTTP GET /Auth/Login responded 200 in 125.6239 ms
+2025-12-05 19:50:06.416 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 143ms | Client: ::1
+2025-12-05 19:50:06.717 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-05 19:50:06.721 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-05 19:50:07.082 [INF] <<< RESPONSE: GET / | Status: 200 | 360ms | Client: ::1
+2025-12-05 19:50:07.086 [INF] HTTP GET / responded 200 in 364.8474 ms
+2025-12-05 19:50:07.095 [INF] <<< RESPONSE: GET / | Status: 200 | 378ms | Client: ::1
+2025-12-05 19:50:07.104 [INF] >>> REQUEST: GET /lib/bootstrap/dist/css/bootstrap.min.css | Client: ::1
+2025-12-05 19:50:07.113 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-05 19:50:07.113 [INF] >>> REQUEST: GET /images/logo.png | Client: ::1
+2025-12-05 19:50:07.118 [INF] >>> REQUEST: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Client: ::1
+2025-12-05 19:50:07.133 [INF] HTTP GET /css/site.css responded 200 in 14.9066 ms
+2025-12-05 19:50:07.133 [INF] HTTP GET /images/logo.png responded 200 in 11.6206 ms
+2025-12-05 19:50:07.133 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 25.5132 ms
+2025-12-05 19:50:07.139 [INF] HTTP GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png responded 200 in 4.5163 ms
+2025-12-05 19:50:07.141 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 28ms | Client: ::1
+2025-12-05 19:50:07.151 [INF] <<< RESPONSE: GET /images/logo.png | Status: 200 | 37ms | Client: ::1
+2025-12-05 19:50:07.157 [INF] >>> REQUEST: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Client: ::1
+2025-12-05 19:50:07.158 [INF] >>> REQUEST: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Client: ::1
+2025-12-05 19:50:07.158 [INF] >>> REQUEST: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Client: ::1
+2025-12-05 19:50:07.159 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/css/bootstrap.min.css | Status: 200 | 55ms | Client: ::1
+2025-12-05 19:50:07.161 [INF] >>> REQUEST: GET /lib/jquery/dist/jquery.min.js | Client: ::1
+2025-12-05 19:50:07.167 [INF] <<< RESPONSE: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Status: 200 | 48ms | Client: ::1
+2025-12-05 19:50:07.173 [INF] >>> REQUEST: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Client: ::1
+2025-12-05 19:50:07.176 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-05 19:50:07.186 [INF] >>> REQUEST: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Client: ::1
+2025-12-05 19:50:07.189 [INF] >>> REQUEST: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Client: ::1
+2025-12-05 19:50:07.193 [INF] >>> REQUEST: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Client: ::1
+2025-12-05 19:50:07.195 [INF] >>> REQUEST: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Client: ::1
+2025-12-05 19:50:07.197 [INF] >>> REQUEST: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Client: ::1
+2025-12-05 19:50:07.202 [INF] >>> REQUEST: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Client: ::1
+2025-12-05 19:50:07.207 [INF] >>> REQUEST: GET /images/flood.jpg | Client: ::1
+2025-12-05 19:50:07.212 [INF] >>> REQUEST: GET /images/orphans.jpg | Client: ::1
+2025-12-05 19:50:07.217 [INF] HTTP GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png responded 200 in 1.0430 ms
+2025-12-05 19:50:07.221 [INF] >>> REQUEST: GET /images/education.jpg | Client: ::1
+2025-12-05 19:50:07.225 [INF] >>> REQUEST: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Client: ::1
+2025-12-05 19:50:07.229 [INF] >>> REQUEST: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Client: ::1
+2025-12-05 19:50:07.235 [INF] >>> REQUEST: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Client: ::1
+2025-12-05 19:50:07.239 [INF] >>> REQUEST: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Client: ::1
+2025-12-05 19:50:07.256 [INF] <<< RESPONSE: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Status: 200 | 70ms | Client: ::1
+2025-12-05 19:50:07.261 [INF] HTTP GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png responded 200 in 77.1844 ms
+2025-12-05 19:50:07.276 [INF] HTTP GET /js/site.js responded 200 in 64.9050 ms
+2025-12-05 19:50:07.307 [INF] HTTP GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png responded 200 in 119.3893 ms
+2025-12-05 19:50:07.319 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 112.5437 ms
+2025-12-05 19:50:07.319 [INF] HTTP GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png responded 200 in 98.6479 ms
+2025-12-05 19:50:07.323 [INF] >>> REQUEST: GET /images/hero-bg.jpg | Client: ::1
+2025-12-05 19:50:07.324 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 128.7338 ms
+2025-12-05 19:50:07.325 [INF] <<< RESPONSE: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Status: 200 | 167ms | Client: ::1
+2025-12-05 19:50:07.353 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 176ms | Client: ::1
+2025-12-05 19:50:07.359 [INF] <<< RESPONSE: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Status: 200 | 201ms | Client: ::1
+2025-12-05 19:50:07.372 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Status: 200 | 198ms | Client: ::1
+2025-12-05 19:50:07.382 [INF] <<< RESPONSE: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Status: 200 | 193ms | Client: ::1
+2025-12-05 19:50:07.400 [INF] <<< RESPONSE: GET /lib/jquery/dist/jquery.min.js | Status: 200 | 239ms | Client: ::1
+2025-12-05 19:50:07.413 [INF] HTTP GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png responded 200 in 233.6932 ms
+2025-12-05 19:50:07.447 [INF] HTTP GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png responded 200 in 223.1103 ms
+2025-12-05 19:50:07.494 [INF] <<< RESPONSE: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Status: 200 | 336ms | Client: ::1
+2025-12-05 19:50:07.604 [INF] <<< RESPONSE: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Status: 200 | 411ms | Client: ::1
+2025-12-05 19:50:07.624 [INF] HTTP GET /images/education.jpg responded 200 in 362.9738 ms
+2025-12-05 19:50:07.652 [INF] HTTP GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg responded 200 in 383.8839 ms
+2025-12-05 19:50:07.655 [INF] HTTP GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg responded 200 in 375.2690 ms
+2025-12-05 19:50:07.658 [INF] <<< RESPONSE: GET /images/education.jpg | Status: 200 | 436ms | Client: ::1
+2025-12-05 19:50:07.666 [INF] HTTP GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg responded 200 in 432.6439 ms
+2025-12-05 19:50:07.677 [INF] HTTP GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg responded 200 in 448.4791 ms
+2025-12-05 19:50:07.678 [INF] HTTP GET /images/orphans.jpg responded 200 in 431.6847 ms
+2025-12-05 19:50:07.680 [INF] HTTP GET /images/flood.jpg responded 200 in 437.8693 ms
+2025-12-05 19:50:07.685 [INF] <<< RESPONSE: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Status: 200 | 460ms | Client: ::1
+2025-12-05 19:50:07.691 [INF] <<< RESPONSE: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Status: 200 | 452ms | Client: ::1
+2025-12-05 19:50:07.698 [INF] HTTP GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg responded 200 in 422.4514 ms
+2025-12-05 19:50:07.705 [INF] <<< RESPONSE: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Status: 200 | 507ms | Client: ::1
+2025-12-05 19:50:07.711 [INF] <<< RESPONSE: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Status: 200 | 516ms | Client: ::1
+2025-12-05 19:50:07.721 [INF] <<< RESPONSE: GET /images/orphans.jpg | Status: 200 | 509ms | Client: ::1
+2025-12-05 19:50:07.724 [INF] HTTP GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg responded 200 in 452.7439 ms
+2025-12-05 19:50:07.728 [INF] <<< RESPONSE: GET /images/flood.jpg | Status: 200 | 520ms | Client: ::1
+2025-12-05 19:50:07.742 [INF] <<< RESPONSE: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Status: 200 | 507ms | Client: ::1
+2025-12-05 19:50:07.774 [INF] <<< RESPONSE: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Status: 200 | 544ms | Client: ::1
+2025-12-05 19:50:07.820 [INF] HTTP GET /images/hero-bg.jpg responded 200 in 431.2575 ms
+2025-12-05 19:50:07.830 [INF] <<< RESPONSE: GET /images/hero-bg.jpg | Status: 200 | 506ms | Client: ::1
+2025-12-05 19:50:07.842 [INF] HTTP GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg responded 200 in 604.1295 ms
+2025-12-05 19:50:07.852 [INF] <<< RESPONSE: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Status: 200 | 650ms | Client: ::1
+2025-12-05 19:50:21.270 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:50:21.276 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:50:21.346 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 70ms | Client: ::1
+2025-12-05 19:50:21.352 [INF] HTTP GET /Auth/Register responded 200 in 76.6489 ms
+2025-12-05 19:50:21.361 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 90ms | Client: ::1
+2025-12-05 19:50:21.367 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:50:21.373 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:50:21.390 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 17ms | Client: ::1
+2025-12-05 19:50:21.396 [INF] HTTP GET /Auth/Register responded 200 in 23.1954 ms
+2025-12-05 19:50:21.410 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 42ms | Client: ::1
+2025-12-05 19:50:21.431 [INF] >>> REQUEST: GET /lib/jquery-validation/dist/jquery.validate.min.js | Client: ::1
+2025-12-05 19:50:21.442 [INF] HTTP GET /lib/jquery-validation/dist/jquery.validate.min.js responded 200 in 4.6885 ms
+2025-12-05 19:50:21.444 [INF] >>> REQUEST: GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js | Client: ::1
+2025-12-05 19:50:21.458 [INF] <<< RESPONSE: GET /lib/jquery-validation/dist/jquery.validate.min.js | Status: 200 | 27ms | Client: ::1
+2025-12-05 19:50:21.464 [INF] HTTP GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js responded 200 in 1.6908 ms
+2025-12-05 19:50:21.477 [INF] <<< RESPONSE: GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js | Status: 200 | 32ms | Client: ::1
+2025-12-05 19:50:21.478 [INF] >>> REQUEST: GET /images/b3.jpg | Client: ::1
+2025-12-05 19:50:21.519 [INF] HTTP GET /images/b3.jpg responded 200 in 36.0370 ms
+2025-12-05 19:50:21.529 [INF] <<< RESPONSE: GET /images/b3.jpg | Status: 200 | 50ms | Client: ::1
+2025-12-05 19:50:59.605 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:50:59.612 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:50:59.640 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 27ms | Client: ::1
+2025-12-05 19:50:59.645 [INF] HTTP GET /Auth/Register responded 200 in 33.5769 ms
+2025-12-05 19:50:59.658 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 52ms | Client: ::1
+2025-12-05 19:51:15.415 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:51:15.419 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:51:15.431 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 11ms | Client: ::1
+2025-12-05 19:51:15.435 [INF] HTTP GET /Auth/Register responded 200 in 15.9329 ms
+2025-12-05 19:51:15.446 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 30ms | Client: ::1
+2025-12-05 19:52:08.432 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-05 19:52:08.437 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-05 19:52:09.091 [INF] New user registered successfully. Email: al@mail.com
+2025-12-05 19:52:09.323 [INF] Role 'User' assigned to Email: al@mail.com
+2025-12-05 19:52:09.330 [INF] Registration completed without email confirmation for: al@mail.com
+2025-12-05 19:52:09.342 [INF] <<< RESPONSE: POST /Auth/Register | Status: 302 | 904ms | Client: ::1
+2025-12-05 19:52:09.347 [INF] HTTP POST /Auth/Register responded 302 in 910.3307 ms
+2025-12-05 19:52:09.357 [INF] <<< RESPONSE: POST /Auth/Register | Status: 302 | 924ms | Client: ::1
+2025-12-05 19:52:09.370 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-05 19:52:09.375 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-05 19:52:09.381 [INF] Login page visited.
+2025-12-05 19:52:09.394 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 18ms | Client: ::1
+2025-12-05 19:52:09.399 [INF] HTTP GET /Auth/Login responded 200 in 23.8957 ms
+2025-12-05 19:52:09.408 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 37ms | Client: ::1
+2025-12-05 19:52:28.202 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-05 19:52:28.207 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-05 19:52:28.250 [WRN] Invalid Login Attempt. Wrong Password. email: al@mail.com
+2025-12-05 19:52:28.260 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 53ms | Client: ::1
+2025-12-05 19:52:28.264 [INF] HTTP POST /Auth/Login responded 200 in 58.1744 ms
+2025-12-05 19:52:28.275 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 72ms | Client: ::1
+2025-12-05 19:54:56.828 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-05 19:54:56.836 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-05 19:54:56.839 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 3ms | Client: ::1
+2025-12-05 19:54:56.845 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 12.3932 ms
+2025-12-05 19:54:56.852 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 23ms | Client: ::1
+2025-12-05 19:54:57.072 [INF] >>> REQUEST: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map | Client: ::1
+2025-12-05 19:54:57.088 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 8.8104 ms
+2025-12-05 19:54:57.096 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map | Status: 200 | 23ms | Client: ::1
+2025-12-05 19:54:57.096 [INF] >>> REQUEST: GET /lib/bootstrap/dist/css/bootstrap.min.css.map | Client: ::1
+2025-12-05 19:54:57.116 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 10.6757 ms
+2025-12-05 19:54:57.126 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/css/bootstrap.min.css.map | Status: 200 | 29ms | Client: ::1
+2025-12-05 19:54:59.435 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-05 19:54:59.443 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-05 19:54:59.496 [WRN] Invalid Login Attempt. Wrong Password. email: al@mail.com
+2025-12-05 19:54:59.507 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 63ms | Client: ::1
+2025-12-05 19:54:59.512 [INF] HTTP POST /Auth/Login responded 200 in 68.8029 ms
+2025-12-05 19:54:59.519 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 83ms | Client: ::1
+2025-12-05 19:54:59.600 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-05 19:54:59.605 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-05 19:54:59.611 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 6ms | Client: ::1
+2025-12-05 19:54:59.615 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 11.7871 ms
+2025-12-05 19:54:59.623 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 23ms | Client: ::1
+2025-12-05 19:57:25.693 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-05 19:57:25.699 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-05 19:57:25.723 [WRN] Invalid Login Attempt. Wrong Password. email: AL@MAIL.COM
+2025-12-05 19:57:25.731 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 32ms | Client: ::1
+2025-12-05 19:57:25.736 [INF] HTTP POST /Auth/Login responded 200 in 37.1132 ms
+2025-12-05 19:57:25.745 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 51ms | Client: ::1
+2025-12-05 19:57:45.063 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:57:45.069 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:57:45.076 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 7ms | Client: ::1
+2025-12-05 19:57:45.081 [INF] HTTP GET /Auth/Register responded 200 in 12.2590 ms
+2025-12-05 19:57:45.090 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 26ms | Client: ::1
+2025-12-05 19:57:45.096 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:57:45.100 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 19:57:45.109 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 9ms | Client: ::1
+2025-12-05 19:57:45.113 [INF] HTTP GET /Auth/Register responded 200 in 14.0405 ms
+2025-12-05 19:57:45.123 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 27ms | Client: ::1
+2025-12-05 19:58:19.389 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-05 19:58:19.394 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-05 19:58:19.618 [INF] New user registered successfully. Email: asim@gmail.com
+2025-12-05 19:58:19.657 [INF] Role 'User' assigned to Email: asim@gmail.com
+2025-12-05 19:58:19.663 [INF] Registration completed without email confirmation for: asim@gmail.com
+2025-12-05 19:58:19.670 [INF] <<< RESPONSE: POST /Auth/Register | Status: 302 | 276ms | Client: ::1
+2025-12-05 19:58:19.674 [INF] HTTP POST /Auth/Register responded 302 in 280.9203 ms
+2025-12-05 19:58:19.685 [INF] <<< RESPONSE: POST /Auth/Register | Status: 302 | 296ms | Client: ::1
+2025-12-05 19:58:19.699 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-05 19:58:19.703 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-05 19:58:19.708 [INF] Login page visited.
+2025-12-05 19:58:19.716 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 12ms | Client: ::1
+2025-12-05 19:58:19.720 [INF] HTTP GET /Auth/Login responded 200 in 16.9468 ms
+2025-12-05 19:58:19.728 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 29ms | Client: ::1
+2025-12-05 19:58:28.948 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-05 19:58:28.953 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-05 19:58:28.963 [WRN] Invalid Login Attempt. Wrong Password. email: asim@gmail.com
+2025-12-05 19:58:28.974 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 21ms | Client: ::1
+2025-12-05 19:58:28.978 [INF] HTTP POST /Auth/Login responded 200 in 26.5857 ms
+2025-12-05 19:58:28.992 [INF] <<< RESPONSE: POST /Auth/Login | Status: 200 | 44ms | Client: ::1
+2025-12-05 20:01:15.089 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-05 20:01:15.094 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-05 20:01:15.450 [INF] Admin Login Successful email: admin@giveaid.com
+2025-12-05 20:01:15.458 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 363ms | Client: ::1
+2025-12-05 20:01:15.463 [INF] HTTP POST /Auth/Login responded 302 in 369.0072 ms
+2025-12-05 20:01:15.473 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 384ms | Client: ::1
+2025-12-05 20:01:15.488 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-05 20:01:15.503 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-05 20:01:15.566 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 62ms | Client: ::1
+2025-12-05 20:01:15.570 [INF] HTTP GET /Admin/Dashboard responded 200 in 77.6103 ms
+2025-12-05 20:01:15.580 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 91ms | Client: ::1
+2025-12-05 20:01:15.603 [INF] >>> REQUEST: GET /css/dashboard.css | Client: ::1
+2025-12-05 20:01:15.605 [INF] >>> REQUEST: GET /GiveAid.Web.styles.css | Client: ::1
+2025-12-05 20:01:15.609 [INF] HTTP GET /css/dashboard.css responded 304 in 2.1779 ms
+2025-12-05 20:01:15.611 [INF] HTTP GET /GiveAid.Web.styles.css responded 200 in 0.8173 ms
+2025-12-05 20:01:15.620 [INF] <<< RESPONSE: GET /css/dashboard.css | Status: 304 | 17ms | Client: ::1
+2025-12-05 20:01:15.626 [INF] <<< RESPONSE: GET /GiveAid.Web.styles.css | Status: 200 | 20ms | Client: ::1
+2025-12-05 20:01:17.427 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-05 20:01:17.438 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-05 20:01:17.523 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 85ms | Client: ::1
+2025-12-05 20:01:17.528 [INF] HTTP GET /Admin/User responded 200 in 97.6157 ms
+2025-12-05 20:01:17.539 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 112ms | Client: ::1
+2025-12-05 20:01:20.351 [INF] >>> REQUEST: GET /Admin/User/Details/01279ab0-14c9-4abe-aba5-292cfbe7e1c2 | Client: ::1
+2025-12-05 20:01:20.361 [INF] >>> REQUEST: GET /Admin/User/Details/01279ab0-14c9-4abe-aba5-292cfbe7e1c2 | Client: ::1
+2025-12-05 20:01:20.415 [INF] <<< RESPONSE: GET /Admin/User/Details/01279ab0-14c9-4abe-aba5-292cfbe7e1c2 | Status: 200 | 54ms | Client: ::1
+2025-12-05 20:01:20.421 [INF] HTTP GET /Admin/User/Details/01279ab0-14c9-4abe-aba5-292cfbe7e1c2 responded 200 in 65.5184 ms
+2025-12-05 20:01:20.435 [INF] <<< RESPONSE: GET /Admin/User/Details/01279ab0-14c9-4abe-aba5-292cfbe7e1c2 | Status: 200 | 84ms | Client: ::1
+2025-12-05 20:01:23.311 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-05 20:01:23.318 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-05 20:01:23.335 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 17ms | Client: ::1
+2025-12-05 20:01:23.338 [INF] HTTP GET /Admin/User responded 200 in 23.5547 ms
+2025-12-05 20:01:23.351 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 40ms | Client: ::1
+2025-12-05 20:01:27.088 [INF] >>> REQUEST: GET /Admin/User/Details/3191d1b1-a7cd-4e70-bfa7-a2cfb4d315a8 | Client: ::1
+2025-12-05 20:01:27.096 [INF] >>> REQUEST: GET /Admin/User/Details/3191d1b1-a7cd-4e70-bfa7-a2cfb4d315a8 | Client: ::1
+2025-12-05 20:01:27.109 [INF] <<< RESPONSE: GET /Admin/User/Details/3191d1b1-a7cd-4e70-bfa7-a2cfb4d315a8 | Status: 200 | 13ms | Client: ::1
+2025-12-05 20:01:27.114 [INF] HTTP GET /Admin/User/Details/3191d1b1-a7cd-4e70-bfa7-a2cfb4d315a8 responded 200 in 22.0306 ms
+2025-12-05 20:01:27.125 [INF] <<< RESPONSE: GET /Admin/User/Details/3191d1b1-a7cd-4e70-bfa7-a2cfb4d315a8 | Status: 200 | 37ms | Client: ::1
+2025-12-05 20:01:29.298 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-05 20:01:29.305 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-05 20:01:29.317 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 12ms | Client: ::1
+2025-12-05 20:01:29.322 [INF] HTTP GET /Admin/User responded 200 in 18.9903 ms
+2025-12-05 20:01:29.340 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 41ms | Client: ::1
+2025-12-05 20:01:36.713 [INF] >>> REQUEST: GET /Admin/User/Edit/3191d1b1-a7cd-4e70-bfa7-a2cfb4d315a8 | Client: ::1
+2025-12-05 20:01:36.719 [INF] >>> REQUEST: GET /Admin/User/Edit/3191d1b1-a7cd-4e70-bfa7-a2cfb4d315a8 | Client: ::1
+2025-12-05 20:01:36.928 [INF] <<< RESPONSE: GET /Admin/User/Edit/3191d1b1-a7cd-4e70-bfa7-a2cfb4d315a8 | Status: 200 | 208ms | Client: ::1
+2025-12-05 20:01:36.933 [INF] HTTP GET /Admin/User/Edit/3191d1b1-a7cd-4e70-bfa7-a2cfb4d315a8 responded 200 in 215.2645 ms
+2025-12-05 20:01:36.943 [INF] <<< RESPONSE: GET /Admin/User/Edit/3191d1b1-a7cd-4e70-bfa7-a2cfb4d315a8 | Status: 200 | 229ms | Client: ::1
+2025-12-05 20:01:45.229 [INF] >>> REQUEST: POST /Admin/User/Edit/3191d1b1-a7cd-4e70-bfa7-a2cfb4d315a8 | Client: ::1
+2025-12-05 20:01:45.235 [INF] >>> REQUEST: POST /Admin/User/Edit/3191d1b1-a7cd-4e70-bfa7-a2cfb4d315a8 | Client: ::1
+2025-12-05 20:01:45.298 [INF] <<< RESPONSE: POST /Admin/User/Edit/3191d1b1-a7cd-4e70-bfa7-a2cfb4d315a8 | Status: 302 | 62ms | Client: ::1
+2025-12-05 20:01:45.302 [INF] HTTP POST /Admin/User/Edit/3191d1b1-a7cd-4e70-bfa7-a2cfb4d315a8 responded 302 in 68.6493 ms
+2025-12-05 20:01:45.314 [INF] <<< RESPONSE: POST /Admin/User/Edit/3191d1b1-a7cd-4e70-bfa7-a2cfb4d315a8 | Status: 302 | 84ms | Client: ::1
+2025-12-05 20:01:45.329 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-05 20:01:45.334 [INF] >>> REQUEST: GET /Admin/User | Client: ::1
+2025-12-05 20:01:45.346 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 12ms | Client: ::1
+2025-12-05 20:01:45.350 [INF] HTTP GET /Admin/User responded 200 in 17.2841 ms
+2025-12-05 20:01:45.361 [INF] <<< RESPONSE: GET /Admin/User | Status: 200 | 31ms | Client: ::1
+2025-12-05 20:01:50.049 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-05 20:01:50.056 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-05 20:01:50.070 [INF] User Logout succesfull. email: 
+2025-12-05 20:01:50.080 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 23ms | Client: ::1
+2025-12-05 20:01:50.084 [INF] HTTP POST /Auth/Logout responded 302 in 29.4063 ms
+2025-12-05 20:01:50.096 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 47ms | Client: ::1
+2025-12-05 20:01:50.111 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-05 20:01:50.116 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-05 20:01:50.121 [INF] Login page visited.
+2025-12-05 20:01:50.128 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 12ms | Client: ::1
+2025-12-05 20:01:50.132 [INF] HTTP GET /Auth/Login responded 200 in 16.4068 ms
+2025-12-05 20:01:50.141 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 30ms | Client: ::1
+2025-12-05 20:01:55.902 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-05 20:01:55.907 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-05 20:01:56.102 [INF] User Login Successful email: asim@gmail.com
+2025-12-05 20:01:56.107 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 200ms | Client: ::1
+2025-12-05 20:01:56.112 [INF] HTTP POST /Auth/Login responded 302 in 206.0474 ms
+2025-12-05 20:01:56.122 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 220ms | Client: ::1
+2025-12-05 20:01:56.136 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-05 20:01:56.141 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-05 20:01:56.168 [INF] <<< RESPONSE: GET / | Status: 200 | 27ms | Client: ::1
+2025-12-05 20:01:56.172 [INF] HTTP GET / responded 200 in 31.6121 ms
+2025-12-05 20:01:56.182 [INF] <<< RESPONSE: GET / | Status: 200 | 46ms | Client: ::1
+2025-12-05 20:02:16.669 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-05 20:02:16.678 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-05 20:02:16.684 [INF] User Logout succesfull. email: 
+2025-12-05 20:02:16.690 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 12ms | Client: ::1
+2025-12-05 20:02:16.693 [INF] HTTP POST /Auth/Logout responded 302 in 17.2324 ms
+2025-12-05 20:02:16.704 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 35ms | Client: ::1
+2025-12-05 20:02:16.720 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-05 20:02:16.724 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-05 20:02:16.729 [INF] Login page visited.
+2025-12-05 20:02:16.737 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 12ms | Client: ::1
+2025-12-05 20:02:16.741 [INF] HTTP GET /Auth/Login responded 200 in 16.7575 ms
+2025-12-05 20:02:16.749 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 29ms | Client: ::1
+2025-12-05 20:09:37.110 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 20:09:37.114 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 20:09:37.125 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 11ms | Client: ::1
+2025-12-05 20:09:37.130 [INF] HTTP GET /Auth/Register responded 200 in 15.6967 ms
+2025-12-05 20:09:37.138 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 28ms | Client: ::1
+2025-12-05 20:09:37.151 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 20:09:37.156 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-05 20:09:37.163 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 6ms | Client: ::1
+2025-12-05 20:09:37.168 [INF] HTTP GET /Auth/Register responded 200 in 11.5991 ms
+2025-12-05 20:09:37.179 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 27ms | Client: ::1
+2025-12-05 20:10:17.699 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-05 20:10:17.705 [INF] >>> REQUEST: POST /Auth/Register | Client: ::1
+2025-12-05 20:10:18.000 [INF] New user registered successfully. Email: ahd@mail.com
+2025-12-05 20:10:18.017 [INF] Role 'User' assigned to Email: ahd@mail.com
+2025-12-05 20:10:18.023 [INF] Registration completed without email confirmation for: ahd@mail.com
+2025-12-05 20:10:18.029 [INF] <<< RESPONSE: POST /Auth/Register | Status: 302 | 323ms | Client: ::1
+2025-12-05 20:10:18.034 [INF] HTTP POST /Auth/Register responded 302 in 329.8392 ms
+2025-12-05 20:10:18.043 [INF] <<< RESPONSE: POST /Auth/Register | Status: 302 | 343ms | Client: ::1
+2025-12-05 20:10:18.056 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-05 20:10:18.060 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-05 20:10:18.065 [INF] Login page visited.
+2025-12-05 20:10:18.073 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 12ms | Client: ::1
+2025-12-05 20:10:18.078 [INF] HTTP GET /Auth/Login responded 200 in 17.1611 ms
+2025-12-05 20:10:18.091 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 34ms | Client: ::1

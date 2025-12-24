@@ -1,0 +1,22 @@
+﻿@model GiveAid.Domain.Models.ApplicationUser
+@{
+    ViewData["Title"] = "User Details";
+}
+
+<h2>User Details</h2>
+
+<div class="card">
+    <div class="card-body">
+        <p><strong>Full Name:</strong> @Model.FullName</p>
+        <p><strong>Email:</strong> @Model.Email</p>
+        <p><strong>Username:</strong> @Model.UserName</p>
+        <p><strong>Address:</strong> @Model.Address</p>
+        <p><strong>City:</strong> @Model.City</p>
+        <p><strong>Country:</strong> @Model.Country</p>
+        <p><strong>Status:</strong> @(Model.IsActive ? "Active" : "Inactive")</p>
+        <p><strong>Created At:</strong> @Model.CreatedAt.ToLocalTime()</p>
+        <p><strong>Updated At:</strong> @(Model.UpdatedAt?.ToLocalTime().ToString() ?? "N/A")</p>
+    </div>
+</div>
+
+<a asp-action="Index" class="btn btn-secondary mt-3">Back</a>

@@ -1,0 +1,179 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Give Aid</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="icon" type="image/x-icon" href="/images/Nav-logo.png">
+    @* <link rel="stylesheet" href="~/css/bootstrap-icons.min.css" asp-append-version="true" /> *@
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" asp-append-version="true">
+</head>
+<body>
+
+    @{
+        bool isHomePage = ViewContext.RouteData.Values["controller"]?.ToString() == "Home" &&
+        ViewContext.RouteData.Values["action"]?.ToString() == "Index";
+    }
+
+
+    <nav class="navbar " id="navbar">
+        <div class="navbar-container d-flex justify-space-between items-center @(isHomePage ? "home-page" : "other-page")" id="navbarContainer">
+
+            <!-- LEFT: Logo + Menu -->
+            <div class="nav-left">
+                <a class="logo" asp-controller="Home" asp-action="Index">
+                    <img src="~/images/logo.png" alt="GiveAid Logo">
+                </a>
+
+                <ul class="nav-menu">
+                    <li><a class="nav-link @(ActiveLinkHelper.ActiveClass(ViewContext, "Home", "Index"))" asp-area="" asp-controller="Home" asp-action="Index">Home</a></li>
+                    <li><a class="nav-link @(ActiveLinkHelper.ActiveClass(ViewContext, "Donation", "Donate"))" asp-area="" asp-controller="Donation" asp-action="Donate">Donate</a></li>
+                    <li><a class="nav-link @(ActiveLinkHelper.ActiveClass(ViewContext, "Gallery", "Index"))" asp-area="" asp-controller="Gallery" asp-action="Index">Gallery</a></li>
+                    <li><a class="nav-link @(ActiveLinkHelper.ActiveClass(ViewContext, "ProgramEvent", "Index"))" asp-area="" asp-controller="ProgramEvent" asp-action="Index">Programs & Events</a></li>
+                    <li><a class="nav-link @(ActiveLinkHelper.ActiveClass(ViewContext, "About", "Index"))" asp-area="" asp-controller="About" asp-action="Index">About Us</a></li>
+                    <li><a class="nav-link @(ActiveLinkHelper.ActiveClass(ViewContext, "PartnerCompany", "Index"))" asp-area="" asp-controller="PartnerCompany" asp-action="Index">Partners</a></li>
+                    <li><a class="nav-link @(ActiveLinkHelper.ActiveClass(ViewContext, "Query", "Create"))" asp-area="" asp-controller="Query" asp-action="Create">Help Center</a></li>
+                    @* <li><a class="nav-link @(ActiveLinkHelper.ActiveClass(ViewContext, "Contact", "Index"))" asp-area="" asp-controller="Contact" asp-action="Index">Contact Us</a></li> *@
+                </ul>
+            </div>
+
+            <!-- RIGHT: Actions -->
+            <div class="nav-right">
+                <a asp-controller="Contact" asp-action="Index" class="btn btn-cta">Contact</a>
+                @if (User.Identity.IsAuthenticated)
+                {
+                    <div class="dropdown">
+                        <div class="profile-icon">
+                            <i class="bi bi-person-circle"></i>
+                        </div>
+                        <ul class="dropdown-menu">
+                            <li class="profile-close-icon"><i class="bi bi-x-lg"></i></li>
+                            <li class="mt-1 d-flex"><a asp-controller="Account" asp-action="Profile">Profile</a></li>
+                            <li><a asp-controller="Query" asp-action="Index">Query Response</a></li>
+                            <li><a asp-controller="InviteFriend" asp-action="Invite">Invite a Friend</a></li>
+                            <li><a asp-controller="Account" asp-action="ChangePassword">Settings</a></li>
+                            <li>
+                                <form method="post" asp-controller="Auth" asp-action="Logout">
+                                    <button class="btn bt-outline px-3 py-2">Logout</button>
+                                </form>
+                            </li>
+                        </ul>
+                    </div>
+                }
+                else
+                {
+                    <a asp-controller="Auth" asp-action="Register" class="btn btn-cta" style="background-color:#1ABC9C;">Register</a>
+                    @* <a asp-controller="Auth" asp-action="Login" class="btn btn-cta">Login</a> *@
+                }
+
+                <!-- Hamburger -->
+                <input type="checkbox" id="nav-toggle" class="nav-toggle">
+                <label for="nav-toggle" class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+            </div>
+
+        </div>
+    </nav>
+
+    <div class="">
+        <main role="main" class="">
+            @RenderBody()
+        </main>
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-logo">
+                <img src="~/images/footerlogo.png" width="160" alt="GiveAid Logo">
+                <p>
+                    GiveAid connects generous people with trusted causes, making it simple and secure to support those in need. Together, we help turn compassion into meaningful impact
+                </p>
+                <div class="d-flex gap-3 fs-3">
+                    <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a asp-controller="Home" asp-action="Index">Gallery</a></li>
+                    <li><a asp-controller="About" asp-action="Index">About Us</a></li>
+                    <li><a asp-controller="Query" asp-action="Index">Help Center</a></li>
+                    <li><a asp-controller="ProgramEvent" asp-action="Index">Programs & Events</a></li>
+                    <li><a asp-controller="Gallery" asp-action="Index">Gallery</a></li>
+                    <li><a asp-controller="Contact" asp-action="Index">Contact Us</a></li>
+                </ul>
+            </div>
+
+
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>
+                    <svg viewBox="0 -2.5 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="#08d4ac"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <title>email [#1572]</title> <desc>Created with Sketch.</desc> <defs> </defs> <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"> <g id="Dribbble-Light-Preview" transform="translate(-340.000000, -922.000000)" fill="#08d4ac"> <g id="icons" transform="translate(56.000000, 160.000000)"> <path d="M294,774.474 L284,765.649 L284,777 L304,777 L304,765.649 L294,774.474 Z M294.001,771.812 L284,762.981 L284,762 L304,762 L304,762.981 L294.001,771.812 Z" id="email-[#1572]"> </path> </g> </g> </g> </g></svg>
+                    <span>support@giveaid.org</span>
+                </p>
+                @* <p>Email: support@giveaid.org</p> *@
+                <p>
+                    <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M1 5V1H7V5L4.5 7.5L8.5 11.5L11 9H15V15H11C5.47715 15 1 10.5228 1 5Z" fill="#08d4ac"></path> </g></svg>
+                    <span>+92 300 1234567</span>
+                </p>
+                @* <p>Phone: +92 300 1234567</p> *@
+                <p>
+                    <svg viewBox="0 0 8.4666669 8.4666669" id="svg8" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg" fill="#08d4ac"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <defs id="defs2"></defs> <g id="layer1" transform="translate(0,-288.53332)"> <path d="m 15.996094,0.99609375 c -6.0632836,0 -10.9980445,4.93673065 -10.9980471,11.00000025 -3.8e-6,10.668737 10.3789061,18.779297 10.3789061,18.779297 0.364612,0.290384 0.881482,0.290384 1.246094,0 0,0 10.380882,-8.11056 10.380859,-18.779297 C 27.003893,5.9328244 22.059377,0.99609375 15.996094,0.99609375 Z m 0,6.00195315 c 2.749573,0 5.00585,2.2484784 5.005859,4.9980471 C 21.001971,14.7457 18.745685,17 15.996094,17 c -2.749591,0 -4.998064,-2.2543 -4.998047,-5.003906 9e-6,-2.7495687 2.248474,-4.9980471 4.998047,-4.9980471 z" id="path929" style="color:#08d4ac;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-feature-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#08d4ac;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#08d4ac;solid-opacity:1;vector-effect:none;fill:#08d4ac;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.99999988;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:stroke fill markers;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate" transform="matrix(0.26458333,0,0,0.26458333,0,288.53332)"></path> </g> </g></svg>
+                    <span>Pechs Block 2 74500 Karachi Pk</span>
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="footer-copyright">© 2025 Give Aid. All Rights Reserved.</p>
+
+        </div>
+    </footer>
+
+
+
+    @* LOGIN MODEL *@
+    <div id="loginModal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <i class="bi bi-x-lg"></i>
+            <h3>You need to login</h3>
+            <p>Please login to access this feature.</p>
+
+            <a href="/Auth/Login" class="btn btn-pri">Login</a>
+        </div>
+    </div>
+
+
+    <!-- GENERIC ALERT MODAL -->
+    <div id="ga-modal" class="ga-modal-overlay">
+        <div class="ga-modal">
+            <button class="ga-modal-close" onclick="closeModal()">×</button>
+            <div class="ga-modal-icon" id="gaModalIcon"></div>
+            <h3 id="gaModalTitle">Title</h3>
+            <p id="gaModalMessage">Message goes here</p>
+            <div class="ga-modal-actions">
+                <button class="ga-btn-primary" onclick="closeModal()">Okay</button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

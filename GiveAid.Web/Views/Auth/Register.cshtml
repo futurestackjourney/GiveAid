@@ -1,0 +1,130 @@
+﻿@model GiveAid.Application.DTOs.Auth.RegisterDto
+
+@{
+    ViewData["Title"] = "Register";
+}
+
+@* <style>
+    .register-container{
+    /* padding:8px 14px; */
+    position: relative;
+    width: 100%;
+    height: 115vh; /* almost full screen */
+    background-image: url('/images/b3.jpg'); /* replace with your image */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    }
+.register-form{
+    color:black;
+    position: absolute;
+    top:15px;
+    right:5%;
+    border-radius: 30px;
+    margin: 80px auto;
+    background-color: #e5fffad4;
+    /* background-color: #fff; */
+    min-width:240px;
+    max-width: 420px;
+    padding: 28px;
+    /* margin-bottom:80px; */
+}
+.form-group{
+    margin-bottom:14px;
+}
+.form-input{
+    width: 100%;
+    padding: 10px 10px;
+    font-size: 16px;
+    background: #D3E8E6;
+    border: 1.5px solid #d1d5db;
+    border-radius: 24px;
+    outline: none;
+    transition: 0.25s ease;
+}
+.form-input:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 8px #cfbade;
+}
+.form-label{
+    margin:0 10px;
+    color: #6b7280;
+    font-size: 16px;
+}
+.form-btn-div{
+        display: flex;
+    justify-content: center;
+}
+.form-btn {
+    padding: 12px 50px;
+    border-radius: 30px;
+    background-color: #1ABC9C; /* Turquoise */
+    color: #fff;
+}
+    .form-btn:hover {
+        background-color: #f1f1f1;
+        color: #1ABC9C;
+        border: 1px solid #1ABC9C;
+    }
+</style> *@
+
+
+
+<div class="register-container py-10">
+    <div class="register-form">
+        <h2>Register</h2>
+
+<div asp-validation-summary="All" class="text-danger"></div>
+        <form asp-action="Register" method="post">
+    <div class="form-group">
+        <label asp-for="FullName" class="form-label"></label>
+        <input asp-for="FullName" class="form-input" placeholder="John Doe"/>
+        <span asp-validation-for="FullName" class="error-msg"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Email" class="form-label"></label>
+        <input asp-for="Email" class="form-input" placeholder="example@mail.com"/>
+        <span asp-validation-for="Email" class="error-msg"></span>
+    </div>
+
+    <div class="form-group">
+        <div class="password-field">
+        <label asp-for="Password" class="form-label"></label>
+        <input asp-for="Password" type="password" class="form-input" id="password" placeholder="••••"/>
+        <i id="togglePassword" style="display:none;" class="bi bi-eye-slash"></i>
+        </div>
+        <span asp-validation-for="Password" class="error-msg"></span>
+    </div>
+
+    <div class="form-group">
+         <div class="password-field">
+        <label asp-for="ConfirmPassword" class="form-label"></label>
+        <input asp-for="ConfirmPassword" type="password" class="form-input" id="confirmPassword" placeholder="••••"/>
+        <i id="toggleConfirmPassword" style="display:none;" class="bi bi-eye-slash"></i>
+         </div>
+        <span asp-validation-for="ConfirmPassword" class="error-msg"></span>
+    </div>
+
+    <div class="form-btn-div mb-3">
+    <button type="submit" class="bt form-btn mt-4">Register</button>
+    </div>
+    <div class="d-flex justify-content-center px-4">
+    <a asp-area="" asp-controller="Auth" asp-action="Login" class="form-link">I have a account ? 
+        <span>Login Here</span></a>
+    </div>
+</form>
+    </div>
+</div>
+
+@* @if (TempData["success"] != null)
+{
+    <div class="alert alert-success">@TempData["success"]</div>
+} *@
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

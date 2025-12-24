@@ -1,0 +1,106 @@
+﻿@model GiveAid.Application.DTOs.QueryCreateDto
+
+
+
+<div class="custom-container">
+    <section class="help-center">
+        <div class="help-container">
+
+            <!-- Intro -->
+            <div class="help-header">
+                <h2 class="section-title">Help Center</h2>
+                <p class="sub-para">
+                    We’re here to support you. Find quick answers below or send us a message
+                    and our team will get back to you as soon as possible.
+                </p>
+            </div>
+
+            <!-- Content + Form Layout -->
+            <div class="help-grid">
+
+                <!-- Left: Helpful Content -->
+                <div class="help-content">
+                    <h3>Common Help Topics</h3>
+
+                    <div class="help-card">
+                        <h4>Donations & Payments</h4>
+                        <p>
+                            Learn how donations are processed, supported payment methods,
+                            transaction security, and refund policies.
+                        </p>
+                    </div>
+
+                    <div class="help-card">
+                        <h4>Causes & Campaigns</h4>
+                        <p>
+                            Understand how campaigns are verified, how funds are distributed,
+                            and how you can track the impact of your contribution.
+                        </p>
+                    </div>
+
+                    <div class="help-card">
+                        <h4>Account & Profile</h4>
+                        <p>
+                            Get help with account creation, login issues, or managing your
+                            personal information.
+                        </p>
+                    </div>
+
+                    <div class="help-card">
+                        <h4>Transparency & Trust</h4>
+                        <p>
+                            We work only with verified partners and provide regular updates to
+                            ensure accountability and trust.
+                        </p>
+                    </div>
+
+                    <div class="support-note">
+                        <strong>Response Time:</strong> Our support team usually responds
+                        within <span>24–48 hours</span>.
+                    </div>
+                </div>
+
+                <!-- Right: Query Form -->
+                <div>
+                    <div class="help-form">
+                        <h3 class="">Raise a Query</h3>
+                        <p class="form-desc">
+                            Please provide clear details so we can assist you efficiently.
+                        </p>
+
+                        <form asp-action="Create" method="post" id="helpForm">
+                            <div class="form-group">
+                                <label asp-for="Subject"></label>
+                                <input asp-for="Subject" required />
+                                <span asp-validation-for="Subject" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="Message"></label>
+                                <textarea asp-for="Message" rows="4" required></textarea>
+                                <span asp-validation-for="Message" class="text-danger"></span>
+                            </div>
+
+                            <button type="submit" class="bt btn-pri">Send Message</button>
+                        </form>
+
+                        <p class="form-foot">
+                            Your message is important to us. We appreciate your patience.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+</div>
+
+<script>
+        openModal({
+      title: "Donation Successful",
+      message: "Thank you for your generosity. Your donation will make a real impact.",
+      type: "success"
+    });
+
+</script>
+

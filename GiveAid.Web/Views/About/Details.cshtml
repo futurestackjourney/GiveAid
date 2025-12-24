@@ -1,0 +1,23 @@
+﻿@model GiveAid.Application.DTOs.AboutSectionDto
+
+<div class="custom-container pb-5 mb-5">
+    <h1 class="section-title pt-5">Deatils of @Model.Title</h1>
+    <div class="custom-card-grid- mb-3">
+        <div class="about-card-left">
+        <h2 class="pt-10">@Model.Title</h2>
+            <div class="content">
+                 @Html.Raw(Model.Content)
+            </div>
+            <a asp-action="Index" class="btn-small btn-pri mt-3">Back to About Us</a>
+    </div>
+
+    <div class="about-card-right">
+@if (Model.ImageUrls != null && Model.ImageUrls.Any())
+{
+    foreach (var img in Model.ImageUrls)
+    {
+        <img src="@img" alt="@Model.Title" style="width:100%; height: 100%; object-fit:cover;" />
+    }
+}
+    </div>
+</div>

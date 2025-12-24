@@ -1,0 +1,143 @@
+﻿@model IEnumerable<GiveAid.Application.DTOs.AboutSectionDto>
+
+@{
+    ViewData["Title"] = "About Us";
+}
+
+<style>
+    .about-section {
+        background-color: #fefefe;
+        padding: 60px 20px;
+    }
+
+    .about-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        background-color: #ffffff;
+    }
+
+        .about-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+    .about-card-images img {
+        width: 100%;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    .about-pri-title {
+        color: #1ABC9C;
+        font-weight: 600;
+    }
+
+    .btn-primary {
+        background-color: #1ABC9C;
+        border-color: #1ABC9C;
+    }
+
+        .btn-primary:hover {
+            background-color: #159a85;
+            border-color: #159a85;
+        }
+
+        .about-banner{
+        position: relative;
+        width: 100%;
+        height: 100vh;
+        background-image: url('/images/about-bg.jpg');
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        align-items: center;
+        justify-content: left;
+        padding: 40px 40px 40px 85px;
+        background-color: #d4fff6;
+        }
+
+        .about-hero {
+        text-align: left;
+        max-width: 400px;
+
+        }
+
+  /*   .custom-container{
+        border-radius: 28px;
+        background-color:#efefef;
+        padding-top: 40px;
+    } */
+
+</style>
+
+<div class="about-banner animate-on-scroll animate-right">
+    <div class="about-hero ">
+        <h1 class="hero-heading animate-on-scroll animate-left">About Us</h1>
+        <p class="section-title-second animate-on-scroll animate-bottom">At GiveAid, we believe in the power of collective action to make a meaningful difference. Our mission is to connect generous hearts with causes that matter, creating opportunities for positive impact and lasting change in communities around the world</p>
+        <a href="" class="bt btn-pri animate-on-scroll animate-bottom">Learn More</a>
+        @* <p class="section-title-second">A journey of compassion, purpose, and commitment to helping those in need.</p> *@
+    </div>
+</div>
+
+
+<div class="custom-container">
+    <div class="" >
+        @foreach (var aboutSection in Model)
+        {
+            <div class="about-card d-flex flex-wrap align-items-center mb-5 p-3 shadow-sm rounded animate-on-scroll animate-bottom">
+
+                @* Content Section *@
+                <div class="about-card-content col-md-7 animate-on-scroll animate-left">
+                    <h3 class="about-pri-title mb-2">@aboutSection.Title</h3>
+                    <div class="content mb-3">
+                        @Html.Raw(aboutSection.Content)
+                    </div>
+                    <a asp-action="Details" asp-route-key="@aboutSection.Key" class="btn-small btn-pri">
+                        Read more
+                    </a>
+                </div>
+
+                @* Image Section *@
+                @if (aboutSection.ImageUrls != null && aboutSection.ImageUrls.Any())
+                {
+                    <div class="about-card-images col-md-5 mb-3 mb-md-0 animate-on-scroll animate-right">
+                        <div class="d-flex flex-wrap gap-2">
+                            @foreach (var img in aboutSection.ImageUrls)
+                            {
+                                <img src="@img" alt="@aboutSection.Title" class="img-fluid rounded" />
+                            }
+                        </div>
+                    </div>
+                }
+
+
+            </div>
+        }
+    </div>
+
+    @* <div class="custom-card-grid">
+        @foreach (var aboutSection in Model)
+        {
+            <div class="about-card">
+                @if (aboutSection.ImageUrls != null && aboutSection.ImageUrls.Any())
+                {
+                    <div class="about-card-images">
+                        @foreach (var img in aboutSection.ImageUrls)
+                        {
+                            <img src="@img" alt="@aboutSection.Title" class="img-fluid mb-2" />
+                        }
+                    </div>
+                }
+
+                <div class="about-card-content">
+                    <h3 class="about-pri-title">@aboutSection.Title</h3>
+                    <div class="content">
+                        @Html.Raw(aboutSection.Content)
+                    </div>
+                    <a asp-action="Details" asp-route-key="@aboutSection.Key" class="bt btn-small-green mt-2">
+                        Read more
+                    </a>
+                </div>
+            </div>
+        }
+    </div> *@
+</div>

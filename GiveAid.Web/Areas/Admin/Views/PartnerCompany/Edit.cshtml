@@ -1,0 +1,41 @@
+﻿@model GiveAid.Application.DTOs.PartnerCompanyUpdateDto
+
+<h2>Edit Partner Company</h2>
+
+<form asp-action="Edit" enctype="multipart/form-data" method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="mb-3">
+        <label asp-for="Name" class="form-label"></label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Description" class="form-label"></label>
+        <input asp-for="Description" class="form-control" />
+        <span asp-validation-for="Description" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label>Current Logo</label><br />
+        @if (!string.IsNullOrEmpty(Model.OldLogoUrl))
+        {
+            <img src="@Model.OldLogoUrl" style="height:60px" />
+        }
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="LogoFile" class="form-label">Change Logo</label>
+        <input asp-for="LogoFile" type="file" class="form-control" />
+        <span asp-validation-for="LogoFile" class="text-danger"></span>
+    </div>
+
+    <div class="form-check mb-3">
+        <input asp-for="IsDeleted" class="form-check-input" />
+        <label asp-for="IsDeleted" class="form-check-label">Soft Delete</label>
+    </div>
+
+    <button type="submit" class="btn btn-success">Update</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

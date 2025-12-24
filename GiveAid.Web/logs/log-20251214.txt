@@ -1,0 +1,1889 @@
+2025-12-14 23:01:17.659 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-14 23:01:17.756 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-14 23:01:24.319 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:01:24.462 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:01:25.279 [INF] <<< RESPONSE: GET / | Status: 200 | 817ms | Client: ::1
+2025-12-14 23:01:25.291 [INF] HTTP GET / responded 200 in 954.9628 ms
+2025-12-14 23:01:25.313 [INF] <<< RESPONSE: GET / | Status: 200 | 1018ms | Client: ::1
+2025-12-14 23:01:25.317 [INF] >>> REQUEST: GET /images/logo.png | Client: ::1
+2025-12-14 23:01:25.317 [INF] >>> REQUEST: GET /css/site.css | Client: ::1
+2025-12-14 23:01:25.317 [INF] >>> REQUEST: GET /lib/bootstrap/dist/css/bootstrap.min.css | Client: ::1
+2025-12-14 23:01:25.317 [INF] >>> REQUEST: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Client: ::1
+2025-12-14 23:01:25.334 [INF] HTTP GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png responded 304 in 1.3573 ms
+2025-12-14 23:01:25.367 [INF] HTTP GET /images/logo.png responded 200 in 44.9288 ms
+2025-12-14 23:01:25.367 [INF] HTTP GET /css/site.css responded 200 in 40.1890 ms
+2025-12-14 23:01:25.367 [INF] <<< RESPONSE: GET /partner-company/fea0fc89-8e86-447d-bdc1-746c7594e48c.png | Status: 304 | 49ms | Client: ::1
+2025-12-14 23:01:25.378 [INF] >>> REQUEST: GET /lib/jquery/dist/jquery.min.js | Client: ::1
+2025-12-14 23:01:25.378 [INF] >>> REQUEST: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Client: ::1
+2025-12-14 23:01:25.380 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:01:25.381 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 51.7681 ms
+2025-12-14 23:01:25.382 [INF] >>> REQUEST: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Client: ::1
+2025-12-14 23:01:25.384 [INF] <<< RESPONSE: GET /images/logo.png | Status: 200 | 66ms | Client: ::1
+2025-12-14 23:01:25.397 [INF] <<< RESPONSE: GET /css/site.css | Status: 200 | 79ms | Client: ::1
+2025-12-14 23:01:25.402 [INF] >>> REQUEST: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Client: ::1
+2025-12-14 23:01:25.405 [INF] >>> REQUEST: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Client: ::1
+2025-12-14 23:01:25.413 [INF] HTTP GET /js/site.js responded 200 in 1.7507 ms
+2025-12-14 23:01:25.420 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/css/bootstrap.min.css | Status: 200 | 102ms | Client: ::1
+2025-12-14 23:01:25.423 [INF] >>> REQUEST: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Client: ::1
+2025-12-14 23:01:25.424 [INF] HTTP GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png responded 304 in 0.5196 ms
+2025-12-14 23:01:25.429 [INF] >>> REQUEST: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Client: ::1
+2025-12-14 23:01:25.431 [INF] >>> REQUEST: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Client: ::1
+2025-12-14 23:01:25.435 [INF] HTTP GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png responded 304 in 0.2894 ms
+2025-12-14 23:01:25.439 [INF] HTTP GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png responded 304 in 0.4421 ms
+2025-12-14 23:01:25.448 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 68ms | Client: ::1
+2025-12-14 23:01:25.452 [INF] >>> REQUEST: GET /partner-company/30afa9b5-6a7e-461d-8795-ef944e15c27b.png | Client: ::1
+2025-12-14 23:01:25.455 [INF] HTTP GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png responded 304 in 0.3480 ms
+2025-12-14 23:01:25.464 [INF] <<< RESPONSE: GET /partner-company/017d4ec7-d78d-4bd2-a02d-a5fc7a1baafc.png | Status: 304 | 82ms | Client: ::1
+2025-12-14 23:01:25.469 [INF] HTTP GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png responded 304 in 0.3806 ms
+2025-12-14 23:01:25.472 [INF] HTTP GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png responded 304 in 0.3784 ms
+2025-12-14 23:01:25.481 [INF] <<< RESPONSE: GET /partner-company/9b911e2a-1478-4a77-882d-fe24369c3f2d.png | Status: 304 | 79ms | Client: ::1
+2025-12-14 23:01:25.490 [INF] <<< RESPONSE: GET /partner-company/6df60d55-49fa-4008-810c-eb300e9f8cf9.png | Status: 304 | 84ms | Client: ::1
+2025-12-14 23:01:25.496 [INF] >>> REQUEST: GET /partner-company/7421d47b-9208-4b0a-a091-4de00d2d406c.png | Client: ::1
+2025-12-14 23:01:25.501 [INF] HTTP GET /partner-company/30afa9b5-6a7e-461d-8795-ef944e15c27b.png responded 304 in 0.3800 ms
+2025-12-14 23:01:25.513 [INF] <<< RESPONSE: GET /partner-company/f9401688-2061-4cb7-b405-a6e341d231c0.png | Status: 304 | 89ms | Client: ::1
+2025-12-14 23:01:25.518 [INF] >>> REQUEST: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Client: ::1
+2025-12-14 23:01:25.529 [INF] <<< RESPONSE: GET /partner-company/baa64d0c-f0d8-484c-913d-b3c37bdd2e1c.png | Status: 304 | 99ms | Client: ::1
+2025-12-14 23:01:25.541 [INF] <<< RESPONSE: GET /partner-company/dc7167bd-b03d-4457-8d64-94462f2dd573.png | Status: 304 | 109ms | Client: ::1
+2025-12-14 23:01:25.546 [INF] >>> REQUEST: GET /images/flood.jpg | Client: ::1
+2025-12-14 23:01:25.551 [INF] >>> REQUEST: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Client: ::1
+2025-12-14 23:01:25.556 [INF] HTTP GET /partner-company/7421d47b-9208-4b0a-a091-4de00d2d406c.png responded 304 in 0.4989 ms
+2025-12-14 23:01:25.565 [INF] <<< RESPONSE: GET /partner-company/30afa9b5-6a7e-461d-8795-ef944e15c27b.png | Status: 304 | 113ms | Client: ::1
+2025-12-14 23:01:25.570 [INF] >>> REQUEST: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Client: ::1
+2025-12-14 23:01:25.573 [INF] HTTP GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg responded 304 in 0.4188 ms
+2025-12-14 23:01:25.579 [INF] >>> REQUEST: GET /images/orphans.jpg | Client: ::1
+2025-12-14 23:01:25.584 [INF] >>> REQUEST: GET /images/education.jpg | Client: ::1
+2025-12-14 23:01:25.588 [INF] HTTP GET /images/flood.jpg responded 304 in 0.3316 ms
+2025-12-14 23:01:25.593 [INF] HTTP GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg responded 304 in 0.3888 ms
+2025-12-14 23:01:25.604 [INF] <<< RESPONSE: GET /partner-company/7421d47b-9208-4b0a-a091-4de00d2d406c.png | Status: 304 | 108ms | Client: ::1
+2025-12-14 23:01:25.632 [INF] >>> REQUEST: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Client: ::1
+2025-12-14 23:01:25.633 [INF] HTTP GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg responded 304 in 17.4743 ms
+2025-12-14 23:01:25.636 [INF] <<< RESPONSE: GET /program-events/7e876b31-975d-44e5-b9e3-35e566db33d8.jpg | Status: 304 | 118ms | Client: ::1
+2025-12-14 23:01:25.641 [INF] HTTP GET /images/orphans.jpg responded 304 in 0.4846 ms
+2025-12-14 23:01:25.646 [INF] HTTP GET /images/education.jpg responded 304 in 0.4969 ms
+2025-12-14 23:01:25.655 [INF] <<< RESPONSE: GET /images/flood.jpg | Status: 304 | 108ms | Client: ::1
+2025-12-14 23:01:25.665 [INF] <<< RESPONSE: GET /program-events/5256764b-74fb-49bb-a63a-6d4c37297921.jpg | Status: 304 | 114ms | Client: ::1
+2025-12-14 23:01:25.670 [INF] >>> REQUEST: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Client: ::1
+2025-12-14 23:01:25.674 [INF] HTTP GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg responded 304 in 0.3766 ms
+2025-12-14 23:01:25.684 [INF] <<< RESPONSE: GET /program-events/33429c4b-ebcc-4a5e-b543-a7e1a9936702.jpg | Status: 304 | 114ms | Client: ::1
+2025-12-14 23:01:25.688 [INF] >>> REQUEST: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Client: ::1
+2025-12-14 23:01:25.698 [INF] <<< RESPONSE: GET /images/orphans.jpg | Status: 304 | 119ms | Client: ::1
+2025-12-14 23:01:25.707 [INF] <<< RESPONSE: GET /images/education.jpg | Status: 304 | 122ms | Client: ::1
+2025-12-14 23:01:25.713 [INF] >>> REQUEST: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Client: ::1
+2025-12-14 23:01:25.721 [INF] HTTP GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg responded 304 in 0.2924 ms
+2025-12-14 23:01:25.732 [INF] <<< RESPONSE: GET /gallery/a8c1d667-2ab5-48e7-8bd5-a9b503c4723f.jpg | Status: 304 | 120ms | Client: ::1
+2025-12-14 23:01:25.742 [INF] HTTP GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg responded 304 in 0.4778 ms
+2025-12-14 23:01:25.746 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 338.3913 ms
+2025-12-14 23:01:25.747 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 342.5502 ms
+2025-12-14 23:01:25.753 [INF] HTTP GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg responded 304 in 0.4335 ms
+2025-12-14 23:01:25.765 [INF] <<< RESPONSE: GET /gallery/b9c098c3-fa4e-4b35-9ae8-3c4156cbf067.jpg | Status: 304 | 95ms | Client: ::1
+2025-12-14 23:01:25.788 [INF] <<< RESPONSE: GET /gallery/28a8181d-af50-490f-9f56-2f2664741996.jpg | Status: 304 | 100ms | Client: ::1
+2025-12-14 23:01:25.815 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js | Status: 200 | 436ms | Client: ::1
+2025-12-14 23:01:25.821 [INF] <<< RESPONSE: GET /lib/jquery/dist/jquery.min.js | Status: 200 | 443ms | Client: ::1
+2025-12-14 23:01:25.833 [INF] <<< RESPONSE: GET /gallery/05df8484-dadb-420b-a025-35e54d33f415.jpg | Status: 304 | 120ms | Client: ::1
+2025-12-14 23:01:25.863 [INF] >>> REQUEST: GET /images/hero8.png | Client: ::1
+2025-12-14 23:01:25.867 [INF] HTTP GET /images/hero8.png responded 304 in 0.3046 ms
+2025-12-14 23:01:25.876 [INF] <<< RESPONSE: GET /images/hero8.png | Status: 304 | 13ms | Client: ::1
+2025-12-14 23:01:36.896 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:01:36.906 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:01:36.978 [INF] <<< RESPONSE: GET / | Status: 200 | 72ms | Client: ::1
+2025-12-14 23:01:36.984 [INF] HTTP GET / responded 200 in 82.4126 ms
+2025-12-14 23:01:36.995 [INF] <<< RESPONSE: GET / | Status: 200 | 99ms | Client: ::1
+2025-12-14 23:01:37.121 [INF] >>> REQUEST: GET /images/Nav-logo.png | Client: ::1
+2025-12-14 23:01:37.129 [INF] HTTP GET /images/Nav-logo.png responded 304 in 3.4879 ms
+2025-12-14 23:01:37.139 [INF] <<< RESPONSE: GET /images/Nav-logo.png | Status: 304 | 17ms | Client: ::1
+2025-12-14 23:01:37.883 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:01:37.893 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:01:37.923 [INF] <<< RESPONSE: GET / | Status: 200 | 30ms | Client: ::1
+2025-12-14 23:01:37.927 [INF] HTTP GET / responded 200 in 40.8144 ms
+2025-12-14 23:01:37.941 [INF] <<< RESPONSE: GET / | Status: 200 | 58ms | Client: ::1
+2025-12-14 23:01:48.535 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:01:48.540 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:01:48.561 [INF] <<< RESPONSE: GET / | Status: 200 | 20ms | Client: ::1
+2025-12-14 23:01:48.566 [INF] HTTP GET / responded 200 in 26.1641 ms
+2025-12-14 23:01:48.579 [INF] <<< RESPONSE: GET / | Status: 200 | 43ms | Client: ::1
+2025-12-14 23:01:49.387 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:01:49.391 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:01:49.409 [INF] <<< RESPONSE: GET / | Status: 200 | 18ms | Client: ::1
+2025-12-14 23:01:49.414 [INF] HTTP GET / responded 200 in 23.8460 ms
+2025-12-14 23:01:49.428 [INF] <<< RESPONSE: GET / | Status: 200 | 41ms | Client: ::1
+2025-12-14 23:01:53.491 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:01:53.514 [INF] HTTP GET /Donation/Donate responded 302 in 18.6652 ms
+2025-12-14 23:01:53.524 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 33ms | Client: ::1
+2025-12-14 23:01:53.535 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:01:53.543 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:01:53.573 [INF] Login page visited.
+2025-12-14 23:01:53.655 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 111ms | Client: ::1
+2025-12-14 23:01:53.660 [INF] HTTP GET /Auth/Login responded 200 in 120.1260 ms
+2025-12-14 23:01:53.671 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 135ms | Client: ::1
+2025-12-14 23:01:56.489 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-14 23:01:56.495 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-14 23:01:56.521 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 26ms | Client: ::1
+2025-12-14 23:01:56.525 [INF] HTTP GET /Gallery responded 200 in 31.0994 ms
+2025-12-14 23:01:56.535 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 45ms | Client: ::1
+2025-12-14 23:01:56.537 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-14 23:01:56.544 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-14 23:01:56.554 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 10ms | Client: ::1
+2025-12-14 23:01:56.559 [INF] HTTP GET /Gallery responded 200 in 15.5511 ms
+2025-12-14 23:01:56.573 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 35ms | Client: ::1
+2025-12-14 23:01:56.593 [INF] >>> REQUEST: GET /gallery/b96898df-59cc-41cf-a126-5131b16c0e1f.jpg | Client: ::1
+2025-12-14 23:01:56.602 [INF] >>> REQUEST: GET /gallery/e0980c4a-70c6-4689-a44e-8df165c445c8.jpg | Client: ::1
+2025-12-14 23:01:56.670 [INF] HTTP GET /gallery/b96898df-59cc-41cf-a126-5131b16c0e1f.jpg responded 200 in 72.9422 ms
+2025-12-14 23:01:56.687 [INF] <<< RESPONSE: GET /gallery/b96898df-59cc-41cf-a126-5131b16c0e1f.jpg | Status: 200 | 94ms | Client: ::1
+2025-12-14 23:01:56.753 [INF] HTTP GET /gallery/e0980c4a-70c6-4689-a44e-8df165c445c8.jpg responded 200 in 146.5273 ms
+2025-12-14 23:01:56.760 [INF] <<< RESPONSE: GET /gallery/e0980c4a-70c6-4689-a44e-8df165c445c8.jpg | Status: 200 | 157ms | Client: ::1
+2025-12-14 23:01:58.674 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:01:58.679 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:01:58.693 [INF] <<< RESPONSE: GET / | Status: 200 | 13ms | Client: ::1
+2025-12-14 23:01:58.698 [INF] HTTP GET / responded 200 in 19.5513 ms
+2025-12-14 23:01:58.708 [INF] <<< RESPONSE: GET / | Status: 200 | 33ms | Client: ::1
+2025-12-14 23:01:58.711 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:01:58.715 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:01:58.729 [INF] <<< RESPONSE: GET / | Status: 200 | 13ms | Client: ::1
+2025-12-14 23:01:58.734 [INF] HTTP GET / responded 200 in 18.3411 ms
+2025-12-14 23:01:58.743 [INF] <<< RESPONSE: GET / | Status: 200 | 32ms | Client: ::1
+2025-12-14 23:02:23.820 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:02:23.826 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:02:23.829 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 2ms | Client: ::1
+2025-12-14 23:02:23.832 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 8.8322 ms
+2025-12-14 23:02:23.839 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 18ms | Client: ::1
+2025-12-14 23:02:23.957 [INF] >>> REQUEST: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map | Client: ::1
+2025-12-14 23:02:24.014 [INF] >>> REQUEST: GET /lib/bootstrap/dist/css/bootstrap.min.css.map | Client: ::1
+2025-12-14 23:02:24.043 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 70.8282 ms
+2025-12-14 23:02:24.101 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 61.8982 ms
+2025-12-14 23:02:24.137 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/css/bootstrap.min.css.map | Status: 200 | 122ms | Client: ::1
+2025-12-14 23:02:24.119 [INF] <<< RESPONSE: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map | Status: 200 | 162ms | Client: ::1
+2025-12-14 23:03:05.797 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:03:05.802 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:03:05.832 [INF] <<< RESPONSE: GET / | Status: 200 | 29ms | Client: ::1
+2025-12-14 23:03:05.836 [INF] HTTP GET / responded 200 in 33.8491 ms
+2025-12-14 23:03:05.845 [INF] <<< RESPONSE: GET / | Status: 200 | 48ms | Client: ::1
+2025-12-14 23:03:05.888 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:03:05.894 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:03:05.898 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 4ms | Client: ::1
+2025-12-14 23:03:05.902 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 9.7025 ms
+2025-12-14 23:03:05.912 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 23ms | Client: ::1
+2025-12-14 23:05:19.956 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:05:19.961 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:05:19.987 [INF] <<< RESPONSE: GET / | Status: 200 | 26ms | Client: ::1
+2025-12-14 23:05:19.991 [INF] HTTP GET / responded 200 in 30.7534 ms
+2025-12-14 23:05:20.001 [INF] <<< RESPONSE: GET / | Status: 200 | 44ms | Client: ::1
+2025-12-14 23:05:20.038 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:05:20.055 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:05:20.060 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 4ms | Client: ::1
+2025-12-14 23:05:20.063 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 8.8935 ms
+2025-12-14 23:05:20.073 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 35ms | Client: ::1
+2025-12-14 23:05:52.441 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:05:52.446 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:05:52.597 [INF] <<< RESPONSE: GET / | Status: 200 | 151ms | Client: ::1
+2025-12-14 23:05:52.607 [INF] HTTP GET / responded 200 in 161.8497 ms
+2025-12-14 23:05:52.641 [INF] <<< RESPONSE: GET / | Status: 200 | 200ms | Client: ::1
+2025-12-14 23:05:52.708 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:05:52.774 [INF] HTTP GET /js/site.js responded 200 in 5.1337 ms
+2025-12-14 23:05:52.785 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 76ms | Client: ::1
+2025-12-14 23:05:52.814 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:05:52.846 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:05:52.868 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 22ms | Client: ::1
+2025-12-14 23:05:52.911 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 67.7123 ms
+2025-12-14 23:05:52.937 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 124ms | Client: ::1
+2025-12-14 23:05:55.297 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:05:55.303 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:05:55.331 [INF] <<< RESPONSE: GET / | Status: 200 | 27ms | Client: ::1
+2025-12-14 23:05:55.335 [INF] HTTP GET / responded 200 in 32.3145 ms
+2025-12-14 23:05:55.346 [INF] <<< RESPONSE: GET / | Status: 200 | 48ms | Client: ::1
+2025-12-14 23:05:55.381 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:05:55.398 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:05:55.409 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:05:55.420 [INF] HTTP GET /js/site.js responded 304 in 0.6867 ms
+2025-12-14 23:05:55.429 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 19ms | Client: ::1
+2025-12-14 23:05:55.442 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 43ms | Client: ::1
+2025-12-14 23:05:55.445 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 40.2834 ms
+2025-12-14 23:05:55.458 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 76ms | Client: ::1
+2025-12-14 23:06:26.174 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:06:26.178 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:06:26.182 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 3ms | Client: ::1
+2025-12-14 23:06:26.185 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 7.5080 ms
+2025-12-14 23:06:26.194 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 19ms | Client: ::1
+2025-12-14 23:07:08.741 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:07:08.747 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:07:08.880 [INF] <<< RESPONSE: GET / | Status: 200 | 132ms | Client: ::1
+2025-12-14 23:07:08.884 [INF] HTTP GET / responded 200 in 137.1630 ms
+2025-12-14 23:07:08.896 [INF] <<< RESPONSE: GET / | Status: 200 | 154ms | Client: ::1
+2025-12-14 23:07:08.961 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:07:08.966 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:07:08.971 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 4ms | Client: ::1
+2025-12-14 23:07:08.975 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 8.7817 ms
+2025-12-14 23:07:08.985 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 24ms | Client: ::1
+2025-12-14 23:07:09.039 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:07:09.046 [INF] HTTP GET /js/site.js responded 200 in 1.3891 ms
+2025-12-14 23:07:09.058 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 19ms | Client: ::1
+2025-12-14 23:07:11.965 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:07:11.970 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:07:11.993 [INF] <<< RESPONSE: GET / | Status: 200 | 22ms | Client: ::1
+2025-12-14 23:07:11.999 [INF] HTTP GET / responded 200 in 29.2866 ms
+2025-12-14 23:07:12.008 [INF] <<< RESPONSE: GET / | Status: 200 | 42ms | Client: ::1
+2025-12-14 23:07:12.049 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:07:12.058 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:07:12.064 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:07:12.070 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 11ms | Client: ::1
+2025-12-14 23:07:12.074 [INF] HTTP GET /js/site.js responded 304 in 0.4289 ms
+2025-12-14 23:07:12.085 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 26.8724 ms
+2025-12-14 23:07:12.097 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 32ms | Client: ::1
+2025-12-14 23:07:12.108 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 59ms | Client: ::1
+2025-12-14 23:07:36.335 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:07:36.341 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:07:36.483 [INF] <<< RESPONSE: GET / | Status: 200 | 141ms | Client: ::1
+2025-12-14 23:07:36.489 [INF] HTTP GET / responded 200 in 148.9671 ms
+2025-12-14 23:07:36.499 [INF] <<< RESPONSE: GET / | Status: 200 | 163ms | Client: ::1
+2025-12-14 23:07:36.621 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:07:36.627 [INF] HTTP GET /js/site.js responded 200 in 2.3623 ms
+2025-12-14 23:07:36.639 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 18ms | Client: ::1
+2025-12-14 23:08:02.717 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:08:02.721 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:08:02.911 [INF] <<< RESPONSE: GET / | Status: 200 | 189ms | Client: ::1
+2025-12-14 23:08:02.917 [INF] HTTP GET / responded 200 in 196.7115 ms
+2025-12-14 23:08:02.926 [INF] <<< RESPONSE: GET / | Status: 200 | 209ms | Client: ::1
+2025-12-14 23:08:11.582 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-14 23:08:11.703 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-14 23:08:14.640 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:08:14.761 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:08:15.843 [INF] <<< RESPONSE: GET / | Status: 200 | 1081ms | Client: ::1
+2025-12-14 23:08:15.859 [INF] HTTP GET / responded 200 in 1199.4332 ms
+2025-12-14 23:08:15.882 [INF] <<< RESPONSE: GET / | Status: 200 | 1268ms | Client: ::1
+2025-12-14 23:10:45.920 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:10:45.929 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:10:46.105 [INF] <<< RESPONSE: GET / | Status: 200 | 175ms | Client: ::1
+2025-12-14 23:10:46.111 [INF] HTTP GET / responded 200 in 185.7269 ms
+2025-12-14 23:10:46.124 [INF] <<< RESPONSE: GET / | Status: 200 | 203ms | Client: ::1
+2025-12-14 23:10:46.153 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:10:46.178 [INF] HTTP GET /js/site.js responded 200 in 19.1699 ms
+2025-12-14 23:10:46.188 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 34ms | Client: ::1
+2025-12-14 23:11:02.853 [INF] >>> REQUEST: GET /Contact | Client: ::1
+2025-12-14 23:11:02.879 [INF] >>> REQUEST: GET /Contact | Client: ::1
+2025-12-14 23:11:03.134 [INF] <<< RESPONSE: GET /Contact | Status: 200 | 254ms | Client: ::1
+2025-12-14 23:11:03.143 [INF] HTTP GET /Contact responded 200 in 281.2658 ms
+2025-12-14 23:11:03.171 [INF] <<< RESPONSE: GET /Contact | Status: 200 | 318ms | Client: ::1
+2025-12-14 23:11:03.207 [INF] >>> REQUEST: GET /images/contact2.png | Client: ::1
+2025-12-14 23:11:03.223 [INF] >>> REQUEST: GET /images/contact3.png | Client: ::1
+2025-12-14 23:11:03.246 [INF] >>> REQUEST: GET /images/contact4.png | Client: ::1
+2025-12-14 23:11:03.257 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:11:03.260 [INF] >>> REQUEST: GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js | Client: ::1
+2025-12-14 23:11:03.262 [INF] >>> REQUEST: GET /lib/jquery-validation/dist/jquery.validate.min.js | Client: ::1
+2025-12-14 23:11:03.275 [INF] HTTP GET /js/site.js responded 304 in 2.2884 ms
+2025-12-14 23:11:03.323 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 66ms | Client: ::1
+2025-12-14 23:11:03.329 [INF] HTTP GET /images/contact4.png responded 200 in 67.2591 ms
+2025-12-14 23:11:03.393 [INF] HTTP GET /images/contact3.png responded 200 in 161.1360 ms
+2025-12-14 23:11:03.402 [INF] HTTP GET /images/contact2.png responded 200 in 186.8789 ms
+2025-12-14 23:11:03.426 [INF] <<< RESPONSE: GET /images/contact4.png | Status: 200 | 180ms | Client: ::1
+2025-12-14 23:11:03.434 [INF] <<< RESPONSE: GET /images/contact3.png | Status: 200 | 210ms | Client: ::1
+2025-12-14 23:11:03.445 [INF] <<< RESPONSE: GET /images/contact2.png | Status: 200 | 238ms | Client: ::1
+2025-12-14 23:11:03.489 [INF] HTTP GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js responded 200 in 211.1315 ms
+2025-12-14 23:11:03.505 [INF] <<< RESPONSE: GET /lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js | Status: 200 | 245ms | Client: ::1
+2025-12-14 23:11:03.516 [INF] HTTP GET /lib/jquery-validation/dist/jquery.validate.min.js responded 200 in 228.6472 ms
+2025-12-14 23:11:03.528 [INF] <<< RESPONSE: GET /lib/jquery-validation/dist/jquery.validate.min.js | Status: 200 | 266ms | Client: ::1
+2025-12-14 23:11:06.364 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-14 23:11:06.374 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-14 23:11:06.449 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 74ms | Client: ::1
+2025-12-14 23:11:06.454 [INF] HTTP GET /Auth/Register responded 200 in 85.7467 ms
+2025-12-14 23:11:06.465 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 101ms | Client: ::1
+2025-12-14 23:11:06.493 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:11:06.499 [INF] HTTP GET /js/site.js responded 304 in 0.7801 ms
+2025-12-14 23:11:06.510 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 16ms | Client: ::1
+2025-12-14 23:11:06.522 [INF] >>> REQUEST: GET /images/authbg.jpg | Client: ::1
+2025-12-14 23:11:06.676 [INF] HTTP GET /images/authbg.jpg responded 200 in 148.6823 ms
+2025-12-14 23:11:06.686 [INF] <<< RESPONSE: GET /images/authbg.jpg | Status: 200 | 163ms | Client: ::1
+2025-12-14 23:11:19.210 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:11:19.237 [INF] HTTP GET /Donation/Donate responded 302 in 22.7713 ms
+2025-12-14 23:11:19.259 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 49ms | Client: ::1
+2025-12-14 23:11:19.292 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:11:19.309 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:11:19.375 [INF] Login page visited.
+2025-12-14 23:11:19.457 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 148ms | Client: ::1
+2025-12-14 23:11:19.466 [INF] HTTP GET /Auth/Login responded 200 in 165.0653 ms
+2025-12-14 23:11:19.484 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 191ms | Client: ::1
+2025-12-14 23:11:19.531 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:11:19.540 [INF] HTTP GET /js/site.js responded 304 in 0.5152 ms
+2025-12-14 23:11:19.563 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 31ms | Client: ::1
+2025-12-14 23:11:21.310 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:11:21.316 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:11:21.360 [INF] <<< RESPONSE: GET / | Status: 200 | 43ms | Client: ::1
+2025-12-14 23:11:21.365 [INF] HTTP GET / responded 200 in 50.5180 ms
+2025-12-14 23:11:21.375 [INF] <<< RESPONSE: GET / | Status: 200 | 65ms | Client: ::1
+2025-12-14 23:11:22.505 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:11:22.520 [INF] HTTP GET /Donation/Donate responded 302 in 10.1432 ms
+2025-12-14 23:11:22.533 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 27ms | Client: ::1
+2025-12-14 23:11:22.551 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:11:22.560 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:11:22.595 [INF] Login page visited.
+2025-12-14 23:11:22.613 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 53ms | Client: ::1
+2025-12-14 23:11:22.618 [INF] HTTP GET /Auth/Login responded 200 in 59.7263 ms
+2025-12-14 23:11:22.630 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 79ms | Client: ::1
+2025-12-14 23:11:22.676 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:11:22.683 [INF] HTTP GET /js/site.js responded 304 in 2.5074 ms
+2025-12-14 23:11:22.711 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 34ms | Client: ::1
+2025-12-14 23:11:23.866 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:11:23.871 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:11:23.899 [INF] <<< RESPONSE: GET / | Status: 200 | 27ms | Client: ::1
+2025-12-14 23:11:23.905 [INF] HTTP GET / responded 200 in 33.7912 ms
+2025-12-14 23:11:23.920 [INF] <<< RESPONSE: GET / | Status: 200 | 54ms | Client: ::1
+2025-12-14 23:11:25.385 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:11:25.394 [INF] HTTP GET /Donation/Donate responded 302 in 4.4671 ms
+2025-12-14 23:11:25.405 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 19ms | Client: ::1
+2025-12-14 23:11:25.422 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:11:25.431 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:11:25.440 [INF] Login page visited.
+2025-12-14 23:11:25.459 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 27ms | Client: ::1
+2025-12-14 23:11:25.467 [INF] HTTP GET /Auth/Login responded 200 in 36.6513 ms
+2025-12-14 23:11:25.493 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 71ms | Client: ::1
+2025-12-14 23:11:26.890 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:11:26.898 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:11:26.955 [INF] <<< RESPONSE: GET / | Status: 200 | 56ms | Client: ::1
+2025-12-14 23:11:26.963 [INF] HTTP GET / responded 200 in 65.7244 ms
+2025-12-14 23:11:26.989 [INF] <<< RESPONSE: GET / | Status: 200 | 99ms | Client: ::1
+2025-12-14 23:11:27.041 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:11:27.054 [INF] HTTP GET /js/site.js responded 304 in 0.6513 ms
+2025-12-14 23:11:27.074 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 32ms | Client: ::1
+2025-12-14 23:11:28.019 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:11:28.030 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:11:28.071 [INF] <<< RESPONSE: GET / | Status: 200 | 41ms | Client: ::1
+2025-12-14 23:11:28.080 [INF] HTTP GET / responded 200 in 52.2694 ms
+2025-12-14 23:11:28.104 [INF] <<< RESPONSE: GET / | Status: 200 | 84ms | Client: ::1
+2025-12-14 23:11:29.221 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:11:29.234 [INF] HTTP GET /Donation/Donate responded 302 in 1.8282 ms
+2025-12-14 23:11:29.253 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 32ms | Client: ::1
+2025-12-14 23:11:29.286 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:11:29.296 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:11:29.306 [INF] Login page visited.
+2025-12-14 23:11:29.321 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 25ms | Client: ::1
+2025-12-14 23:11:29.331 [INF] HTTP GET /Auth/Login responded 200 in 35.8516 ms
+2025-12-14 23:11:29.371 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 84ms | Client: ::1
+2025-12-14 23:11:31.222 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:11:31.231 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:11:31.262 [INF] <<< RESPONSE: GET / | Status: 200 | 30ms | Client: ::1
+2025-12-14 23:11:31.269 [INF] HTTP GET / responded 200 in 38.2083 ms
+2025-12-14 23:11:31.292 [INF] <<< RESPONSE: GET / | Status: 200 | 69ms | Client: ::1
+2025-12-14 23:11:31.354 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:11:31.366 [INF] HTTP GET /js/site.js responded 304 in 0.7811 ms
+2025-12-14 23:11:31.404 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 49ms | Client: ::1
+2025-12-14 23:11:32.439 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-14 23:11:32.452 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-14 23:11:32.524 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 71ms | Client: ::1
+2025-12-14 23:11:32.532 [INF] HTTP GET /Gallery responded 200 in 80.3438 ms
+2025-12-14 23:11:32.554 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 114ms | Client: ::1
+2025-12-14 23:11:34.198 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:11:34.210 [INF] HTTP GET /Donation/Donate responded 302 in 1.0473 ms
+2025-12-14 23:11:34.228 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 29ms | Client: ::1
+2025-12-14 23:11:34.256 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:11:34.265 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:11:34.275 [INF] Login page visited.
+2025-12-14 23:11:34.287 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 21ms | Client: ::1
+2025-12-14 23:11:34.297 [INF] HTTP GET /Auth/Login responded 200 in 32.5164 ms
+2025-12-14 23:11:34.326 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 69ms | Client: ::1
+2025-12-14 23:11:35.676 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-14 23:11:35.686 [INF] HTTP GET /Query responded 302 in 2.1864 ms
+2025-12-14 23:11:35.706 [INF] <<< RESPONSE: GET /Query | Status: 302 | 29ms | Client: ::1
+2025-12-14 23:11:35.733 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:11:35.741 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:11:35.751 [INF] Login page visited.
+2025-12-14 23:11:35.765 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 23ms | Client: ::1
+2025-12-14 23:11:35.773 [INF] HTTP GET /Auth/Login responded 200 in 31.6056 ms
+2025-12-14 23:11:35.796 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 63ms | Client: ::1
+2025-12-14 23:11:35.839 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:11:35.849 [INF] HTTP GET /js/site.js responded 304 in 0.5421 ms
+2025-12-14 23:11:35.870 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 30ms | Client: ::1
+2025-12-14 23:11:37.478 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-14 23:11:37.486 [INF] HTTP GET /Query responded 302 in 0.8000 ms
+2025-12-14 23:11:37.505 [INF] <<< RESPONSE: GET /Query | Status: 302 | 27ms | Client: ::1
+2025-12-14 23:11:37.530 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:11:37.539 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:11:37.548 [INF] Login page visited.
+2025-12-14 23:11:37.563 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 23ms | Client: ::1
+2025-12-14 23:11:37.573 [INF] HTTP GET /Auth/Login responded 200 in 34.4491 ms
+2025-12-14 23:11:37.602 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 72ms | Client: ::1
+2025-12-14 23:11:39.248 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:11:39.261 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:11:39.289 [INF] <<< RESPONSE: GET / | Status: 200 | 28ms | Client: ::1
+2025-12-14 23:11:39.298 [INF] HTTP GET / responded 200 in 37.7067 ms
+2025-12-14 23:11:39.316 [INF] <<< RESPONSE: GET / | Status: 200 | 68ms | Client: ::1
+2025-12-14 23:11:40.296 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-14 23:11:40.309 [INF] HTTP GET /Query responded 302 in 2.0463 ms
+2025-12-14 23:11:40.334 [INF] <<< RESPONSE: GET /Query | Status: 302 | 37ms | Client: ::1
+2025-12-14 23:11:40.364 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:11:40.374 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:11:40.384 [INF] Login page visited.
+2025-12-14 23:11:40.399 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 24ms | Client: ::1
+2025-12-14 23:11:40.409 [INF] HTTP GET /Auth/Login responded 200 in 34.6021 ms
+2025-12-14 23:11:40.446 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 81ms | Client: ::1
+2025-12-14 23:11:40.503 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:11:40.512 [INF] HTTP GET /js/site.js responded 304 in 1.1730 ms
+2025-12-14 23:11:40.524 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 19ms | Client: ::1
+2025-12-14 23:12:38.190 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:12:38.197 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:12:38.201 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 3ms | Client: ::1
+2025-12-14 23:12:38.205 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 10.1214 ms
+2025-12-14 23:12:38.214 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 23ms | Client: ::1
+2025-12-14 23:13:29.058 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-14 23:13:29.064 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-14 23:13:29.109 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 45ms | Client: ::1
+2025-12-14 23:13:29.117 [INF] HTTP GET /PartnerCompany responded 200 in 53.5957 ms
+2025-12-14 23:13:29.131 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 73ms | Client: ::1
+2025-12-14 23:13:29.236 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:13:29.244 [INF] HTTP GET /js/site.js responded 304 in 1.6268 ms
+2025-12-14 23:13:29.265 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 28ms | Client: ::1
+2025-12-14 23:13:30.142 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-14 23:13:30.149 [INF] HTTP GET /Query responded 302 in 0.6909 ms
+2025-12-14 23:13:30.158 [INF] <<< RESPONSE: GET /Query | Status: 302 | 15ms | Client: ::1
+2025-12-14 23:13:30.173 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:13:30.178 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:13:30.183 [INF] Login page visited.
+2025-12-14 23:13:30.190 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 12ms | Client: ::1
+2025-12-14 23:13:30.195 [INF] HTTP GET /Auth/Login responded 200 in 17.4407 ms
+2025-12-14 23:13:30.205 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 32ms | Client: ::1
+2025-12-14 23:13:31.477 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-14 23:13:31.481 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-14 23:13:31.504 [INF] About page visited.
+2025-12-14 23:13:32.159 [INF] <<< RESPONSE: GET /About | Status: 200 | 677ms | Client: ::1
+2025-12-14 23:13:32.164 [INF] HTTP GET /About responded 200 in 683.6770 ms
+2025-12-14 23:13:32.173 [INF] <<< RESPONSE: GET /About | Status: 200 | 696ms | Client: ::1
+2025-12-14 23:13:32.203 [INF] >>> REQUEST: GET /about-sections/c53da76c-6e98-4d65-9229-64c77457812c.jpg | Client: ::1
+2025-12-14 23:13:32.205 [INF] >>> REQUEST: GET /about-sections/9f5406b7-3bfe-44ff-8962-e374649a365d.jpg | Client: ::1
+2025-12-14 23:13:32.224 [INF] >>> REQUEST: GET /about-sections/b59526d4-5b48-4ba2-a83f-c44c9edf0133.png | Client: ::1
+2025-12-14 23:13:32.224 [INF] >>> REQUEST: GET /about-sections/85ee6795-c863-4883-9b66-304000c5bd4b.jpg | Client: ::1
+2025-12-14 23:13:32.297 [INF] HTTP GET /about-sections/b59526d4-5b48-4ba2-a83f-c44c9edf0133.png responded 200 in 55.4013 ms
+2025-12-14 23:13:32.301 [INF] HTTP GET /about-sections/c53da76c-6e98-4d65-9229-64c77457812c.jpg responded 200 in 94.9188 ms
+2025-12-14 23:13:32.340 [INF] HTTP GET /about-sections/9f5406b7-3bfe-44ff-8962-e374649a365d.jpg responded 200 in 127.1720 ms
+2025-12-14 23:13:32.384 [INF] <<< RESPONSE: GET /about-sections/b59526d4-5b48-4ba2-a83f-c44c9edf0133.png | Status: 200 | 159ms | Client: ::1
+2025-12-14 23:13:32.404 [INF] <<< RESPONSE: GET /about-sections/c53da76c-6e98-4d65-9229-64c77457812c.jpg | Status: 200 | 200ms | Client: ::1
+2025-12-14 23:13:32.428 [INF] <<< RESPONSE: GET /about-sections/9f5406b7-3bfe-44ff-8962-e374649a365d.jpg | Status: 200 | 223ms | Client: ::1
+2025-12-14 23:13:32.529 [INF] HTTP GET /about-sections/85ee6795-c863-4883-9b66-304000c5bd4b.jpg responded 200 in 276.6317 ms
+2025-12-14 23:13:32.536 [INF] <<< RESPONSE: GET /about-sections/85ee6795-c863-4883-9b66-304000c5bd4b.jpg | Status: 200 | 311ms | Client: ::1
+2025-12-14 23:13:32.920 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:13:32.938 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:13:33.006 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 67ms | Client: ::1
+2025-12-14 23:13:33.014 [INF] HTTP GET /ProgramEvent responded 200 in 77.2961 ms
+2025-12-14 23:13:33.030 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 109ms | Client: ::1
+2025-12-14 23:13:35.358 [INF] >>> REQUEST: POST /ProgramEvent/SendInterest | Client: ::1
+2025-12-14 23:13:35.364 [INF] HTTP POST /ProgramEvent/SendInterest responded 302 in 1.4483 ms
+2025-12-14 23:13:35.373 [INF] <<< RESPONSE: POST /ProgramEvent/SendInterest | Status: 302 | 14ms | Client: ::1
+2025-12-14 23:13:35.385 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:13:35.390 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:13:35.395 [INF] Login page visited.
+2025-12-14 23:13:35.402 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 12ms | Client: ::1
+2025-12-14 23:13:35.407 [INF] HTTP GET /Auth/Login responded 200 in 17.1670 ms
+2025-12-14 23:13:35.417 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 31ms | Client: ::1
+2025-12-14 23:13:36.811 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:13:36.816 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:13:36.848 [INF] <<< RESPONSE: GET / | Status: 200 | 31ms | Client: ::1
+2025-12-14 23:13:36.852 [INF] HTTP GET / responded 200 in 36.4183 ms
+2025-12-14 23:13:36.867 [INF] <<< RESPONSE: GET / | Status: 200 | 55ms | Client: ::1
+2025-12-14 23:14:45.936 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:14:45.942 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:14:46.104 [INF] <<< RESPONSE: GET / | Status: 200 | 162ms | Client: ::1
+2025-12-14 23:14:46.108 [INF] HTTP GET / responded 200 in 167.8033 ms
+2025-12-14 23:14:46.121 [INF] <<< RESPONSE: GET / | Status: 200 | 184ms | Client: ::1
+2025-12-14 23:14:46.162 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:14:46.192 [INF] HTTP GET /js/site.js responded 200 in 1.4676 ms
+2025-12-14 23:14:46.206 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 44ms | Client: ::1
+2025-12-14 23:14:48.407 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-14 23:14:48.412 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-14 23:14:48.422 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 9ms | Client: ::1
+2025-12-14 23:14:48.426 [INF] HTTP GET /Gallery responded 200 in 14.1796 ms
+2025-12-14 23:14:48.443 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-14 23:14:48.455 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-14 23:14:48.452 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 45ms | Client: ::1
+2025-12-14 23:14:48.469 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 14ms | Client: ::1
+2025-12-14 23:14:48.476 [INF] HTTP GET /Gallery responded 200 in 21.5275 ms
+2025-12-14 23:14:48.525 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:14:48.548 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 105ms | Client: ::1
+2025-12-14 23:14:48.553 [INF] HTTP GET /js/site.js responded 304 in 0.8355 ms
+2025-12-14 23:14:48.564 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 38ms | Client: ::1
+2025-12-14 23:14:50.457 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:14:50.462 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:14:50.474 [INF] <<< RESPONSE: GET / | Status: 200 | 12ms | Client: ::1
+2025-12-14 23:14:50.479 [INF] HTTP GET / responded 200 in 17.2346 ms
+2025-12-14 23:14:50.488 [INF] <<< RESPONSE: GET / | Status: 200 | 30ms | Client: ::1
+2025-12-14 23:14:50.491 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:14:50.495 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:14:50.507 [INF] <<< RESPONSE: GET / | Status: 200 | 12ms | Client: ::1
+2025-12-14 23:14:50.511 [INF] HTTP GET / responded 200 in 16.5627 ms
+2025-12-14 23:14:50.533 [INF] <<< RESPONSE: GET / | Status: 200 | 41ms | Client: ::1
+2025-12-14 23:14:50.556 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:14:50.559 [INF] HTTP GET /js/site.js responded 304 in 0.3252 ms
+2025-12-14 23:14:50.571 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 15ms | Client: ::1
+2025-12-14 23:14:51.432 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:14:51.438 [INF] HTTP GET /Donation/Donate responded 302 in 0.8853 ms
+2025-12-14 23:14:51.448 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 15ms | Client: ::1
+2025-12-14 23:14:51.459 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:14:51.463 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:14:51.470 [INF] Login page visited.
+2025-12-14 23:14:51.481 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 17ms | Client: ::1
+2025-12-14 23:14:51.488 [INF] HTTP GET /Auth/Login responded 200 in 24.8698 ms
+2025-12-14 23:14:51.499 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 40ms | Client: ::1
+2025-12-14 23:14:54.584 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:14:54.590 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:14:54.603 [INF] <<< RESPONSE: GET / | Status: 200 | 13ms | Client: ::1
+2025-12-14 23:14:54.607 [INF] HTTP GET / responded 200 in 17.7924 ms
+2025-12-14 23:14:54.616 [INF] <<< RESPONSE: GET / | Status: 200 | 31ms | Client: ::1
+2025-12-14 23:14:54.620 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:14:54.627 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:14:54.643 [INF] <<< RESPONSE: GET / | Status: 200 | 15ms | Client: ::1
+2025-12-14 23:14:54.648 [INF] HTTP GET / responded 200 in 21.8551 ms
+2025-12-14 23:14:54.663 [INF] <<< RESPONSE: GET / | Status: 200 | 43ms | Client: ::1
+2025-12-14 23:14:54.688 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:14:54.696 [INF] HTTP GET /js/site.js responded 304 in 1.0150 ms
+2025-12-14 23:14:54.709 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 21ms | Client: ::1
+2025-12-14 23:14:57.470 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:14:57.475 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:14:57.478 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 3ms | Client: ::1
+2025-12-14 23:14:57.482 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 8.0676 ms
+2025-12-14 23:14:57.488 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 18ms | Client: ::1
+2025-12-14 23:15:06.923 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:15:06.928 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:15:06.956 [INF] <<< RESPONSE: GET / | Status: 200 | 27ms | Client: ::1
+2025-12-14 23:15:06.960 [INF] HTTP GET / responded 200 in 32.1969 ms
+2025-12-14 23:15:06.970 [INF] <<< RESPONSE: GET / | Status: 200 | 47ms | Client: ::1
+2025-12-14 23:15:07.038 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:15:07.042 [INF] HTTP GET /js/site.js responded 304 in 0.6775 ms
+2025-12-14 23:15:07.052 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 14ms | Client: ::1
+2025-12-14 23:15:09.896 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:15:09.901 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:15:09.904 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 3ms | Client: ::1
+2025-12-14 23:15:09.908 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 7.6553 ms
+2025-12-14 23:15:09.915 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 18ms | Client: ::1
+2025-12-14 23:15:18.743 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:15:18.748 [INF] HTTP GET /Donation/Donate responded 302 in 1.0711 ms
+2025-12-14 23:15:18.757 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 14ms | Client: ::1
+2025-12-14 23:15:18.766 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:15:18.770 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:15:18.775 [INF] Login page visited.
+2025-12-14 23:15:18.783 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 12ms | Client: ::1
+2025-12-14 23:15:18.787 [INF] HTTP GET /Auth/Login responded 200 in 16.6842 ms
+2025-12-14 23:15:18.799 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 32ms | Client: ::1
+2025-12-14 23:22:08.530 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:22:08.533 [INF] HTTP GET /Donation/Donate responded 302 in 0.3600 ms
+2025-12-14 23:22:08.539 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 8ms | Client: ::1
+2025-12-14 23:22:08.545 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:22:08.547 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:22:08.550 [INF] Login page visited.
+2025-12-14 23:22:08.555 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 7ms | Client: ::1
+2025-12-14 23:22:08.558 [INF] HTTP GET /Auth/Login responded 200 in 10.9067 ms
+2025-12-14 23:22:08.563 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 18ms | Client: ::1
+2025-12-14 23:22:11.423 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-14 23:22:11.428 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-14 23:22:11.508 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 79ms | Client: ::1
+2025-12-14 23:22:11.510 [INF] HTTP GET /Gallery responded 200 in 82.5648 ms
+2025-12-14 23:22:11.515 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 92ms | Client: ::1
+2025-12-14 23:22:11.524 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-14 23:22:11.526 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-14 23:22:11.533 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 6ms | Client: ::1
+2025-12-14 23:22:11.535 [INF] HTTP GET /Gallery responded 200 in 9.2803 ms
+2025-12-14 23:22:11.541 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 17ms | Client: ::1
+2025-12-14 23:22:11.580 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:22:11.584 [INF] HTTP GET /js/site.js responded 304 in 0.9472 ms
+2025-12-14 23:22:11.591 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 10ms | Client: ::1
+2025-12-14 23:22:14.857 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:22:14.860 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:22:14.875 [INF] <<< RESPONSE: GET / | Status: 200 | 14ms | Client: ::1
+2025-12-14 23:22:14.877 [INF] HTTP GET / responded 200 in 17.2904 ms
+2025-12-14 23:22:14.882 [INF] <<< RESPONSE: GET / | Status: 200 | 24ms | Client: ::1
+2025-12-14 23:22:14.886 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:22:14.888 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:22:14.894 [INF] <<< RESPONSE: GET / | Status: 200 | 6ms | Client: ::1
+2025-12-14 23:22:14.897 [INF] HTTP GET / responded 200 in 8.7189 ms
+2025-12-14 23:22:14.903 [INF] <<< RESPONSE: GET / | Status: 200 | 16ms | Client: ::1
+2025-12-14 23:22:16.654 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:22:16.659 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:22:16.669 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 10ms | Client: ::1
+2025-12-14 23:22:16.673 [INF] HTTP GET /ProgramEvent responded 200 in 14.0259 ms
+2025-12-14 23:22:16.680 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 25ms | Client: ::1
+2025-12-14 23:22:16.685 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:22:16.687 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:22:16.693 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 6ms | Client: ::1
+2025-12-14 23:22:16.696 [INF] HTTP GET /ProgramEvent responded 200 in 9.2023 ms
+2025-12-14 23:22:16.704 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 19ms | Client: ::1
+2025-12-14 23:22:18.755 [INF] >>> REQUEST: POST /ProgramEvent/SendInterest | Client: ::1
+2025-12-14 23:22:18.758 [INF] HTTP POST /ProgramEvent/SendInterest responded 302 in 1.1157 ms
+2025-12-14 23:22:18.764 [INF] <<< RESPONSE: POST /ProgramEvent/SendInterest | Status: 302 | 9ms | Client: ::1
+2025-12-14 23:22:18.770 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:22:18.772 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:22:18.774 [INF] Login page visited.
+2025-12-14 23:22:18.777 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 5ms | Client: ::1
+2025-12-14 23:22:18.780 [INF] HTTP GET /Auth/Login responded 200 in 8.2297 ms
+2025-12-14 23:22:18.786 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 16ms | Client: ::1
+2025-12-14 23:22:20.457 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:22:20.463 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:22:20.485 [INF] <<< RESPONSE: GET / | Status: 200 | 21ms | Client: ::1
+2025-12-14 23:22:20.487 [INF] HTTP GET / responded 200 in 24.5689 ms
+2025-12-14 23:22:20.492 [INF] <<< RESPONSE: GET / | Status: 200 | 34ms | Client: ::1
+2025-12-14 23:22:20.496 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:22:20.498 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:22:20.504 [INF] <<< RESPONSE: GET / | Status: 200 | 6ms | Client: ::1
+2025-12-14 23:22:20.507 [INF] HTTP GET / responded 200 in 8.4561 ms
+2025-12-14 23:22:20.511 [INF] <<< RESPONSE: GET / | Status: 200 | 15ms | Client: ::1
+2025-12-14 23:22:24.460 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:22:24.464 [INF] HTTP GET /Donation/Donate responded 302 in 0.5702 ms
+2025-12-14 23:22:24.469 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 9ms | Client: ::1
+2025-12-14 23:22:24.477 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:22:24.479 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:22:24.481 [INF] Login page visited.
+2025-12-14 23:22:24.484 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 5ms | Client: ::1
+2025-12-14 23:22:24.487 [INF] HTTP GET /Auth/Login responded 200 in 7.7309 ms
+2025-12-14 23:22:24.491 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 14ms | Client: ::1
+2025-12-14 23:24:34.905 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:24:34.908 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:24:34.973 [INF] <<< RESPONSE: GET / | Status: 200 | 65ms | Client: ::1
+2025-12-14 23:24:34.975 [INF] HTTP GET / responded 200 in 67.7686 ms
+2025-12-14 23:24:34.981 [INF] <<< RESPONSE: GET / | Status: 200 | 75ms | Client: ::1
+2025-12-14 23:24:34.996 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:24:35.005 [INF] HTTP GET /js/site.js responded 200 in 5.2802 ms
+2025-12-14 23:24:35.011 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 14ms | Client: ::1
+2025-12-14 23:24:37.356 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:24:37.359 [INF] HTTP GET /Donation/Donate responded 302 in 0.6636 ms
+2025-12-14 23:24:37.364 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 8ms | Client: ::1
+2025-12-14 23:24:37.377 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:24:37.381 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:24:37.385 [INF] Login page visited.
+2025-12-14 23:24:37.393 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 12ms | Client: ::1
+2025-12-14 23:24:37.396 [INF] HTTP GET /Auth/Login responded 200 in 14.8980 ms
+2025-12-14 23:24:37.403 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 25ms | Client: ::1
+2025-12-14 23:24:37.441 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:24:37.444 [INF] HTTP GET /js/site.js responded 304 in 0.3286 ms
+2025-12-14 23:24:37.454 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 12ms | Client: ::1
+2025-12-14 23:24:38.522 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:24:38.527 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:24:38.540 [INF] <<< RESPONSE: GET / | Status: 200 | 13ms | Client: ::1
+2025-12-14 23:24:38.544 [INF] HTTP GET / responded 200 in 17.7104 ms
+2025-12-14 23:24:38.554 [INF] <<< RESPONSE: GET / | Status: 200 | 31ms | Client: ::1
+2025-12-14 23:24:38.578 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:24:38.580 [INF] HTTP GET /js/site.js responded 304 in 0.3198 ms
+2025-12-14 23:24:38.586 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 7ms | Client: ::1
+2025-12-14 23:24:39.792 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:24:39.797 [INF] HTTP GET /Donation/Donate responded 302 in 0.3140 ms
+2025-12-14 23:24:39.808 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 15ms | Client: ::1
+2025-12-14 23:24:39.821 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:24:39.824 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:24:39.827 [INF] Login page visited.
+2025-12-14 23:24:39.831 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 7ms | Client: ::1
+2025-12-14 23:24:39.834 [INF] HTTP GET /Auth/Login responded 200 in 10.2558 ms
+2025-12-14 23:24:39.838 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 17ms | Client: ::1
+2025-12-14 23:24:39.851 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:24:39.853 [INF] HTTP GET /js/site.js responded 304 in 0.2094 ms
+2025-12-14 23:24:39.863 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 11ms | Client: ::1
+2025-12-14 23:24:40.574 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:24:40.583 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:24:40.592 [INF] <<< RESPONSE: GET / | Status: 200 | 8ms | Client: ::1
+2025-12-14 23:24:40.601 [INF] HTTP GET / responded 200 in 17.9259 ms
+2025-12-14 23:24:40.615 [INF] <<< RESPONSE: GET / | Status: 200 | 40ms | Client: ::1
+2025-12-14 23:24:40.631 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:24:40.637 [INF] HTTP GET /js/site.js responded 304 in 0.3785 ms
+2025-12-14 23:24:40.642 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 10ms | Client: ::1
+2025-12-14 23:24:41.382 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:24:41.388 [INF] HTTP GET /Donation/Donate responded 302 in 1.5234 ms
+2025-12-14 23:24:41.398 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 15ms | Client: ::1
+2025-12-14 23:24:41.412 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:24:41.418 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:24:41.423 [INF] Login page visited.
+2025-12-14 23:24:41.432 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 13ms | Client: ::1
+2025-12-14 23:24:41.437 [INF] HTTP GET /Auth/Login responded 200 in 20.0196 ms
+2025-12-14 23:24:41.446 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 33ms | Client: ::1
+2025-12-14 23:24:41.470 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:24:41.473 [INF] HTTP GET /js/site.js responded 304 in 0.8705 ms
+2025-12-14 23:24:41.486 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 16ms | Client: ::1
+2025-12-14 23:24:42.180 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:24:42.185 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:24:42.198 [INF] <<< RESPONSE: GET / | Status: 200 | 12ms | Client: ::1
+2025-12-14 23:24:42.202 [INF] HTTP GET / responded 200 in 17.3758 ms
+2025-12-14 23:24:42.211 [INF] <<< RESPONSE: GET / | Status: 200 | 30ms | Client: ::1
+2025-12-14 23:24:42.234 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:24:42.237 [INF] HTTP GET /js/site.js responded 304 in 0.1470 ms
+2025-12-14 23:24:42.243 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 8ms | Client: ::1
+2025-12-14 23:24:46.879 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:24:46.881 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:24:46.933 [INF] <<< RESPONSE: GET / | Status: 200 | 51ms | Client: ::1
+2025-12-14 23:24:46.935 [INF] HTTP GET / responded 200 in 54.0035 ms
+2025-12-14 23:24:46.940 [INF] <<< RESPONSE: GET / | Status: 200 | 61ms | Client: ::1
+2025-12-14 23:24:46.955 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:24:46.959 [INF] HTTP GET /js/site.js responded 200 in 1.7447 ms
+2025-12-14 23:24:46.965 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 9ms | Client: ::1
+2025-12-14 23:25:24.619 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:25:24.621 [INF] HTTP GET /Donation/Donate responded 302 in 0.5017 ms
+2025-12-14 23:25:24.627 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 8ms | Client: ::1
+2025-12-14 23:25:24.634 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:25:24.636 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:25:24.639 [INF] Login page visited.
+2025-12-14 23:25:24.645 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 9ms | Client: ::1
+2025-12-14 23:25:24.649 [INF] HTTP GET /Auth/Login responded 200 in 12.8274 ms
+2025-12-14 23:25:24.653 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 19ms | Client: ::1
+2025-12-14 23:25:24.678 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:25:24.684 [INF] HTTP GET /js/site.js responded 304 in 0.2369 ms
+2025-12-14 23:25:24.695 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 16ms | Client: ::1
+2025-12-14 23:25:26.136 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:25:26.140 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:25:26.146 [INF] Login page visited.
+2025-12-14 23:25:26.156 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 16ms | Client: ::1
+2025-12-14 23:25:26.158 [INF] HTTP GET /Auth/Login responded 200 in 19.0245 ms
+2025-12-14 23:25:26.165 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 29ms | Client: ::1
+2025-12-14 23:25:27.197 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:25:27.201 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:25:27.247 [INF] <<< RESPONSE: GET / | Status: 200 | 45ms | Client: ::1
+2025-12-14 23:25:27.249 [INF] HTTP GET / responded 200 in 48.4291 ms
+2025-12-14 23:25:27.256 [INF] <<< RESPONSE: GET / | Status: 200 | 58ms | Client: ::1
+2025-12-14 23:25:28.082 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:25:28.089 [INF] HTTP GET /Donation/Donate responded 302 in 4.1480 ms
+2025-12-14 23:25:28.095 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 13ms | Client: ::1
+2025-12-14 23:25:28.102 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:25:28.105 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:25:28.109 [INF] Login page visited.
+2025-12-14 23:25:28.114 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 8ms | Client: ::1
+2025-12-14 23:25:28.116 [INF] HTTP GET /Auth/Login responded 200 in 12.5210 ms
+2025-12-14 23:25:28.121 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 19ms | Client: ::1
+2025-12-14 23:25:28.145 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:25:28.149 [INF] HTTP GET /js/site.js responded 304 in 0.2570 ms
+2025-12-14 23:25:28.156 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 11ms | Client: ::1
+2025-12-14 23:25:29.117 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:25:29.120 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:25:29.127 [INF] <<< RESPONSE: GET / | Status: 200 | 6ms | Client: ::1
+2025-12-14 23:25:29.129 [INF] HTTP GET / responded 200 in 8.9133 ms
+2025-12-14 23:25:29.133 [INF] <<< RESPONSE: GET / | Status: 200 | 15ms | Client: ::1
+2025-12-14 23:25:29.742 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:25:29.746 [INF] HTTP GET /Donation/Donate responded 302 in 1.9092 ms
+2025-12-14 23:25:29.751 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 8ms | Client: ::1
+2025-12-14 23:25:29.763 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:25:29.765 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:25:29.767 [INF] Login page visited.
+2025-12-14 23:25:29.772 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 7ms | Client: ::1
+2025-12-14 23:25:29.776 [INF] HTTP GET /Auth/Login responded 200 in 11.5417 ms
+2025-12-14 23:25:29.783 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 20ms | Client: ::1
+2025-12-14 23:25:30.673 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:25:30.677 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:25:30.688 [INF] <<< RESPONSE: GET / | Status: 200 | 11ms | Client: ::1
+2025-12-14 23:25:30.692 [INF] HTTP GET / responded 200 in 15.6200 ms
+2025-12-14 23:25:30.697 [INF] <<< RESPONSE: GET / | Status: 200 | 23ms | Client: ::1
+2025-12-14 23:25:31.512 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:25:31.516 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:25:31.530 [INF] <<< RESPONSE: GET / | Status: 200 | 14ms | Client: ::1
+2025-12-14 23:25:31.534 [INF] HTTP GET / responded 200 in 18.3484 ms
+2025-12-14 23:25:31.544 [INF] <<< RESPONSE: GET / | Status: 200 | 32ms | Client: ::1
+2025-12-14 23:25:31.572 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:25:31.576 [INF] HTTP GET /js/site.js responded 304 in 1.1542 ms
+2025-12-14 23:25:31.581 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 9ms | Client: ::1
+2025-12-14 23:25:33.162 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:25:33.165 [INF] HTTP GET /Donation/Donate responded 302 in 0.3335 ms
+2025-12-14 23:25:33.175 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 13ms | Client: ::1
+2025-12-14 23:25:33.180 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:25:33.183 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:25:33.185 [INF] Login page visited.
+2025-12-14 23:25:33.191 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 7ms | Client: ::1
+2025-12-14 23:25:33.192 [INF] HTTP GET /Auth/Login responded 200 in 9.8836 ms
+2025-12-14 23:25:33.196 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 16ms | Client: ::1
+2025-12-14 23:25:34.007 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:25:34.012 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:25:34.026 [INF] <<< RESPONSE: GET / | Status: 200 | 14ms | Client: ::1
+2025-12-14 23:25:34.029 [INF] HTTP GET / responded 200 in 17.8018 ms
+2025-12-14 23:25:34.037 [INF] <<< RESPONSE: GET / | Status: 200 | 29ms | Client: ::1
+2025-12-14 23:25:35.921 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:25:35.924 [INF] HTTP GET /Donation/Donate responded 302 in 0.4920 ms
+2025-12-14 23:25:35.929 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 8ms | Client: ::1
+2025-12-14 23:25:35.937 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:25:35.939 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:25:35.941 [INF] Login page visited.
+2025-12-14 23:25:35.944 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 4ms | Client: ::1
+2025-12-14 23:25:35.946 [INF] HTTP GET /Auth/Login responded 200 in 7.0882 ms
+2025-12-14 23:25:35.951 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 14ms | Client: ::1
+2025-12-14 23:25:35.967 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:25:35.971 [INF] HTTP GET /js/site.js responded 304 in 0.1757 ms
+2025-12-14 23:25:35.976 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 9ms | Client: ::1
+2025-12-14 23:25:37.658 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:25:37.661 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:25:37.673 [INF] <<< RESPONSE: GET / | Status: 200 | 12ms | Client: ::1
+2025-12-14 23:25:37.675 [INF] HTTP GET / responded 200 in 14.5909 ms
+2025-12-14 23:25:37.680 [INF] <<< RESPONSE: GET / | Status: 200 | 21ms | Client: ::1
+2025-12-14 23:25:53.770 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:25:53.773 [INF] HTTP GET /Donation/Donate responded 302 in 0.5597 ms
+2025-12-14 23:25:53.780 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 9ms | Client: ::1
+2025-12-14 23:25:53.792 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:25:53.795 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:25:53.798 [INF] Login page visited.
+2025-12-14 23:25:53.807 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 11ms | Client: ::1
+2025-12-14 23:25:53.809 [INF] HTTP GET /Auth/Login responded 200 in 14.2938 ms
+2025-12-14 23:25:53.814 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 21ms | Client: ::1
+2025-12-14 23:25:53.839 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:25:53.841 [INF] HTTP GET /js/site.js responded 304 in 0.3319 ms
+2025-12-14 23:25:53.848 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 8ms | Client: ::1
+2025-12-14 23:25:55.170 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:25:55.173 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:25:55.190 [INF] <<< RESPONSE: GET / | Status: 200 | 17ms | Client: ::1
+2025-12-14 23:25:55.193 [INF] HTTP GET / responded 200 in 19.4169 ms
+2025-12-14 23:25:55.197 [INF] <<< RESPONSE: GET / | Status: 200 | 26ms | Client: ::1
+2025-12-14 23:27:18.065 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:27:18.069 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:27:18.116 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:27:18.121 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:27:18.219 [INF] <<< RESPONSE: GET / | Status: 200 | 150ms | Client: ::1
+2025-12-14 23:27:18.220 [INF] <<< RESPONSE: GET / | Status: 200 | 99ms | Client: ::1
+2025-12-14 23:27:18.266 [INF] HTTP GET / responded 200 in 197.3818 ms
+2025-12-14 23:27:18.268 [INF] HTTP GET / responded 200 in 147.4470 ms
+2025-12-14 23:27:18.277 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:27:18.278 [INF] <<< RESPONSE: GET / | Status: 200 | 212ms | Client: ::1
+2025-12-14 23:27:18.285 [INF] <<< RESPONSE: GET / | Status: 200 | 169ms | Client: ::1
+2025-12-14 23:27:18.295 [INF] HTTP GET /js/site.js responded 200 in 8.3715 ms
+2025-12-14 23:27:18.305 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 27ms | Client: ::1
+2025-12-14 23:27:20.323 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:27:20.326 [INF] HTTP GET /Donation/Donate responded 302 in 0.4638 ms
+2025-12-14 23:27:20.333 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 9ms | Client: ::1
+2025-12-14 23:27:20.339 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:27:20.342 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:27:20.350 [INF] Login page visited.
+2025-12-14 23:27:20.358 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 15ms | Client: ::1
+2025-12-14 23:27:20.360 [INF] HTTP GET /Auth/Login responded 200 in 19.3179 ms
+2025-12-14 23:27:20.365 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 26ms | Client: ::1
+2025-12-14 23:27:20.387 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:27:20.390 [INF] HTTP GET /js/site.js responded 304 in 0.2226 ms
+2025-12-14 23:27:20.396 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 8ms | Client: ::1
+2025-12-14 23:27:21.363 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:27:21.367 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:27:21.374 [INF] <<< RESPONSE: GET / | Status: 200 | 7ms | Client: ::1
+2025-12-14 23:27:21.377 [INF] HTTP GET / responded 200 in 10.0138 ms
+2025-12-14 23:27:21.383 [INF] <<< RESPONSE: GET / | Status: 200 | 19ms | Client: ::1
+2025-12-14 23:27:21.405 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:27:21.407 [INF] HTTP GET /js/site.js responded 304 in 0.2003 ms
+2025-12-14 23:27:21.415 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 10ms | Client: ::1
+2025-12-14 23:27:22.508 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:27:22.515 [INF] HTTP GET /Donation/Donate responded 302 in 4.5490 ms
+2025-12-14 23:27:22.521 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 13ms | Client: ::1
+2025-12-14 23:27:22.529 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:27:22.534 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:27:22.538 [INF] Login page visited.
+2025-12-14 23:27:22.541 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 7ms | Client: ::1
+2025-12-14 23:27:22.543 [INF] HTTP GET /Auth/Login responded 200 in 10.2474 ms
+2025-12-14 23:27:22.550 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 20ms | Client: ::1
+2025-12-14 23:27:22.571 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:27:22.574 [INF] HTTP GET /js/site.js responded 304 in 0.3913 ms
+2025-12-14 23:27:22.585 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 13ms | Client: ::1
+2025-12-14 23:27:23.844 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:27:23.847 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:27:23.853 [INF] <<< RESPONSE: GET / | Status: 200 | 6ms | Client: ::1
+2025-12-14 23:27:23.856 [INF] HTTP GET / responded 200 in 9.2649 ms
+2025-12-14 23:27:23.860 [INF] <<< RESPONSE: GET / | Status: 200 | 16ms | Client: ::1
+2025-12-14 23:27:23.881 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:27:23.883 [INF] HTTP GET /js/site.js responded 304 in 0.1231 ms
+2025-12-14 23:27:23.889 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 8ms | Client: ::1
+2025-12-14 23:29:18.104 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:29:18.106 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:29:18.175 [INF] <<< RESPONSE: GET / | Status: 200 | 68ms | Client: ::1
+2025-12-14 23:29:18.177 [INF] HTTP GET / responded 200 in 70.7468 ms
+2025-12-14 23:29:18.182 [INF] <<< RESPONSE: GET / | Status: 200 | 77ms | Client: ::1
+2025-12-14 23:29:18.199 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:29:18.204 [INF] HTTP GET /js/site.js responded 200 in 0.9916 ms
+2025-12-14 23:29:18.209 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 10ms | Client: ::1
+2025-12-14 23:29:22.613 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:29:22.617 [INF] HTTP GET /Donation/Donate responded 302 in 0.3332 ms
+2025-12-14 23:29:22.624 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 10ms | Client: ::1
+2025-12-14 23:29:22.636 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:29:22.638 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:29:22.641 [INF] Login page visited.
+2025-12-14 23:29:22.644 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 6ms | Client: ::1
+2025-12-14 23:29:22.647 [INF] HTTP GET /Auth/Login responded 200 in 8.9146 ms
+2025-12-14 23:29:22.652 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 16ms | Client: ::1
+2025-12-14 23:29:22.671 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:29:22.673 [INF] HTTP GET /js/site.js responded 304 in 0.1583 ms
+2025-12-14 23:29:22.680 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 8ms | Client: ::1
+2025-12-14 23:30:31.734 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-14 23:30:31.779 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-14 23:30:33.717 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:30:33.757 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:30:34.012 [INF] <<< RESPONSE: GET / | Status: 200 | 255ms | Client: ::1
+2025-12-14 23:30:34.021 [INF] HTTP GET / responded 200 in 292.6663 ms
+2025-12-14 23:30:34.032 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:30:34.033 [INF] <<< RESPONSE: GET / | Status: 200 | 322ms | Client: ::1
+2025-12-14 23:30:34.040 [INF] HTTP GET /js/site.js responded 304 in 5.9572 ms
+2025-12-14 23:30:34.045 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 13ms | Client: ::1
+2025-12-14 23:30:53.997 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:30:54.024 [INF] HTTP GET /Donation/Donate responded 302 in 24.0646 ms
+2025-12-14 23:30:54.031 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 34ms | Client: ::1
+2025-12-14 23:30:54.046 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:30:54.051 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:30:54.072 [INF] Login page visited.
+2025-12-14 23:30:54.138 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 86ms | Client: ::1
+2025-12-14 23:30:54.141 [INF] HTTP GET /Auth/Login responded 200 in 92.3303 ms
+2025-12-14 23:30:54.145 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 99ms | Client: ::1
+2025-12-14 23:30:54.158 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:30:54.161 [INF] HTTP GET /js/site.js responded 304 in 1.1854 ms
+2025-12-14 23:30:54.167 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 8ms | Client: ::1
+2025-12-14 23:30:55.336 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:30:55.340 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:30:55.366 [INF] <<< RESPONSE: GET / | Status: 200 | 26ms | Client: ::1
+2025-12-14 23:30:55.369 [INF] HTTP GET / responded 200 in 29.8977 ms
+2025-12-14 23:30:55.376 [INF] <<< RESPONSE: GET / | Status: 200 | 39ms | Client: ::1
+2025-12-14 23:30:55.983 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:30:55.991 [INF] HTTP GET /Donation/Donate responded 302 in 5.7432 ms
+2025-12-14 23:30:55.997 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 14ms | Client: ::1
+2025-12-14 23:30:56.004 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:30:56.011 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:30:56.027 [INF] Login page visited.
+2025-12-14 23:30:56.034 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 23ms | Client: ::1
+2025-12-14 23:30:56.037 [INF] HTTP GET /Auth/Login responded 200 in 28.4566 ms
+2025-12-14 23:30:56.044 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 39ms | Client: ::1
+2025-12-14 23:30:59.296 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:30:59.301 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:30:59.304 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 2ms | Client: ::1
+2025-12-14 23:30:59.306 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 8.2116 ms
+2025-12-14 23:30:59.310 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 14ms | Client: ::1
+2025-12-14 23:31:05.899 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:31:05.903 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:31:05.917 [INF] Login page visited.
+2025-12-14 23:31:05.921 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 18ms | Client: ::1
+2025-12-14 23:31:05.923 [INF] HTTP GET /Auth/Login responded 200 in 21.5603 ms
+2025-12-14 23:31:05.932 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 33ms | Client: ::1
+2025-12-14 23:31:05.964 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:31:05.971 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:31:05.973 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 2ms | Client: ::1
+2025-12-14 23:31:05.975 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 4.8986 ms
+2025-12-14 23:31:05.981 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 16ms | Client: ::1
+2025-12-14 23:31:06.004 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:31:06.010 [INF] HTTP GET /js/site.js responded 304 in 0.3511 ms
+2025-12-14 23:31:06.022 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 17ms | Client: ::1
+2025-12-14 23:31:18.527 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:31:18.530 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:31:18.556 [INF] <<< RESPONSE: GET / | Status: 200 | 25ms | Client: ::1
+2025-12-14 23:31:18.558 [INF] HTTP GET / responded 200 in 28.5290 ms
+2025-12-14 23:31:18.563 [INF] <<< RESPONSE: GET / | Status: 200 | 36ms | Client: ::1
+2025-12-14 23:31:18.591 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:31:18.596 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:31:18.602 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 6ms | Client: ::1
+2025-12-14 23:31:18.603 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:31:18.607 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 12.5442 ms
+2025-12-14 23:31:18.609 [INF] HTTP GET /js/site.js responded 304 in 0.2380 ms
+2025-12-14 23:31:18.612 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 21ms | Client: ::1
+2025-12-14 23:31:18.617 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 13ms | Client: ::1
+2025-12-14 23:31:44.039 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:31:44.041 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:31:44.054 [INF] <<< RESPONSE: GET / | Status: 200 | 13ms | Client: ::1
+2025-12-14 23:31:44.057 [INF] HTTP GET / responded 200 in 15.4498 ms
+2025-12-14 23:31:44.062 [INF] <<< RESPONSE: GET / | Status: 200 | 23ms | Client: ::1
+2025-12-14 23:31:44.089 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:31:44.092 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:31:44.094 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:31:44.094 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 1ms | Client: ::1
+2025-12-14 23:31:44.098 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 6.1927 ms
+2025-12-14 23:31:44.098 [INF] HTTP GET /js/site.js responded 304 in 1.2889 ms
+2025-12-14 23:31:44.105 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 15ms | Client: ::1
+2025-12-14 23:31:44.109 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 15ms | Client: ::1
+2025-12-14 23:32:03.643 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:32:03.647 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:32:03.659 [INF] <<< RESPONSE: GET / | Status: 200 | 11ms | Client: ::1
+2025-12-14 23:32:03.661 [INF] HTTP GET / responded 200 in 14.0391 ms
+2025-12-14 23:32:03.666 [INF] <<< RESPONSE: GET / | Status: 200 | 23ms | Client: ::1
+2025-12-14 23:32:03.739 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:32:03.743 [INF] HTTP GET /js/site.js responded 304 in 1.3666 ms
+2025-12-14 23:32:03.751 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 12ms | Client: ::1
+2025-12-14 23:32:03.797 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:32:03.799 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:32:03.803 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 3ms | Client: ::1
+2025-12-14 23:32:03.804 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 5.1375 ms
+2025-12-14 23:32:03.808 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 11ms | Client: ::1
+2025-12-14 23:32:09.951 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:32:09.956 [INF] HTTP GET /Donation/Donate responded 302 in 3.5871 ms
+2025-12-14 23:32:09.962 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 11ms | Client: ::1
+2025-12-14 23:32:09.970 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:32:09.973 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:32:09.977 [INF] Login page visited.
+2025-12-14 23:32:09.985 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 11ms | Client: ::1
+2025-12-14 23:32:09.987 [INF] HTTP GET /Auth/Login responded 200 in 13.9388 ms
+2025-12-14 23:32:09.993 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 23ms | Client: ::1
+2025-12-14 23:32:10.059 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:32:10.062 [INF] >>> REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json | Client: ::1
+2025-12-14 23:32:10.064 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 2ms | Client: ::1
+2025-12-14 23:32:10.066 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 4.9839 ms
+2025-12-14 23:32:10.070 [INF] <<< RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | 11ms | Client: ::1
+2025-12-14 23:35:08.730 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:35:08.734 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:35:08.738 [INF] Login page visited.
+2025-12-14 23:35:08.791 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 57ms | Client: ::1
+2025-12-14 23:35:08.794 [INF] HTTP GET /Auth/Login responded 200 in 59.8419 ms
+2025-12-14 23:35:08.799 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 68ms | Client: ::1
+2025-12-14 23:35:08.845 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:35:08.860 [INF] HTTP GET /js/site.js responded 200 in 11.1722 ms
+2025-12-14 23:35:08.866 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 20ms | Client: ::1
+2025-12-14 23:35:13.343 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:35:13.347 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:35:13.352 [INF] Login page visited.
+2025-12-14 23:35:13.357 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 9ms | Client: ::1
+2025-12-14 23:35:13.361 [INF] HTTP GET /Auth/Login responded 200 in 14.2447 ms
+2025-12-14 23:35:13.368 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 24ms | Client: ::1
+2025-12-14 23:35:13.382 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:35:13.384 [INF] HTTP GET /js/site.js responded 304 in 0.1918 ms
+2025-12-14 23:35:13.388 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 6ms | Client: ::1
+2025-12-14 23:35:14.171 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:35:14.176 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:35:14.192 [INF] <<< RESPONSE: GET / | Status: 200 | 16ms | Client: ::1
+2025-12-14 23:35:14.196 [INF] HTTP GET / responded 200 in 20.6656 ms
+2025-12-14 23:35:14.201 [INF] <<< RESPONSE: GET / | Status: 200 | 29ms | Client: ::1
+2025-12-14 23:35:14.226 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:35:14.228 [INF] HTTP GET /js/site.js responded 304 in 0.4638 ms
+2025-12-14 23:35:14.233 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 7ms | Client: ::1
+2025-12-14 23:35:15.174 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:35:15.180 [INF] HTTP GET /Donation/Donate responded 302 in 1.1774 ms
+2025-12-14 23:35:15.189 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 15ms | Client: ::1
+2025-12-14 23:35:15.203 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:35:15.205 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:35:15.209 [INF] Login page visited.
+2025-12-14 23:35:15.217 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 11ms | Client: ::1
+2025-12-14 23:35:15.219 [INF] HTTP GET /Auth/Login responded 200 in 13.5987 ms
+2025-12-14 23:35:15.232 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 29ms | Client: ::1
+2025-12-14 23:35:15.253 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:35:15.257 [INF] HTTP GET /js/site.js responded 304 in 0.2735 ms
+2025-12-14 23:35:15.265 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 12ms | Client: ::1
+2025-12-14 23:35:17.835 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:35:17.837 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:35:17.846 [INF] <<< RESPONSE: GET / | Status: 200 | 8ms | Client: ::1
+2025-12-14 23:35:17.848 [INF] HTTP GET / responded 200 in 10.9311 ms
+2025-12-14 23:35:17.853 [INF] <<< RESPONSE: GET / | Status: 200 | 17ms | Client: ::1
+2025-12-14 23:35:17.868 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:35:17.873 [INF] HTTP GET /js/site.js responded 304 in 0.8033 ms
+2025-12-14 23:35:17.880 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 11ms | Client: ::1
+2025-12-14 23:35:21.884 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-14 23:35:21.929 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-14 23:35:23.496 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:35:23.539 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:35:23.808 [INF] <<< RESPONSE: GET / | Status: 200 | 269ms | Client: ::1
+2025-12-14 23:35:23.819 [INF] HTTP GET / responded 200 in 311.9602 ms
+2025-12-14 23:35:23.824 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:35:23.830 [INF] <<< RESPONSE: GET / | Status: 200 | 340ms | Client: ::1
+2025-12-14 23:35:23.840 [INF] HTTP GET /js/site.js responded 304 in 7.1086 ms
+2025-12-14 23:35:23.845 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 20ms | Client: ::1
+2025-12-14 23:35:38.584 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:35:38.601 [INF] HTTP GET /Donation/Donate responded 302 in 12.8463 ms
+2025-12-14 23:35:38.608 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 23ms | Client: ::1
+2025-12-14 23:35:38.616 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:35:38.624 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:35:38.640 [INF] Login page visited.
+2025-12-14 23:35:38.687 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 62ms | Client: ::1
+2025-12-14 23:35:38.690 [INF] HTTP GET /Auth/Login responded 200 in 71.0770 ms
+2025-12-14 23:35:38.695 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 78ms | Client: ::1
+2025-12-14 23:35:38.708 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:35:38.710 [INF] HTTP GET /js/site.js responded 304 in 0.3922 ms
+2025-12-14 23:35:38.716 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 8ms | Client: ::1
+2025-12-14 23:35:40.288 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:35:40.292 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:35:40.342 [INF] <<< RESPONSE: GET / | Status: 200 | 50ms | Client: ::1
+2025-12-14 23:35:40.345 [INF] HTTP GET / responded 200 in 53.2556 ms
+2025-12-14 23:35:40.350 [INF] <<< RESPONSE: GET / | Status: 200 | 61ms | Client: ::1
+2025-12-14 23:35:41.031 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:35:41.040 [INF] HTTP GET /Donation/Donate responded 302 in 6.0489 ms
+2025-12-14 23:35:41.046 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 14ms | Client: ::1
+2025-12-14 23:35:41.057 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:35:41.061 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:35:41.079 [INF] Login page visited.
+2025-12-14 23:35:41.090 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 28ms | Client: ::1
+2025-12-14 23:35:41.095 [INF] HTTP GET /Auth/Login responded 200 in 35.0340 ms
+2025-12-14 23:35:41.100 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 42ms | Client: ::1
+2025-12-14 23:35:41.120 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:35:41.126 [INF] HTTP GET /js/site.js responded 304 in 0.5133 ms
+2025-12-14 23:35:41.133 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 12ms | Client: ::1
+2025-12-14 23:35:44.429 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:35:44.433 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:35:44.447 [INF] <<< RESPONSE: GET / | Status: 200 | 13ms | Client: ::1
+2025-12-14 23:35:44.449 [INF] HTTP GET / responded 200 in 16.4007 ms
+2025-12-14 23:35:44.457 [INF] <<< RESPONSE: GET / | Status: 200 | 27ms | Client: ::1
+2025-12-14 23:35:44.474 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:35:44.476 [INF] HTTP GET /js/site.js responded 304 in 0.2061 ms
+2025-12-14 23:35:44.481 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 7ms | Client: ::1
+2025-12-14 23:35:45.179 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:35:45.187 [INF] HTTP GET /Donation/Donate responded 302 in 4.5395 ms
+2025-12-14 23:35:45.193 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 14ms | Client: ::1
+2025-12-14 23:35:45.203 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:35:45.206 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:35:45.216 [INF] Login page visited.
+2025-12-14 23:35:45.223 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 17ms | Client: ::1
+2025-12-14 23:35:45.226 [INF] HTTP GET /Auth/Login responded 200 in 20.1655 ms
+2025-12-14 23:35:45.232 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 29ms | Client: ::1
+2025-12-14 23:35:46.594 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-14 23:35:46.598 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-14 23:35:46.611 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 13ms | Client: ::1
+2025-12-14 23:35:46.614 [INF] HTTP GET /Gallery responded 200 in 16.7506 ms
+2025-12-14 23:35:46.620 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 26ms | Client: ::1
+2025-12-14 23:35:47.547 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:35:47.551 [INF] HTTP GET /Donation/Donate responded 302 in 0.9043 ms
+2025-12-14 23:35:47.559 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 12ms | Client: ::1
+2025-12-14 23:35:47.569 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:35:47.571 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:35:47.574 [INF] Login page visited.
+2025-12-14 23:35:47.577 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 5ms | Client: ::1
+2025-12-14 23:35:47.579 [INF] HTTP GET /Auth/Login responded 200 in 7.5997 ms
+2025-12-14 23:35:47.586 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 16ms | Client: ::1
+2025-12-14 23:35:48.363 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:35:48.366 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:35:48.390 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 23ms | Client: ::1
+2025-12-14 23:35:48.392 [INF] HTTP GET /ProgramEvent responded 200 in 26.0019 ms
+2025-12-14 23:35:48.396 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 33ms | Client: ::1
+2025-12-14 23:35:48.413 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:35:48.416 [INF] HTTP GET /js/site.js responded 304 in 0.3230 ms
+2025-12-14 23:35:48.423 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 10ms | Client: ::1
+2025-12-14 23:35:49.685 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-14 23:35:49.688 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-14 23:35:49.699 [INF] About page visited.
+2025-12-14 23:35:49.831 [INF] <<< RESPONSE: GET /About | Status: 200 | 143ms | Client: ::1
+2025-12-14 23:35:49.833 [INF] HTTP GET /About responded 200 in 145.6052 ms
+2025-12-14 23:35:49.838 [INF] <<< RESPONSE: GET /About | Status: 200 | 153ms | Client: ::1
+2025-12-14 23:35:51.137 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:35:51.140 [INF] HTTP GET /Donation/Donate responded 302 in 0.3473 ms
+2025-12-14 23:35:51.146 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 8ms | Client: ::1
+2025-12-14 23:35:51.152 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:35:51.154 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:35:51.156 [INF] Login page visited.
+2025-12-14 23:35:51.161 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 7ms | Client: ::1
+2025-12-14 23:35:51.165 [INF] HTTP GET /Auth/Login responded 200 in 10.8082 ms
+2025-12-14 23:35:51.170 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 17ms | Client: ::1
+2025-12-14 23:35:53.350 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:35:53.354 [INF] HTTP GET /Donation/Donate responded 302 in 0.6132 ms
+2025-12-14 23:35:53.361 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 11ms | Client: ::1
+2025-12-14 23:35:53.369 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:35:53.371 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:35:53.373 [INF] Login page visited.
+2025-12-14 23:35:53.378 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 7ms | Client: ::1
+2025-12-14 23:35:53.382 [INF] HTTP GET /Auth/Login responded 200 in 10.8496 ms
+2025-12-14 23:35:53.386 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 17ms | Client: ::1
+2025-12-14 23:35:53.401 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:35:53.403 [INF] HTTP GET /js/site.js responded 304 in 0.1830 ms
+2025-12-14 23:35:53.412 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 10ms | Client: ::1
+2025-12-14 23:35:55.169 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:35:55.172 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:35:55.182 [INF] <<< RESPONSE: GET / | Status: 200 | 9ms | Client: ::1
+2025-12-14 23:35:55.184 [INF] HTTP GET / responded 200 in 11.7919 ms
+2025-12-14 23:35:55.189 [INF] <<< RESPONSE: GET / | Status: 200 | 20ms | Client: ::1
+2025-12-14 23:35:56.051 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-14 23:35:56.057 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-14 23:35:56.071 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 13ms | Client: ::1
+2025-12-14 23:35:56.075 [INF] HTTP GET /Gallery responded 200 in 17.7441 ms
+2025-12-14 23:35:56.084 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 32ms | Client: ::1
+2025-12-14 23:35:57.799 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:35:57.802 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:35:57.811 [INF] <<< RESPONSE: GET / | Status: 200 | 9ms | Client: ::1
+2025-12-14 23:35:57.813 [INF] HTTP GET / responded 200 in 11.8508 ms
+2025-12-14 23:35:57.817 [INF] <<< RESPONSE: GET / | Status: 200 | 18ms | Client: ::1
+2025-12-14 23:35:57.841 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:35:57.843 [INF] HTTP GET /js/site.js responded 304 in 0.2642 ms
+2025-12-14 23:35:57.848 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 7ms | Client: ::1
+2025-12-14 23:38:59.840 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:38:59.842 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:38:59.847 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:38:59.849 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:38:59.975 [INF] <<< RESPONSE: GET / | Status: 200 | 132ms | Client: ::1
+2025-12-14 23:38:59.976 [INF] <<< RESPONSE: GET / | Status: 200 | 127ms | Client: ::1
+2025-12-14 23:38:59.977 [INF] HTTP GET / responded 200 in 134.9990 ms
+2025-12-14 23:38:59.979 [INF] HTTP GET / responded 200 in 130.5737 ms
+2025-12-14 23:38:59.984 [INF] <<< RESPONSE: GET / | Status: 200 | 143ms | Client: ::1
+2025-12-14 23:38:59.988 [INF] <<< RESPONSE: GET / | Status: 200 | 141ms | Client: ::1
+2025-12-14 23:39:00.001 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:39:00.030 [INF] HTTP GET /js/site.js responded 200 in 24.1697 ms
+2025-12-14 23:39:00.037 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 36ms | Client: ::1
+2025-12-14 23:39:13.211 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-14 23:39:13.215 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-14 23:39:13.276 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 61ms | Client: ::1
+2025-12-14 23:39:13.280 [INF] HTTP GET /Auth/Register responded 200 in 64.8957 ms
+2025-12-14 23:39:13.286 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 74ms | Client: ::1
+2025-12-14 23:39:13.301 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:39:13.304 [INF] HTTP GET /js/site.js responded 304 in 0.8151 ms
+2025-12-14 23:39:13.310 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 8ms | Client: ::1
+2025-12-14 23:39:14.872 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:39:14.879 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:39:14.882 [INF] Login page visited.
+2025-12-14 23:39:14.888 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 8ms | Client: ::1
+2025-12-14 23:39:14.889 [INF] HTTP GET /Auth/Login responded 200 in 14.9749 ms
+2025-12-14 23:39:14.894 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 21ms | Client: ::1
+2025-12-14 23:39:14.916 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:39:14.918 [INF] HTTP GET /js/site.js responded 304 in 0.3241 ms
+2025-12-14 23:39:14.924 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 8ms | Client: ::1
+2025-12-14 23:39:25.572 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-14 23:39:25.574 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-14 23:39:25.784 [INF] User Login Successful email: herren.gmi@gmail.com
+2025-12-14 23:39:25.788 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 213ms | Client: ::1
+2025-12-14 23:39:25.791 [INF] HTTP POST /Auth/Login responded 302 in 216.9009 ms
+2025-12-14 23:39:25.795 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 223ms | Client: ::1
+2025-12-14 23:39:25.803 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:39:25.808 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:39:25.821 [INF] <<< RESPONSE: GET / | Status: 200 | 13ms | Client: ::1
+2025-12-14 23:39:25.824 [INF] HTTP GET / responded 200 in 18.5783 ms
+2025-12-14 23:39:25.828 [INF] <<< RESPONSE: GET / | Status: 200 | 25ms | Client: ::1
+2025-12-14 23:39:25.843 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:39:25.846 [INF] HTTP GET /js/site.js responded 304 in 0.2111 ms
+2025-12-14 23:39:25.852 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 8ms | Client: ::1
+2025-12-14 23:40:32.099 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:40:32.104 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:40:32.215 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 110ms | Client: ::1
+2025-12-14 23:40:32.217 [INF] HTTP GET /Donation/Donate responded 200 in 116.0700 ms
+2025-12-14 23:40:32.223 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 124ms | Client: ::1
+2025-12-14 23:40:32.227 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:40:32.233 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:40:32.240 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 7ms | Client: ::1
+2025-12-14 23:40:32.242 [INF] HTTP GET /Donation/Donate responded 200 in 13.3674 ms
+2025-12-14 23:40:32.248 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 20ms | Client: ::1
+2025-12-14 23:40:32.268 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:40:32.270 [INF] HTTP GET /js/site.js responded 304 in 0.4220 ms
+2025-12-14 23:40:32.275 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 7ms | Client: ::1
+2025-12-14 23:40:32.289 [INF] >>> REQUEST: GET /images/donation1.jpg | Client: ::1
+2025-12-14 23:40:32.368 [INF] HTTP GET /images/donation1.jpg responded 200 in 77.1428 ms
+2025-12-14 23:40:32.371 [INF] <<< RESPONSE: GET /images/donation1.jpg | Status: 200 | 82ms | Client: ::1
+2025-12-14 23:41:28.810 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:41:28.816 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:41:28.884 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 68ms | Client: ::1
+2025-12-14 23:41:28.887 [INF] HTTP GET /Donation/Donate responded 200 in 73.9583 ms
+2025-12-14 23:41:28.891 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 81ms | Client: ::1
+2025-12-14 23:41:28.906 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:41:28.912 [INF] HTTP GET /js/site.js responded 200 in 3.3155 ms
+2025-12-14 23:41:28.918 [INF] <<< RESPONSE: GET /js/site.js | Status: 200 | 12ms | Client: ::1
+2025-12-14 23:41:45.738 [INF] >>> REQUEST: GET /admin/Aboutsection/ | Client: ::1
+2025-12-14 23:41:45.747 [INF] HTTP GET /admin/Aboutsection/ responded 302 in 7.6239 ms
+2025-12-14 23:41:45.751 [INF] <<< RESPONSE: GET /admin/Aboutsection/ | Status: 302 | 13ms | Client: ::1
+2025-12-14 23:41:45.762 [INF] >>> REQUEST: GET /Auth/AccessDenied | Client: ::1
+2025-12-14 23:41:45.765 [INF] >>> REQUEST: GET /Auth/AccessDenied | Client: ::1
+2025-12-14 23:41:45.767 [INF] <<< RESPONSE: GET /Auth/AccessDenied | Status: 404 | 1ms | Client: ::1
+2025-12-14 23:41:45.769 [INF] HTTP GET /Auth/AccessDenied responded 404 in 5.0128 ms
+2025-12-14 23:41:45.774 [INF] <<< RESPONSE: GET /Auth/AccessDenied | Status: 404 | 12ms | Client: ::1
+2025-12-14 23:41:46.796 [INF] >>> REQUEST: GET /admin/Aboutsection/ | Client: ::1
+2025-12-14 23:41:46.805 [INF] HTTP GET /admin/Aboutsection/ responded 302 in 6.6703 ms
+2025-12-14 23:41:46.812 [INF] <<< RESPONSE: GET /admin/Aboutsection/ | Status: 302 | 16ms | Client: ::1
+2025-12-14 23:41:46.821 [INF] >>> REQUEST: GET /Auth/AccessDenied | Client: ::1
+2025-12-14 23:41:46.824 [INF] >>> REQUEST: GET /Auth/AccessDenied | Client: ::1
+2025-12-14 23:41:46.826 [INF] <<< RESPONSE: GET /Auth/AccessDenied | Status: 404 | 2ms | Client: ::1
+2025-12-14 23:41:46.828 [INF] HTTP GET /Auth/AccessDenied responded 404 in 4.4457 ms
+2025-12-14 23:41:46.832 [INF] <<< RESPONSE: GET /Auth/AccessDenied | Status: 404 | 11ms | Client: ::1
+2025-12-14 23:41:49.674 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:41:49.679 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:41:49.689 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 10ms | Client: ::1
+2025-12-14 23:41:49.691 [INF] HTTP GET /Donation/Donate responded 200 in 14.1359 ms
+2025-12-14 23:41:49.695 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 200 | 21ms | Client: ::1
+2025-12-14 23:41:52.642 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-14 23:41:52.648 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-14 23:41:52.657 [INF] User Logout succesfull. email: 
+2025-12-14 23:41:52.661 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 12ms | Client: ::1
+2025-12-14 23:41:52.663 [INF] HTTP POST /Auth/Logout responded 302 in 17.2168 ms
+2025-12-14 23:41:52.670 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 27ms | Client: ::1
+2025-12-14 23:41:52.676 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:41:52.678 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:41:52.681 [INF] Login page visited.
+2025-12-14 23:41:52.686 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 8ms | Client: ::1
+2025-12-14 23:41:52.688 [INF] HTTP GET /Auth/Login responded 200 in 10.4093 ms
+2025-12-14 23:41:52.693 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 16ms | Client: ::1
+2025-12-14 23:41:52.712 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:41:52.716 [INF] HTTP GET /js/site.js responded 304 in 0.3543 ms
+2025-12-14 23:41:52.720 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 8ms | Client: ::1
+2025-12-14 23:41:56.642 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:41:56.645 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:41:56.662 [INF] <<< RESPONSE: GET / | Status: 200 | 16ms | Client: ::1
+2025-12-14 23:41:56.666 [INF] HTTP GET / responded 200 in 20.6667 ms
+2025-12-14 23:41:56.671 [INF] <<< RESPONSE: GET / | Status: 200 | 29ms | Client: ::1
+2025-12-14 23:41:56.695 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:41:56.698 [INF] HTTP GET /js/site.js responded 304 in 0.4534 ms
+2025-12-14 23:41:56.704 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 8ms | Client: ::1
+2025-12-14 23:41:57.927 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-14 23:41:57.932 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-14 23:41:57.974 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 41ms | Client: ::1
+2025-12-14 23:41:57.976 [INF] HTTP GET /PartnerCompany responded 200 in 44.0403 ms
+2025-12-14 23:41:57.983 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 56ms | Client: ::1
+2025-12-14 23:41:59.149 [INF] >>> REQUEST: GET /Query | Client: ::1
+2025-12-14 23:41:59.154 [INF] HTTP GET /Query responded 302 in 1.2355 ms
+2025-12-14 23:41:59.161 [INF] <<< RESPONSE: GET /Query | Status: 302 | 12ms | Client: ::1
+2025-12-14 23:41:59.169 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:41:59.172 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:41:59.174 [INF] Login page visited.
+2025-12-14 23:41:59.181 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 9ms | Client: ::1
+2025-12-14 23:41:59.183 [INF] HTTP GET /Auth/Login responded 200 in 11.8920 ms
+2025-12-14 23:41:59.187 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 17ms | Client: ::1
+2025-12-14 23:41:59.207 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:41:59.210 [INF] HTTP GET /js/site.js responded 304 in 0.6294 ms
+2025-12-14 23:41:59.215 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 8ms | Client: ::1
+2025-12-14 23:42:02.012 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:42:02.015 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:42:02.031 [INF] <<< RESPONSE: GET / | Status: 200 | 16ms | Client: ::1
+2025-12-14 23:42:02.033 [INF] HTTP GET / responded 200 in 18.5148 ms
+2025-12-14 23:42:02.038 [INF] <<< RESPONSE: GET / | Status: 200 | 25ms | Client: ::1
+2025-12-14 23:42:28.249 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:42:28.254 [INF] HTTP GET /Donation/Donate responded 302 in 0.8795 ms
+2025-12-14 23:42:28.261 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 12ms | Client: ::1
+2025-12-14 23:42:28.271 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:42:28.275 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:42:28.277 [INF] Login page visited.
+2025-12-14 23:42:28.280 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 5ms | Client: ::1
+2025-12-14 23:42:28.283 [INF] HTTP GET /Auth/Login responded 200 in 7.9833 ms
+2025-12-14 23:42:28.290 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 19ms | Client: ::1
+2025-12-14 23:42:28.308 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:42:28.310 [INF] HTTP GET /js/site.js responded 304 in 0.2435 ms
+2025-12-14 23:42:28.315 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 7ms | Client: ::1
+2025-12-14 23:42:30.145 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:42:30.150 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:42:30.166 [INF] <<< RESPONSE: GET / | Status: 200 | 15ms | Client: ::1
+2025-12-14 23:42:30.170 [INF] HTTP GET / responded 200 in 19.7107 ms
+2025-12-14 23:42:30.175 [INF] <<< RESPONSE: GET / | Status: 200 | 29ms | Client: ::1
+2025-12-14 23:42:31.718 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-14 23:42:31.723 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-14 23:42:31.738 [INF] About page visited.
+2025-12-14 23:42:31.763 [INF] <<< RESPONSE: GET /About | Status: 200 | 40ms | Client: ::1
+2025-12-14 23:42:31.768 [INF] HTTP GET /About responded 200 in 45.8750 ms
+2025-12-14 23:42:31.776 [INF] <<< RESPONSE: GET /About | Status: 200 | 57ms | Client: ::1
+2025-12-14 23:42:34.363 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:42:34.369 [INF] HTTP GET /Donation/Donate responded 302 in 0.6623 ms
+2025-12-14 23:42:34.379 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 16ms | Client: ::1
+2025-12-14 23:42:34.393 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:42:34.398 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:42:34.403 [INF] Login page visited.
+2025-12-14 23:42:34.410 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 12ms | Client: ::1
+2025-12-14 23:42:34.416 [INF] HTTP GET /Auth/Login responded 200 in 18.7356 ms
+2025-12-14 23:42:34.425 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 31ms | Client: ::1
+2025-12-14 23:42:34.454 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:42:34.458 [INF] HTTP GET /js/site.js responded 304 in 0.9168 ms
+2025-12-14 23:42:34.465 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 10ms | Client: ::1
+2025-12-14 23:44:06.430 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:44:06.433 [INF] HTTP GET /Donation/Donate responded 302 in 0.5630 ms
+2025-12-14 23:44:06.438 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 8ms | Client: ::1
+2025-12-14 23:44:06.445 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:44:06.446 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:44:06.448 [INF] Login page visited.
+2025-12-14 23:44:06.452 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 6ms | Client: ::1
+2025-12-14 23:44:06.455 [INF] HTTP GET /Auth/Login responded 200 in 9.0192 ms
+2025-12-14 23:44:06.461 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 16ms | Client: ::1
+2025-12-14 23:44:06.484 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:44:06.489 [INF] HTTP GET /js/site.js responded 304 in 0.3780 ms
+2025-12-14 23:44:06.501 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 17ms | Client: ::1
+2025-12-14 23:44:10.347 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:44:10.349 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:44:10.470 [INF] <<< RESPONSE: GET / | Status: 200 | 120ms | Client: ::1
+2025-12-14 23:44:10.472 [INF] HTTP GET / responded 200 in 122.6977 ms
+2025-12-14 23:44:10.477 [INF] <<< RESPONSE: GET / | Status: 200 | 129ms | Client: ::1
+2025-12-14 23:44:12.399 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:44:12.402 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:44:12.412 [INF] <<< RESPONSE: GET / | Status: 200 | 9ms | Client: ::1
+2025-12-14 23:44:12.414 [INF] HTTP GET / responded 200 in 12.2496 ms
+2025-12-14 23:44:12.420 [INF] <<< RESPONSE: GET / | Status: 200 | 21ms | Client: ::1
+2025-12-14 23:44:24.745 [INF] >>> REQUEST: GET /Donation/Donate | Client: ::1
+2025-12-14 23:44:24.748 [INF] HTTP GET /Donation/Donate responded 302 in 0.9600 ms
+2025-12-14 23:44:24.753 [INF] <<< RESPONSE: GET /Donation/Donate | Status: 302 | 7ms | Client: ::1
+2025-12-14 23:44:24.762 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:44:24.766 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:44:24.770 [INF] Login page visited.
+2025-12-14 23:44:24.781 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 15ms | Client: ::1
+2025-12-14 23:44:24.783 [INF] HTTP GET /Auth/Login responded 200 in 19.0389 ms
+2025-12-14 23:44:24.789 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 26ms | Client: ::1
+2025-12-14 23:44:24.811 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:44:24.813 [INF] HTTP GET /js/site.js responded 304 in 0.2413 ms
+2025-12-14 23:44:24.818 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 7ms | Client: ::1
+2025-12-14 23:44:36.519 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:44:36.521 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:44:36.526 [INF] Login page visited.
+2025-12-14 23:44:36.538 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 16ms | Client: ::1
+2025-12-14 23:44:36.540 [INF] HTTP GET /Auth/Login responded 200 in 19.2481 ms
+2025-12-14 23:44:36.545 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 25ms | Client: ::1
+2025-12-14 23:44:42.397 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-14 23:44:42.403 [INF] >>> REQUEST: GET /Gallery | Client: ::1
+2025-12-14 23:44:42.420 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 17ms | Client: ::1
+2025-12-14 23:44:42.423 [INF] HTTP GET /Gallery responded 200 in 23.9179 ms
+2025-12-14 23:44:42.429 [INF] <<< RESPONSE: GET /Gallery | Status: 200 | 32ms | Client: ::1
+2025-12-14 23:44:42.456 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:44:42.464 [INF] HTTP GET /js/site.js responded 304 in 0.4289 ms
+2025-12-14 23:44:42.472 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 16ms | Client: ::1
+2025-12-14 23:44:45.728 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:44:45.733 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:44:45.750 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 17ms | Client: ::1
+2025-12-14 23:44:45.753 [INF] HTTP GET /ProgramEvent responded 200 in 20.3065 ms
+2025-12-14 23:44:45.757 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 28ms | Client: ::1
+2025-12-14 23:44:48.346 [INF] >>> REQUEST: POST /ProgramEvent/SendInterest | Client: ::1
+2025-12-14 23:44:48.351 [INF] HTTP POST /ProgramEvent/SendInterest responded 302 in 0.8924 ms
+2025-12-14 23:44:48.358 [INF] <<< RESPONSE: POST /ProgramEvent/SendInterest | Status: 302 | 12ms | Client: ::1
+2025-12-14 23:44:48.364 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:44:48.368 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:44:48.370 [INF] Login page visited.
+2025-12-14 23:44:48.375 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 6ms | Client: ::1
+2025-12-14 23:44:48.377 [INF] HTTP GET /Auth/Login responded 200 in 10.1779 ms
+2025-12-14 23:44:48.381 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 16ms | Client: ::1
+2025-12-14 23:44:50.347 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:44:50.353 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:44:50.361 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 8ms | Client: ::1
+2025-12-14 23:44:50.364 [INF] HTTP GET /ProgramEvent responded 200 in 11.2582 ms
+2025-12-14 23:44:50.369 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 22ms | Client: ::1
+2025-12-14 23:45:33.909 [INF] >>> REQUEST: POST /ProgramEvent/SendInterest | Client: ::1
+2025-12-14 23:45:33.914 [INF] HTTP POST /ProgramEvent/SendInterest responded 302 in 2.4143 ms
+2025-12-14 23:45:33.921 [INF] <<< RESPONSE: POST /ProgramEvent/SendInterest | Status: 302 | 12ms | Client: ::1
+2025-12-14 23:45:33.927 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:45:33.930 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:45:33.933 [INF] Login page visited.
+2025-12-14 23:45:33.940 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 9ms | Client: ::1
+2025-12-14 23:45:33.941 [INF] HTTP GET /Auth/Login responded 200 in 11.4207 ms
+2025-12-14 23:45:33.945 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 17ms | Client: ::1
+2025-12-14 23:45:33.964 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:45:33.966 [INF] HTTP GET /js/site.js responded 304 in 0.5137 ms
+2025-12-14 23:45:33.974 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 10ms | Client: ::1
+2025-12-14 23:45:35.574 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:45:35.579 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:45:35.590 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 11ms | Client: ::1
+2025-12-14 23:45:35.594 [INF] HTTP GET /ProgramEvent responded 200 in 15.3192 ms
+2025-12-14 23:45:35.601 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 27ms | Client: ::1
+2025-12-14 23:45:43.072 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:45:43.074 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:45:43.111 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 36ms | Client: ::1
+2025-12-14 23:45:43.114 [INF] HTTP GET /ProgramEvent responded 200 in 39.4988 ms
+2025-12-14 23:45:43.118 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 45ms | Client: ::1
+2025-12-14 23:45:45.240 [INF] >>> REQUEST: POST /ProgramEvent/SendInterest | Client: ::1
+2025-12-14 23:45:45.246 [INF] HTTP POST /ProgramEvent/SendInterest responded 302 in 2.9957 ms
+2025-12-14 23:45:45.251 [INF] <<< RESPONSE: POST /ProgramEvent/SendInterest | Status: 302 | 10ms | Client: ::1
+2025-12-14 23:45:45.258 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:45:45.261 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:45:45.265 [INF] Login page visited.
+2025-12-14 23:45:45.270 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 8ms | Client: ::1
+2025-12-14 23:45:45.272 [INF] HTTP GET /Auth/Login responded 200 in 11.2062 ms
+2025-12-14 23:45:45.278 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 20ms | Client: ::1
+2025-12-14 23:45:46.758 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:45:46.762 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:45:46.774 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 12ms | Client: ::1
+2025-12-14 23:45:46.778 [INF] HTTP GET /ProgramEvent responded 200 in 16.0613 ms
+2025-12-14 23:45:46.782 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 24ms | Client: ::1
+2025-12-14 23:45:48.640 [INF] >>> REQUEST: POST /ProgramEvent/SendInterest | Client: ::1
+2025-12-14 23:45:48.645 [INF] HTTP POST /ProgramEvent/SendInterest responded 302 in 2.3496 ms
+2025-12-14 23:45:48.650 [INF] <<< RESPONSE: POST /ProgramEvent/SendInterest | Status: 302 | 9ms | Client: ::1
+2025-12-14 23:45:48.658 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:45:48.661 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:45:48.663 [INF] Login page visited.
+2025-12-14 23:45:48.666 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 4ms | Client: ::1
+2025-12-14 23:45:48.668 [INF] HTTP GET /Auth/Login responded 200 in 8.5003 ms
+2025-12-14 23:45:48.673 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 15ms | Client: ::1
+2025-12-14 23:45:49.851 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:45:49.856 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:45:49.865 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 8ms | Client: ::1
+2025-12-14 23:45:49.868 [INF] HTTP GET /ProgramEvent responded 200 in 11.8733 ms
+2025-12-14 23:45:49.877 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 26ms | Client: ::1
+2025-12-14 23:46:00.522 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Donation'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-14 23:46:00.566 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'PaymentTransaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-14 23:46:02.003 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:46:02.045 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:46:02.345 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 300ms | Client: ::1
+2025-12-14 23:46:02.351 [INF] HTTP GET /ProgramEvent responded 200 in 340.0705 ms
+2025-12-14 23:46:02.362 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 365ms | Client: ::1
+2025-12-14 23:46:02.653 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:46:02.662 [INF] HTTP GET /js/site.js responded 304 in 6.4910 ms
+2025-12-14 23:46:02.667 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 13ms | Client: ::1
+2025-12-14 23:46:04.359 [INF] >>> REQUEST: POST /ProgramEvent/SendInterest | Client: ::1
+2025-12-14 23:46:04.374 [INF] HTTP POST /ProgramEvent/SendInterest responded 302 in 11.9412 ms
+2025-12-14 23:46:04.381 [INF] <<< RESPONSE: POST /ProgramEvent/SendInterest | Status: 302 | 21ms | Client: ::1
+2025-12-14 23:46:04.388 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:46:04.392 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:46:04.412 [INF] Login page visited.
+2025-12-14 23:46:04.450 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 58ms | Client: ::1
+2025-12-14 23:46:04.453 [INF] HTTP GET /Auth/Login responded 200 in 62.6888 ms
+2025-12-14 23:46:04.459 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 70ms | Client: ::1
+2025-12-14 23:46:06.122 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:46:06.126 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:46:06.152 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 26ms | Client: ::1
+2025-12-14 23:46:06.155 [INF] HTTP GET /ProgramEvent responded 200 in 29.1991 ms
+2025-12-14 23:46:06.160 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 38ms | Client: ::1
+2025-12-14 23:46:07.296 [INF] >>> REQUEST: GET /Contact | Client: ::1
+2025-12-14 23:46:07.302 [INF] >>> REQUEST: GET /Contact | Client: ::1
+2025-12-14 23:46:07.362 [INF] <<< RESPONSE: GET /Contact | Status: 200 | 60ms | Client: ::1
+2025-12-14 23:46:07.365 [INF] HTTP GET /Contact responded 200 in 64.0957 ms
+2025-12-14 23:46:07.371 [INF] <<< RESPONSE: GET /Contact | Status: 200 | 74ms | Client: ::1
+2025-12-14 23:46:11.208 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-14 23:46:11.212 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-14 23:46:11.252 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 39ms | Client: ::1
+2025-12-14 23:46:11.254 [INF] HTTP GET /PartnerCompany responded 200 in 42.3825 ms
+2025-12-14 23:46:11.260 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 51ms | Client: ::1
+2025-12-14 23:46:12.899 [INF] >>> REQUEST: GET /PartnerCompany/Details/21 | Client: ::1
+2025-12-14 23:46:12.903 [INF] >>> REQUEST: GET /PartnerCompany/Details/21 | Client: ::1
+2025-12-14 23:46:12.939 [INF] <<< RESPONSE: GET /PartnerCompany/Details/21 | Status: 200 | 35ms | Client: ::1
+2025-12-14 23:46:12.941 [INF] HTTP GET /PartnerCompany/Details/21 responded 200 in 38.5891 ms
+2025-12-14 23:46:12.946 [INF] <<< RESPONSE: GET /PartnerCompany/Details/21 | Status: 200 | 47ms | Client: ::1
+2025-12-14 23:46:19.617 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:46:19.620 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:46:19.673 [INF] <<< RESPONSE: GET / | Status: 200 | 52ms | Client: ::1
+2025-12-14 23:46:19.676 [INF] HTTP GET / responded 200 in 55.5190 ms
+2025-12-14 23:46:19.684 [INF] <<< RESPONSE: GET / | Status: 200 | 66ms | Client: ::1
+2025-12-14 23:46:21.929 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-14 23:46:21.935 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-14 23:46:21.952 [INF] About page visited.
+2025-12-14 23:46:22.091 [INF] <<< RESPONSE: GET /About | Status: 200 | 155ms | Client: ::1
+2025-12-14 23:46:22.093 [INF] HTTP GET /About responded 200 in 158.5618 ms
+2025-12-14 23:46:22.099 [INF] <<< RESPONSE: GET /About | Status: 200 | 169ms | Client: ::1
+2025-12-14 23:46:56.929 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:46:56.933 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:46:56.948 [INF] <<< RESPONSE: GET / | Status: 200 | 15ms | Client: ::1
+2025-12-14 23:46:56.952 [INF] HTTP GET / responded 200 in 19.1206 ms
+2025-12-14 23:46:56.957 [INF] <<< RESPONSE: GET / | Status: 200 | 27ms | Client: ::1
+2025-12-14 23:46:56.979 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:46:56.982 [INF] HTTP GET /js/site.js responded 304 in 0.6263 ms
+2025-12-14 23:46:56.987 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 8ms | Client: ::1
+2025-12-14 23:47:29.005 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:47:29.007 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:47:29.031 [INF] <<< RESPONSE: GET / | Status: 200 | 23ms | Client: ::1
+2025-12-14 23:47:29.033 [INF] HTTP GET / responded 200 in 26.7247 ms
+2025-12-14 23:47:29.041 [INF] <<< RESPONSE: GET / | Status: 200 | 36ms | Client: ::1
+2025-12-14 23:47:29.057 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:47:29.060 [INF] HTTP GET /js/site.js responded 304 in 0.2958 ms
+2025-12-14 23:47:29.064 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 6ms | Client: ::1
+2025-12-14 23:47:31.230 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-14 23:47:31.233 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-14 23:47:31.242 [INF] About page visited.
+2025-12-14 23:47:31.265 [INF] <<< RESPONSE: GET /About | Status: 200 | 32ms | Client: ::1
+2025-12-14 23:47:31.267 [INF] HTTP GET /About responded 200 in 35.3729 ms
+2025-12-14 23:47:31.274 [INF] <<< RESPONSE: GET /About | Status: 200 | 43ms | Client: ::1
+2025-12-14 23:47:41.337 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-14 23:47:41.345 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-14 23:47:41.403 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 57ms | Client: ::1
+2025-12-14 23:47:41.405 [INF] HTTP GET /Auth/Register responded 200 in 64.7805 ms
+2025-12-14 23:47:41.411 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 73ms | Client: ::1
+2025-12-14 23:47:43.378 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:47:43.384 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:47:43.399 [INF] Login page visited.
+2025-12-14 23:47:43.404 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 20ms | Client: ::1
+2025-12-14 23:47:43.407 [INF] HTTP GET /Auth/Login responded 200 in 25.5167 ms
+2025-12-14 23:47:43.411 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 33ms | Client: ::1
+2025-12-14 23:47:52.783 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-14 23:47:52.785 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-14 23:47:52.988 [INF] Admin Login Successful email: admin@giveaid.com
+2025-12-14 23:47:52.994 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 208ms | Client: ::1
+2025-12-14 23:47:52.996 [INF] HTTP POST /Auth/Login responded 302 in 211.1122 ms
+2025-12-14 23:47:53.001 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 218ms | Client: ::1
+2025-12-14 23:47:53.008 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-14 23:47:53.014 [INF] >>> REQUEST: GET /Admin/Dashboard | Client: ::1
+2025-12-14 23:47:53.222 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 207ms | Client: ::1
+2025-12-14 23:47:53.224 [INF] HTTP GET /Admin/Dashboard responded 200 in 213.9768 ms
+2025-12-14 23:47:53.229 [INF] <<< RESPONSE: GET /Admin/Dashboard | Status: 200 | 220ms | Client: ::1
+2025-12-14 23:47:53.244 [INF] >>> REQUEST: GET /css/dashboard.css | Client: ::1
+2025-12-14 23:47:53.247 [INF] >>> REQUEST: GET /GiveAid.Web.styles.css | Client: ::1
+2025-12-14 23:47:53.251 [INF] HTTP GET /css/dashboard.css responded 200 in 4.7901 ms
+2025-12-14 23:47:53.253 [INF] HTTP GET /GiveAid.Web.styles.css responded 200 in 2.9388 ms
+2025-12-14 23:47:53.257 [INF] <<< RESPONSE: GET /css/dashboard.css | Status: 200 | 13ms | Client: ::1
+2025-12-14 23:47:53.261 [INF] <<< RESPONSE: GET /GiveAid.Web.styles.css | Status: 200 | 14ms | Client: ::1
+2025-12-14 23:47:56.733 [INF] >>> REQUEST: GET /Admin/ProgramEvent | Client: ::1
+2025-12-14 23:47:56.743 [INF] >>> REQUEST: GET /Admin/ProgramEvent | Client: ::1
+2025-12-14 23:47:56.773 [INF] <<< RESPONSE: GET /Admin/ProgramEvent | Status: 200 | 29ms | Client: ::1
+2025-12-14 23:47:56.775 [INF] HTTP GET /Admin/ProgramEvent responded 200 in 39.6646 ms
+2025-12-14 23:47:56.782 [INF] <<< RESPONSE: GET /Admin/ProgramEvent | Status: 200 | 48ms | Client: ::1
+2025-12-14 23:48:02.693 [INF] >>> REQUEST: GET /Admin/AboutSection | Client: ::1
+2025-12-14 23:48:02.699 [INF] >>> REQUEST: GET /Admin/AboutSection | Client: ::1
+2025-12-14 23:48:02.749 [INF] <<< RESPONSE: GET /Admin/AboutSection | Status: 200 | 49ms | Client: ::1
+2025-12-14 23:48:02.751 [INF] HTTP GET /Admin/AboutSection responded 200 in 55.7784 ms
+2025-12-14 23:48:02.756 [INF] <<< RESPONSE: GET /Admin/AboutSection | Status: 200 | 63ms | Client: ::1
+2025-12-14 23:48:12.638 [INF] >>> REQUEST: GET /Admin/AboutSection/Edit/1006 | Client: ::1
+2025-12-14 23:48:12.644 [INF] >>> REQUEST: GET /Admin/AboutSection/Edit/1006 | Client: ::1
+2025-12-14 23:48:12.725 [INF] <<< RESPONSE: GET /Admin/AboutSection/Edit/1006 | Status: 200 | 81ms | Client: ::1
+2025-12-14 23:48:12.727 [INF] HTTP GET /Admin/AboutSection/Edit/1006 responded 200 in 85.8964 ms
+2025-12-14 23:48:12.734 [INF] <<< RESPONSE: GET /Admin/AboutSection/Edit/1006 | Status: 200 | 96ms | Client: ::1
+2025-12-14 23:48:12.748 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:48:12.750 [INF] HTTP GET /js/site.js responded 304 in 0.2908 ms
+2025-12-14 23:48:12.757 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 9ms | Client: ::1
+2025-12-14 23:48:24.276 [INF] >>> REQUEST: POST /Admin/AboutSection/Edit/1006 | Client: ::1
+2025-12-14 23:48:24.284 [INF] >>> REQUEST: POST /Admin/AboutSection/Edit/1006 | Client: ::1
+2025-12-14 23:48:24.518 [INF] <<< RESPONSE: POST /Admin/AboutSection/Edit/1006 | Status: 302 | 234ms | Client: ::1
+2025-12-14 23:48:24.521 [INF] HTTP POST /Admin/AboutSection/Edit/1006 responded 302 in 242.0901 ms
+2025-12-14 23:48:24.527 [INF] <<< RESPONSE: POST /Admin/AboutSection/Edit/1006 | Status: 302 | 250ms | Client: ::1
+2025-12-14 23:48:24.534 [INF] >>> REQUEST: GET /Admin/AboutSection | Client: ::1
+2025-12-14 23:48:24.537 [INF] >>> REQUEST: GET /Admin/AboutSection | Client: ::1
+2025-12-14 23:48:24.546 [INF] <<< RESPONSE: GET /Admin/AboutSection | Status: 200 | 9ms | Client: ::1
+2025-12-14 23:48:24.548 [INF] HTTP GET /Admin/AboutSection responded 200 in 12.2847 ms
+2025-12-14 23:48:24.553 [INF] <<< RESPONSE: GET /Admin/AboutSection | Status: 200 | 18ms | Client: ::1
+2025-12-14 23:48:26.476 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:48:26.482 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:48:26.514 [INF] <<< RESPONSE: GET / | Status: 200 | 32ms | Client: ::1
+2025-12-14 23:48:26.517 [INF] HTTP GET / responded 200 in 36.8634 ms
+2025-12-14 23:48:26.530 [INF] <<< RESPONSE: GET / | Status: 200 | 53ms | Client: ::1
+2025-12-14 23:48:33.857 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-14 23:48:33.863 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-14 23:48:33.869 [INF] About page visited.
+2025-12-14 23:48:33.884 [INF] <<< RESPONSE: GET /About | Status: 200 | 21ms | Client: ::1
+2025-12-14 23:48:33.888 [INF] HTTP GET /About responded 200 in 27.1002 ms
+2025-12-14 23:48:33.894 [INF] <<< RESPONSE: GET /About | Status: 200 | 37ms | Client: ::1
+2025-12-14 23:48:33.924 [INF] >>> REQUEST: GET /about-sections/af3a8364-bffc-4ff1-87c1-27b0fd7c8076.jpg | Client: ::1
+2025-12-14 23:48:33.954 [INF] HTTP GET /about-sections/af3a8364-bffc-4ff1-87c1-27b0fd7c8076.jpg responded 200 in 28.2468 ms
+2025-12-14 23:48:33.960 [INF] <<< RESPONSE: GET /about-sections/af3a8364-bffc-4ff1-87c1-27b0fd7c8076.jpg | Status: 200 | 36ms | Client: ::1
+2025-12-14 23:48:46.040 [INF] >>> REQUEST: GET /Admin/AboutSection/Edit/2 | Client: ::1
+2025-12-14 23:48:46.044 [INF] >>> REQUEST: GET /Admin/AboutSection/Edit/2 | Client: ::1
+2025-12-14 23:48:46.065 [INF] <<< RESPONSE: GET /Admin/AboutSection/Edit/2 | Status: 200 | 20ms | Client: ::1
+2025-12-14 23:48:46.067 [INF] HTTP GET /Admin/AboutSection/Edit/2 responded 200 in 24.6392 ms
+2025-12-14 23:48:46.072 [INF] <<< RESPONSE: GET /Admin/AboutSection/Edit/2 | Status: 200 | 32ms | Client: ::1
+2025-12-14 23:48:48.308 [INF] >>> REQUEST: GET /Admin/AboutSection | Client: ::1
+2025-12-14 23:48:48.313 [INF] >>> REQUEST: GET /Admin/AboutSection | Client: ::1
+2025-12-14 23:48:48.331 [INF] <<< RESPONSE: GET /Admin/AboutSection | Status: 200 | 17ms | Client: ::1
+2025-12-14 23:48:48.333 [INF] HTTP GET /Admin/AboutSection responded 200 in 22.0160 ms
+2025-12-14 23:48:48.339 [INF] <<< RESPONSE: GET /Admin/AboutSection | Status: 200 | 31ms | Client: ::1
+2025-12-14 23:48:49.687 [INF] >>> REQUEST: GET /Admin/AboutSection/Details/1008 | Client: ::1
+2025-12-14 23:48:49.693 [INF] >>> REQUEST: GET /Admin/AboutSection/Details/1008 | Client: ::1
+2025-12-14 23:48:49.715 [INF] <<< RESPONSE: GET /Admin/AboutSection/Details/1008 | Status: 200 | 22ms | Client: ::1
+2025-12-14 23:48:49.718 [INF] HTTP GET /Admin/AboutSection/Details/1008 responded 200 in 27.4903 ms
+2025-12-14 23:48:49.725 [INF] <<< RESPONSE: GET /Admin/AboutSection/Details/1008 | Status: 200 | 37ms | Client: ::1
+2025-12-14 23:48:52.970 [INF] >>> REQUEST: GET /Admin/AboutSection | Client: ::1
+2025-12-14 23:48:52.975 [INF] >>> REQUEST: GET /Admin/AboutSection | Client: ::1
+2025-12-14 23:48:52.982 [INF] <<< RESPONSE: GET /Admin/AboutSection | Status: 200 | 6ms | Client: ::1
+2025-12-14 23:48:52.984 [INF] HTTP GET /Admin/AboutSection responded 200 in 11.5175 ms
+2025-12-14 23:48:52.991 [INF] <<< RESPONSE: GET /Admin/AboutSection | Status: 200 | 21ms | Client: ::1
+2025-12-14 23:48:55.238 [INF] >>> REQUEST: GET /Admin/AboutSection/Edit/2 | Client: ::1
+2025-12-14 23:48:55.243 [INF] >>> REQUEST: GET /Admin/AboutSection/Edit/2 | Client: ::1
+2025-12-14 23:48:55.255 [INF] <<< RESPONSE: GET /Admin/AboutSection/Edit/2 | Status: 200 | 11ms | Client: ::1
+2025-12-14 23:48:55.257 [INF] HTTP GET /Admin/AboutSection/Edit/2 responded 200 in 16.1405 ms
+2025-12-14 23:48:55.261 [INF] <<< RESPONSE: GET /Admin/AboutSection/Edit/2 | Status: 200 | 23ms | Client: ::1
+2025-12-14 23:48:55.278 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:48:55.280 [INF] HTTP GET /js/site.js responded 304 in 0.2550 ms
+2025-12-14 23:48:55.288 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 10ms | Client: ::1
+2025-12-14 23:48:57.307 [INF] >>> REQUEST: GET /Admin/AboutSection | Client: ::1
+2025-12-14 23:48:57.312 [INF] >>> REQUEST: GET /Admin/AboutSection | Client: ::1
+2025-12-14 23:48:57.319 [INF] <<< RESPONSE: GET /Admin/AboutSection | Status: 200 | 7ms | Client: ::1
+2025-12-14 23:48:57.322 [INF] HTTP GET /Admin/AboutSection responded 200 in 11.6207 ms
+2025-12-14 23:48:57.326 [INF] <<< RESPONSE: GET /Admin/AboutSection | Status: 200 | 19ms | Client: ::1
+2025-12-14 23:49:01.322 [INF] >>> REQUEST: GET /Admin/AboutSection/Details/2 | Client: ::1
+2025-12-14 23:49:01.329 [INF] >>> REQUEST: GET /Admin/AboutSection/Details/2 | Client: ::1
+2025-12-14 23:49:01.340 [INF] <<< RESPONSE: GET /Admin/AboutSection/Details/2 | Status: 200 | 11ms | Client: ::1
+2025-12-14 23:49:01.342 [INF] HTTP GET /Admin/AboutSection/Details/2 responded 200 in 16.4220 ms
+2025-12-14 23:49:01.352 [INF] <<< RESPONSE: GET /Admin/AboutSection/Details/2 | Status: 200 | 29ms | Client: ::1
+2025-12-14 23:49:06.192 [INF] >>> REQUEST: POST /Admin/AboutSection/RemoveImage | Client: ::1
+2025-12-14 23:49:06.198 [INF] >>> REQUEST: POST /Admin/AboutSection/RemoveImage | Client: ::1
+2025-12-14 23:49:06.232 [INF] <<< RESPONSE: POST /Admin/AboutSection/RemoveImage | Status: 302 | 34ms | Client: ::1
+2025-12-14 23:49:06.235 [INF] HTTP POST /Admin/AboutSection/RemoveImage responded 302 in 40.1423 ms
+2025-12-14 23:49:06.240 [INF] <<< RESPONSE: POST /Admin/AboutSection/RemoveImage | Status: 302 | 48ms | Client: ::1
+2025-12-14 23:49:06.249 [INF] >>> REQUEST: GET /Admin/AboutSection/Details/2 | Client: ::1
+2025-12-14 23:49:06.251 [INF] >>> REQUEST: GET /Admin/AboutSection/Details/2 | Client: ::1
+2025-12-14 23:49:06.256 [INF] <<< RESPONSE: GET /Admin/AboutSection/Details/2 | Status: 200 | 5ms | Client: ::1
+2025-12-14 23:49:06.259 [INF] HTTP GET /Admin/AboutSection/Details/2 responded 200 in 7.8849 ms
+2025-12-14 23:49:06.266 [INF] <<< RESPONSE: GET /Admin/AboutSection/Details/2 | Status: 200 | 16ms | Client: ::1
+2025-12-14 23:49:07.951 [INF] >>> REQUEST: GET /Admin/AboutSection/Details/2 | Client: ::1
+2025-12-14 23:49:07.956 [INF] >>> REQUEST: GET /Admin/AboutSection/Details/2 | Client: ::1
+2025-12-14 23:49:07.963 [INF] <<< RESPONSE: GET /Admin/AboutSection/Details/2 | Status: 200 | 6ms | Client: ::1
+2025-12-14 23:49:07.966 [INF] HTTP GET /Admin/AboutSection/Details/2 responded 200 in 11.5412 ms
+2025-12-14 23:49:07.970 [INF] <<< RESPONSE: GET /Admin/AboutSection/Details/2 | Status: 200 | 19ms | Client: ::1
+2025-12-14 23:49:09.522 [INF] >>> REQUEST: GET /Admin/AboutSection | Client: ::1
+2025-12-14 23:49:09.528 [INF] >>> REQUEST: GET /Admin/AboutSection | Client: ::1
+2025-12-14 23:49:09.537 [INF] <<< RESPONSE: GET /Admin/AboutSection | Status: 200 | 8ms | Client: ::1
+2025-12-14 23:49:09.540 [INF] HTTP GET /Admin/AboutSection responded 200 in 13.6164 ms
+2025-12-14 23:49:09.547 [INF] <<< RESPONSE: GET /Admin/AboutSection | Status: 200 | 25ms | Client: ::1
+2025-12-14 23:49:13.222 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-14 23:49:13.228 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-14 23:49:13.234 [INF] About page visited.
+2025-12-14 23:49:13.246 [INF] <<< RESPONSE: GET /About | Status: 200 | 17ms | Client: ::1
+2025-12-14 23:49:13.248 [INF] HTTP GET /About responded 200 in 21.0014 ms
+2025-12-14 23:49:13.253 [INF] <<< RESPONSE: GET /About | Status: 200 | 30ms | Client: ::1
+2025-12-14 23:49:13.272 [INF] >>> REQUEST: GET /about-sections/af3a8364-bffc-4ff1-87c1-27b0fd7c8076.jpg | Client: ::1
+2025-12-14 23:49:13.273 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:49:13.276 [INF] HTTP GET /about-sections/af3a8364-bffc-4ff1-87c1-27b0fd7c8076.jpg responded 304 in 1.1193 ms
+2025-12-14 23:49:13.276 [INF] HTTP GET /js/site.js responded 304 in 0.1533 ms
+2025-12-14 23:49:13.280 [INF] <<< RESPONSE: GET /about-sections/af3a8364-bffc-4ff1-87c1-27b0fd7c8076.jpg | Status: 304 | 8ms | Client: ::1
+2025-12-14 23:49:13.285 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 11ms | Client: ::1
+2025-12-14 23:49:28.961 [INF] >>> REQUEST: GET /Admin/AboutSection/Edit/1005 | Client: ::1
+2025-12-14 23:49:28.966 [INF] >>> REQUEST: GET /Admin/AboutSection/Edit/1005 | Client: ::1
+2025-12-14 23:49:28.978 [INF] <<< RESPONSE: GET /Admin/AboutSection/Edit/1005 | Status: 200 | 11ms | Client: ::1
+2025-12-14 23:49:28.981 [INF] HTTP GET /Admin/AboutSection/Edit/1005 responded 200 in 16.9662 ms
+2025-12-14 23:49:28.986 [INF] <<< RESPONSE: GET /Admin/AboutSection/Edit/1005 | Status: 200 | 24ms | Client: ::1
+2025-12-14 23:49:51.799 [INF] >>> REQUEST: POST /Admin/AboutSection/Edit/1005 | Client: ::1
+2025-12-14 23:49:51.804 [INF] >>> REQUEST: POST /Admin/AboutSection/Edit/1005 | Client: ::1
+2025-12-14 23:49:51.893 [INF] <<< RESPONSE: POST /Admin/AboutSection/Edit/1005 | Status: 302 | 89ms | Client: ::1
+2025-12-14 23:49:51.895 [INF] HTTP POST /Admin/AboutSection/Edit/1005 responded 302 in 94.2246 ms
+2025-12-14 23:49:51.899 [INF] <<< RESPONSE: POST /Admin/AboutSection/Edit/1005 | Status: 302 | 100ms | Client: ::1
+2025-12-14 23:49:51.909 [INF] >>> REQUEST: GET /Admin/AboutSection | Client: ::1
+2025-12-14 23:49:51.911 [INF] >>> REQUEST: GET /Admin/AboutSection | Client: ::1
+2025-12-14 23:49:51.922 [INF] <<< RESPONSE: GET /Admin/AboutSection | Status: 200 | 10ms | Client: ::1
+2025-12-14 23:49:51.925 [INF] HTTP GET /Admin/AboutSection responded 200 in 13.6111 ms
+2025-12-14 23:49:51.929 [INF] <<< RESPONSE: GET /Admin/AboutSection | Status: 200 | 20ms | Client: ::1
+2025-12-14 23:49:51.943 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:49:51.946 [INF] HTTP GET /js/site.js responded 304 in 0.1833 ms
+2025-12-14 23:49:51.950 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 6ms | Client: ::1
+2025-12-14 23:49:54.674 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-14 23:49:54.678 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-14 23:49:54.681 [INF] About page visited.
+2025-12-14 23:49:54.694 [INF] <<< RESPONSE: GET /About | Status: 200 | 16ms | Client: ::1
+2025-12-14 23:49:54.696 [INF] HTTP GET /About responded 200 in 19.3297 ms
+2025-12-14 23:49:54.705 [INF] <<< RESPONSE: GET /About | Status: 200 | 30ms | Client: ::1
+2025-12-14 23:49:54.721 [INF] >>> REQUEST: GET /about-sections/e473c6c4-8eff-4a12-9e4e-bc950b39e481.jpg | Client: ::1
+2025-12-14 23:49:54.724 [INF] >>> REQUEST: GET /about-sections/af3a8364-bffc-4ff1-87c1-27b0fd7c8076.jpg | Client: ::1
+2025-12-14 23:49:54.727 [INF] HTTP GET /about-sections/af3a8364-bffc-4ff1-87c1-27b0fd7c8076.jpg responded 304 in 0.4159 ms
+2025-12-14 23:49:54.733 [INF] <<< RESPONSE: GET /about-sections/af3a8364-bffc-4ff1-87c1-27b0fd7c8076.jpg | Status: 304 | 9ms | Client: ::1
+2025-12-14 23:49:54.763 [INF] HTTP GET /about-sections/e473c6c4-8eff-4a12-9e4e-bc950b39e481.jpg responded 200 in 37.7216 ms
+2025-12-14 23:49:54.768 [INF] <<< RESPONSE: GET /about-sections/e473c6c4-8eff-4a12-9e4e-bc950b39e481.jpg | Status: 200 | 46ms | Client: ::1
+2025-12-14 23:50:13.772 [INF] >>> REQUEST: GET /About/Details | Client: ::1
+2025-12-14 23:50:13.776 [INF] >>> REQUEST: GET /About/Details | Client: ::1
+2025-12-14 23:50:13.818 [INF] <<< RESPONSE: GET /About/Details | Status: 200 | 41ms | Client: ::1
+2025-12-14 23:50:13.820 [INF] HTTP GET /About/Details responded 200 in 45.2267 ms
+2025-12-14 23:50:13.826 [INF] <<< RESPONSE: GET /About/Details | Status: 200 | 54ms | Client: ::1
+2025-12-14 23:50:13.841 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:50:13.842 [INF] HTTP GET /js/site.js responded 304 in 0.2497 ms
+2025-12-14 23:50:13.847 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 6ms | Client: ::1
+2025-12-14 23:50:17.043 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-14 23:50:17.049 [INF] >>> REQUEST: GET /About | Client: ::1
+2025-12-14 23:50:17.053 [INF] About page visited.
+2025-12-14 23:50:17.059 [INF] <<< RESPONSE: GET /About | Status: 200 | 10ms | Client: ::1
+2025-12-14 23:50:17.062 [INF] HTTP GET /About responded 200 in 14.7513 ms
+2025-12-14 23:50:17.069 [INF] <<< RESPONSE: GET /About | Status: 200 | 26ms | Client: ::1
+2025-12-14 23:50:17.089 [INF] >>> REQUEST: GET /about-sections/e473c6c4-8eff-4a12-9e4e-bc950b39e481.jpg | Client: ::1
+2025-12-14 23:50:17.092 [INF] HTTP GET /about-sections/e473c6c4-8eff-4a12-9e4e-bc950b39e481.jpg responded 304 in 0.3380 ms
+2025-12-14 23:50:17.093 [INF] >>> REQUEST: GET /about-sections/af3a8364-bffc-4ff1-87c1-27b0fd7c8076.jpg | Client: ::1
+2025-12-14 23:50:17.095 [INF] <<< RESPONSE: GET /about-sections/e473c6c4-8eff-4a12-9e4e-bc950b39e481.jpg | Status: 304 | 5ms | Client: ::1
+2025-12-14 23:50:17.097 [INF] HTTP GET /about-sections/af3a8364-bffc-4ff1-87c1-27b0fd7c8076.jpg responded 304 in 0.3876 ms
+2025-12-14 23:50:17.104 [INF] <<< RESPONSE: GET /about-sections/af3a8364-bffc-4ff1-87c1-27b0fd7c8076.jpg | Status: 304 | 11ms | Client: ::1
+2025-12-14 23:50:21.722 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:50:21.727 [INF] >>> REQUEST: GET /ProgramEvent | Client: ::1
+2025-12-14 23:50:21.738 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 11ms | Client: ::1
+2025-12-14 23:50:21.740 [INF] HTTP GET /ProgramEvent responded 200 in 16.2820 ms
+2025-12-14 23:50:21.745 [INF] <<< RESPONSE: GET /ProgramEvent | Status: 200 | 23ms | Client: ::1
+2025-12-14 23:50:23.061 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-14 23:50:23.067 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-14 23:50:23.084 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 16ms | Client: ::1
+2025-12-14 23:50:23.086 [INF] HTTP GET /PartnerCompany responded 200 in 20.4687 ms
+2025-12-14 23:50:23.089 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 28ms | Client: ::1
+2025-12-14 23:51:01.793 [INF] >>> REQUEST: GET /Admin/PartnerCompany | Client: ::1
+2025-12-14 23:51:01.799 [INF] >>> REQUEST: GET /Admin/PartnerCompany | Client: ::1
+2025-12-14 23:51:01.834 [INF] <<< RESPONSE: GET /Admin/PartnerCompany | Status: 200 | 35ms | Client: ::1
+2025-12-14 23:51:01.837 [INF] HTTP GET /Admin/PartnerCompany responded 200 in 41.3798 ms
+2025-12-14 23:51:01.842 [INF] <<< RESPONSE: GET /Admin/PartnerCompany | Status: 200 | 49ms | Client: ::1
+2025-12-14 23:51:01.873 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:51:01.876 [INF] HTTP GET /js/site.js responded 304 in 0.2348 ms
+2025-12-14 23:51:01.882 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 8ms | Client: ::1
+2025-12-14 23:51:04.045 [INF] >>> REQUEST: GET /Admin/PartnerCompany/Edit/19 | Client: ::1
+2025-12-14 23:51:04.050 [INF] >>> REQUEST: GET /Admin/PartnerCompany/Edit/19 | Client: ::1
+2025-12-14 23:51:04.107 [INF] <<< RESPONSE: GET /Admin/PartnerCompany/Edit/19 | Status: 200 | 56ms | Client: ::1
+2025-12-14 23:51:04.109 [INF] HTTP GET /Admin/PartnerCompany/Edit/19 responded 200 in 60.8017 ms
+2025-12-14 23:51:04.115 [INF] <<< RESPONSE: GET /Admin/PartnerCompany/Edit/19 | Status: 200 | 69ms | Client: ::1
+2025-12-14 23:51:06.482 [INF] >>> REQUEST: GET /Admin/PartnerCompany | Client: ::1
+2025-12-14 23:51:06.488 [INF] >>> REQUEST: GET /Admin/PartnerCompany | Client: ::1
+2025-12-14 23:51:06.496 [INF] <<< RESPONSE: GET /Admin/PartnerCompany | Status: 200 | 8ms | Client: ::1
+2025-12-14 23:51:06.499 [INF] HTTP GET /Admin/PartnerCompany responded 200 in 12.8468 ms
+2025-12-14 23:51:06.503 [INF] <<< RESPONSE: GET /Admin/PartnerCompany | Status: 200 | 21ms | Client: ::1
+2025-12-14 23:51:19.660 [INF] >>> REQUEST: GET /PartnerCompany/Details/21 | Client: ::1
+2025-12-14 23:51:19.666 [INF] >>> REQUEST: GET /PartnerCompany/Details/21 | Client: ::1
+2025-12-14 23:51:19.678 [INF] <<< RESPONSE: GET /PartnerCompany/Details/21 | Status: 200 | 12ms | Client: ::1
+2025-12-14 23:51:19.680 [INF] HTTP GET /PartnerCompany/Details/21 responded 200 in 15.7656 ms
+2025-12-14 23:51:19.687 [INF] <<< RESPONSE: GET /PartnerCompany/Details/21 | Status: 200 | 27ms | Client: ::1
+2025-12-14 23:51:19.707 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:51:19.710 [INF] HTTP GET /js/site.js responded 304 in 0.2349 ms
+2025-12-14 23:51:19.715 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 7ms | Client: ::1
+2025-12-14 23:51:24.029 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-14 23:51:24.033 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-14 23:51:24.039 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 6ms | Client: ::1
+2025-12-14 23:51:24.044 [INF] HTTP GET /PartnerCompany responded 200 in 11.7467 ms
+2025-12-14 23:51:24.050 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 21ms | Client: ::1
+2025-12-14 23:52:12.789 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-14 23:52:12.794 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-14 23:52:12.813 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 18ms | Client: ::1
+2025-12-14 23:52:12.815 [INF] HTTP GET /PartnerCompany responded 200 in 22.0540 ms
+2025-12-14 23:52:12.821 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 31ms | Client: ::1
+2025-12-14 23:52:14.530 [INF] >>> REQUEST: GET /PartnerCompany/Details/21 | Client: ::1
+2025-12-14 23:52:14.537 [INF] >>> REQUEST: GET /PartnerCompany/Details/21 | Client: ::1
+2025-12-14 23:52:14.560 [INF] <<< RESPONSE: GET /PartnerCompany/Details/21 | Status: 200 | 22ms | Client: ::1
+2025-12-14 23:52:14.562 [INF] HTTP GET /PartnerCompany/Details/21 responded 200 in 28.7765 ms
+2025-12-14 23:52:14.566 [INF] <<< RESPONSE: GET /PartnerCompany/Details/21 | Status: 200 | 36ms | Client: ::1
+2025-12-14 23:52:27.086 [INF] >>> REQUEST: GET /PartnerCompany/Details/21 | Client: ::1
+2025-12-14 23:52:27.093 [INF] >>> REQUEST: GET /PartnerCompany/Details/21 | Client: ::1
+2025-12-14 23:52:27.122 [INF] <<< RESPONSE: GET /PartnerCompany/Details/21 | Status: 200 | 29ms | Client: ::1
+2025-12-14 23:52:27.124 [INF] HTTP GET /PartnerCompany/Details/21 responded 200 in 35.7256 ms
+2025-12-14 23:52:27.131 [INF] <<< RESPONSE: GET /PartnerCompany/Details/21 | Status: 200 | 44ms | Client: ::1
+2025-12-14 23:52:27.149 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:52:27.151 [INF] HTTP GET /js/site.js responded 304 in 0.2569 ms
+2025-12-14 23:52:27.156 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 6ms | Client: ::1
+2025-12-14 23:52:40.001 [INF] >>> REQUEST: GET /PartnerCompany/Details/21 | Client: ::1
+2025-12-14 23:52:40.004 [INF] >>> REQUEST: GET /PartnerCompany/Details/21 | Client: ::1
+2025-12-14 23:52:40.039 [INF] <<< RESPONSE: GET /PartnerCompany/Details/21 | Status: 200 | 35ms | Client: ::1
+2025-12-14 23:52:40.041 [INF] HTTP GET /PartnerCompany/Details/21 responded 200 in 37.9454 ms
+2025-12-14 23:52:40.046 [INF] <<< RESPONSE: GET /PartnerCompany/Details/21 | Status: 200 | 44ms | Client: ::1
+2025-12-14 23:52:45.234 [INF] >>> REQUEST: GET /PartnerCompany/Details/21 | Client: ::1
+2025-12-14 23:52:45.239 [INF] >>> REQUEST: GET /PartnerCompany/Details/21 | Client: ::1
+2025-12-14 23:52:45.274 [INF] <<< RESPONSE: GET /PartnerCompany/Details/21 | Status: 200 | 35ms | Client: ::1
+2025-12-14 23:52:45.276 [INF] HTTP GET /PartnerCompany/Details/21 responded 200 in 39.5518 ms
+2025-12-14 23:52:45.284 [INF] <<< RESPONSE: GET /PartnerCompany/Details/21 | Status: 200 | 50ms | Client: ::1
+2025-12-14 23:52:50.505 [INF] >>> REQUEST: GET /PartnerCompany/Details/21 | Client: ::1
+2025-12-14 23:52:50.512 [INF] >>> REQUEST: GET /PartnerCompany/Details/21 | Client: ::1
+2025-12-14 23:52:50.544 [INF] <<< RESPONSE: GET /PartnerCompany/Details/21 | Status: 200 | 32ms | Client: ::1
+2025-12-14 23:52:50.546 [INF] HTTP GET /PartnerCompany/Details/21 responded 200 in 35.0706 ms
+2025-12-14 23:52:50.550 [INF] <<< RESPONSE: GET /PartnerCompany/Details/21 | Status: 200 | 44ms | Client: ::1
+2025-12-14 23:52:57.223 [INF] >>> REQUEST: GET /PartnerCompany/Details/21 | Client: ::1
+2025-12-14 23:52:57.229 [INF] >>> REQUEST: GET /PartnerCompany/Details/21 | Client: ::1
+2025-12-14 23:52:57.263 [INF] <<< RESPONSE: GET /PartnerCompany/Details/21 | Status: 200 | 34ms | Client: ::1
+2025-12-14 23:52:57.265 [INF] HTTP GET /PartnerCompany/Details/21 responded 200 in 38.0179 ms
+2025-12-14 23:52:57.271 [INF] <<< RESPONSE: GET /PartnerCompany/Details/21 | Status: 200 | 48ms | Client: ::1
+2025-12-14 23:53:03.465 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-14 23:53:03.471 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-14 23:53:03.487 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 16ms | Client: ::1
+2025-12-14 23:53:03.489 [INF] HTTP GET /PartnerCompany responded 200 in 22.1652 ms
+2025-12-14 23:53:03.493 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 28ms | Client: ::1
+2025-12-14 23:53:05.324 [INF] >>> REQUEST: GET /PartnerCompany/Details/19 | Client: ::1
+2025-12-14 23:53:05.330 [INF] >>> REQUEST: GET /PartnerCompany/Details/19 | Client: ::1
+2025-12-14 23:53:05.337 [INF] <<< RESPONSE: GET /PartnerCompany/Details/19 | Status: 200 | 7ms | Client: ::1
+2025-12-14 23:53:05.339 [INF] HTTP GET /PartnerCompany/Details/19 responded 200 in 12.3830 ms
+2025-12-14 23:53:05.344 [INF] <<< RESPONSE: GET /PartnerCompany/Details/19 | Status: 200 | 20ms | Client: ::1
+2025-12-14 23:53:07.523 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-14 23:53:07.528 [INF] >>> REQUEST: GET /PartnerCompany | Client: ::1
+2025-12-14 23:53:07.535 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 6ms | Client: ::1
+2025-12-14 23:53:07.538 [INF] HTTP GET /PartnerCompany responded 200 in 12.2110 ms
+2025-12-14 23:53:07.543 [INF] <<< RESPONSE: GET /PartnerCompany | Status: 200 | 20ms | Client: ::1
+2025-12-14 23:53:11.236 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:53:11.242 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:53:11.263 [INF] <<< RESPONSE: GET / | Status: 200 | 21ms | Client: ::1
+2025-12-14 23:53:11.266 [INF] HTTP GET / responded 200 in 25.4338 ms
+2025-12-14 23:53:11.270 [INF] <<< RESPONSE: GET / | Status: 200 | 33ms | Client: ::1
+2025-12-14 23:54:27.647 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-14 23:54:27.651 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-14 23:54:27.666 [INF] User Logout succesfull. email: 
+2025-12-14 23:54:27.670 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 19ms | Client: ::1
+2025-12-14 23:54:27.673 [INF] HTTP POST /Auth/Logout responded 302 in 22.9230 ms
+2025-12-14 23:54:27.678 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 30ms | Client: ::1
+2025-12-14 23:54:27.686 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:54:27.689 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:54:27.695 [INF] Login page visited.
+2025-12-14 23:54:27.702 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 12ms | Client: ::1
+2025-12-14 23:54:27.704 [INF] HTTP GET /Auth/Login responded 200 in 16.0288 ms
+2025-12-14 23:54:27.709 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 23ms | Client: ::1
+2025-12-14 23:54:27.726 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:54:27.730 [INF] HTTP GET /js/site.js responded 304 in 0.3449 ms
+2025-12-14 23:54:27.736 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 9ms | Client: ::1
+2025-12-14 23:54:34.032 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-14 23:54:34.037 [INF] >>> REQUEST: GET /Auth/Register | Client: ::1
+2025-12-14 23:54:34.047 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 9ms | Client: ::1
+2025-12-14 23:54:34.049 [INF] HTTP GET /Auth/Register responded 200 in 13.5352 ms
+2025-12-14 23:54:34.055 [INF] <<< RESPONSE: GET /Auth/Register | Status: 200 | 22ms | Client: ::1
+2025-12-14 23:54:36.044 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:54:36.049 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:54:36.053 [INF] Login page visited.
+2025-12-14 23:54:36.060 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 11ms | Client: ::1
+2025-12-14 23:54:36.062 [INF] HTTP GET /Auth/Login responded 200 in 13.4575 ms
+2025-12-14 23:54:36.066 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 21ms | Client: ::1
+2025-12-14 23:54:44.087 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-14 23:54:44.089 [INF] >>> REQUEST: POST /Auth/Login | Client: ::1
+2025-12-14 23:54:44.236 [INF] User Login Successful email: herren.gmi@gmail.com
+2025-12-14 23:54:44.239 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 150ms | Client: ::1
+2025-12-14 23:54:44.240 [INF] HTTP POST /Auth/Login responded 302 in 151.7959 ms
+2025-12-14 23:54:44.244 [INF] <<< RESPONSE: POST /Auth/Login | Status: 302 | 156ms | Client: ::1
+2025-12-14 23:54:44.257 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:54:44.259 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:54:44.275 [INF] <<< RESPONSE: GET / | Status: 200 | 16ms | Client: ::1
+2025-12-14 23:54:44.278 [INF] HTTP GET / responded 200 in 19.1242 ms
+2025-12-14 23:54:44.288 [INF] <<< RESPONSE: GET / | Status: 200 | 31ms | Client: ::1
+2025-12-14 23:56:01.201 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:56:01.204 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:56:01.310 [INF] <<< RESPONSE: GET / | Status: 200 | 105ms | Client: ::1
+2025-12-14 23:56:01.312 [INF] HTTP GET / responded 200 in 109.4904 ms
+2025-12-14 23:56:01.318 [INF] <<< RESPONSE: GET / | Status: 200 | 117ms | Client: ::1
+2025-12-14 23:56:01.333 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:56:01.336 [INF] HTTP GET /js/site.js responded 304 in 1.0486 ms
+2025-12-14 23:56:01.342 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 9ms | Client: ::1
+2025-12-14 23:56:02.115 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:56:02.119 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:56:02.130 [INF] <<< RESPONSE: GET / | Status: 200 | 11ms | Client: ::1
+2025-12-14 23:56:02.134 [INF] HTTP GET / responded 200 in 15.6567 ms
+2025-12-14 23:56:02.142 [INF] <<< RESPONSE: GET / | Status: 200 | 26ms | Client: ::1
+2025-12-14 23:56:02.175 [INF] >>> REQUEST: GET /js/site.js | Client: ::1
+2025-12-14 23:56:02.177 [INF] HTTP GET /js/site.js responded 304 in 0.2560 ms
+2025-12-14 23:56:02.183 [INF] <<< RESPONSE: GET /js/site.js | Status: 304 | 7ms | Client: ::1
+2025-12-14 23:56:04.074 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:56:04.078 [INF] >>> REQUEST: GET / | Client: ::1
+2025-12-14 23:56:04.088 [INF] <<< RESPONSE: GET / | Status: 200 | 9ms | Client: ::1
+2025-12-14 23:56:04.090 [INF] HTTP GET / responded 200 in 13.1626 ms
+2025-12-14 23:56:04.094 [INF] <<< RESPONSE: GET / | Status: 200 | 19ms | Client: ::1
+2025-12-14 23:56:06.275 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-14 23:56:06.282 [INF] >>> REQUEST: POST /Auth/Logout | Client: ::1
+2025-12-14 23:56:06.289 [INF] User Logout succesfull. email: 
+2025-12-14 23:56:06.291 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 9ms | Client: ::1
+2025-12-14 23:56:06.293 [INF] HTTP POST /Auth/Logout responded 302 in 13.0217 ms
+2025-12-14 23:56:06.297 [INF] <<< RESPONSE: POST /Auth/Logout | Status: 302 | 21ms | Client: ::1
+2025-12-14 23:56:06.305 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:56:06.310 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:56:06.315 [INF] Login page visited.
+2025-12-14 23:56:06.323 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 13ms | Client: ::1
+2025-12-14 23:56:06.325 [INF] HTTP GET /Auth/Login responded 200 in 17.8037 ms
+2025-12-14 23:56:06.332 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 27ms | Client: ::1
+2025-12-14 23:56:54.078 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:56:54.081 [INF] >>> REQUEST: GET /Auth/Login | Client: ::1
+2025-12-14 23:56:54.085 [INF] Login page visited.
+2025-12-14 23:56:54.168 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 87ms | Client: ::1
+2025-12-14 23:56:54.170 [INF] HTTP GET /Auth/Login responded 200 in 89.7873 ms
+2025-12-14 23:56:54.176 [INF] <<< RESPONSE: GET /Auth/Login | Status: 200 | 97ms | Client: ::1

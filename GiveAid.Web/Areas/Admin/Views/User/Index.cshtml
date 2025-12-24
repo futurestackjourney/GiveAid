@@ -1,0 +1,76 @@
+﻿@model IEnumerable<GiveAid.Domain.Models.ApplicationUser>
+@{
+    ViewData["Title"] = "Users";
+}
+
+    <h2>Users</h2>
+<div class="table-responsive">
+
+<table class="table table-bordered table-striped text-nowrap" style="width:100dvw;">
+    <thead class="">
+        <tr>
+            <th>Full Name</th>
+            <th>Email</th>
+            <th>Email Confirmed</th>
+            @* <th>Role</th> *@
+            <th>City</th>
+            <th>Country</th>
+            <th>Phone Number</th>
+            <th>Status</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var user in Model)
+        {
+            <tr>
+                <td>
+                    @user.FullName
+                    </td>
+                <td>@user.Email</td>
+                                <td>
+                    @if(user.EmailConfirmed)
+                    {
+                        <span class="badge bg-success">Confirmed</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-warning text-dark">Unconfirmed</span>
+                    }
+                </td>
+                @* <td>@user.UserName</td> *@
+                <td>@user.City</td>
+                <td>@user.Country</td>
+                <td>@user.PhoneNumber</td>
+                
+@* <td>
+    @{
+        var roles = await @UserManager.GetRolesAsync(user);
+        <text>@string.Join(", ", roles)</text>
+    }
+</td> *@
+                <td>
+                    @if(user.IsActive)
+                    {
+                        <span class="badge bg-success">Active</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-secondary">Inactive</span>
+                    }
+                </td>
+                <td>
+                    <div class="d-flex gap-3 justify-content-center">
+                    <a class="btn btn-sm btn-info" asp-action="Details" asp-route-id="@user.Id">Details</a>
+                    <a class="btn btn-sm btn-warning" asp-action="Edit" asp-route-id="@user.Id">Edit</a>
+                    </div>
+                    @* <form asp-action="Delete" asp-route-id="@user.Id" method="post" class="d-inline">
+                        <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('Are you sure?');">Delete</button>
+                    </form> *@
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+</div>

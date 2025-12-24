@@ -1,0 +1,177 @@
+﻿/* dashboard.css */
+
+/* CSS Variables — Theme #3: Nature & Peace */
+:root {
+    --primary-color: #1ABC9C; /* Turquoise */
+    --secondary-color: #16A085; /* Deep green */
+    --accent-color: #F39C12; /* Eco yellow */
+    --background-color: #ECF0F1; /* Soft grey */
+    --card-background: #FFFFFF;
+    --text-color: #2D3436; /* Charcoal */
+    --text-light: #7F8C8D; /* Soft grey text */
+
+    --sidebar-width: 250px;
+    --transition-speed: 0.3s;
+    --border-radius: 8px;
+    --box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    --card-green: #e8fff1;
+    --green-bg: #1abc9c;
+}
+
+/* Reset and global styles */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+/* Sidebar */
+.sidebar {
+    width: var(--sidebar-width);
+    background-color: var(--secondary-color); /* Deep Green */
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    transition: width var(--transition-speed);
+}
+
+    .sidebar a {
+        color: #fff;
+        text-decoration: none;
+        padding: 0.6rem 1.5rem;
+        display: block;
+        transition: background var(--transition-speed);
+    }
+
+        .sidebar a:hover {
+            background: linear-gradient(135deg, #1ABC9C, #16A085);
+            /*background-color: var(--primary-color);*/ /* Turquoise hover */
+            color: #fff;
+            border-radius: var(--border-radius);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: all 0.35s ease;
+        }
+
+/* Top Navbar */
+.navbar {
+    height: 60px;
+    width: calc(100% - var(--sidebar-width));
+    margin-left: var(--sidebar-width);
+    background-color: var(--card-background);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+    box-shadow: var(--box-shadow);
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Dashboard Content */
+.content {
+    margin-left: var(--sidebar-width);
+    margin-top: 60px;
+    padding: 2rem;
+}
+
+/* Cards */
+.card {
+    background-color: var(--card-background);
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    margin-bottom: 1.5rem;
+}
+
+/* Tables */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--card-background);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+}
+
+    .table th, .table td {
+        padding: 1rem;
+        text-align: left;
+        border-bottom: 1px solid #dfe6e9;
+    }
+
+    .table th {
+        background-color: var(--primary-color); /* Turquoise */
+        color: #fff;
+    }
+
+/* Buttons */
+.btn {
+    padding: 0.5rem 1rem;
+    border-radius: var(--border-radius);
+    border: none;
+    cursor: pointer;
+    transition: all var(--transition-speed);
+}
+
+.btn-primary {
+    background-color: var(--primary-color); /* Turquoise */
+    color: #fff;
+}
+
+    .btn-primary:hover {
+        background-color: var(--accent-color); /* Eco Yellow */
+    }
+
+.dashboard-card {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: all 0.35s ease;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 60px;
+    }
+    .navbar {
+        width: calc(100% - 60px);
+        margin-left: 60px;
+    }
+
+    .content {
+        margin-left: 60px;
+    }
+}
+
+/*Navbar*/
+
+#navbarClock {
+    font-size: 1.4rem;
+    color: #16A085;
+    letter-spacing: 0.5px;
+    font-weight: 500;
+}
+
+.nav-left {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-rigth{
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    gap: 10px;
+}
+.User-Name {
+    font-size: 1rem;
+    color: #2D3436;
+    text-transform: uppercase;
+}

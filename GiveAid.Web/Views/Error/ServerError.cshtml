@@ -1,0 +1,38 @@
+﻿@{
+    Layout = "_NewLayout";
+}
+<style>
+    .error-title{
+        color: #1ABC9C;
+        font-size:28px;
+        margin-bottom:4px;
+    }
+    .error-subtitle{
+        color:#000005;
+        font-size:14px;
+        margin-bottom:4px;
+    }
+    .error-code{
+        color: #1ABC5C;
+        font-size: 14px;
+        margin-bottom: 4px;
+    }
+
+</style>
+
+
+<div class="custom-container" style="height:100vh;">
+     <div class="text-center">
+        <div>
+            <img src="~/images/somethingwentwrong.png" width="340" alt="Alternate Text" />
+        </div>
+            <h1 class="error-title">Something went wrong</h1>
+            <p class="error-subtitle">An unexpected error occurred. Please try again later.</p>
+            <p class="error-code">
+            Error Code: <span>@(ViewBag.StatusCode ?? 500)</span>
+        </p>
+            <a asp-area="" asp-controller="Auth" asp-action="Login" class="btn-small btn-pri">
+                Back to Home
+            </a>
+    </div>
+</div>

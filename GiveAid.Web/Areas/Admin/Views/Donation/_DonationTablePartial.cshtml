@@ -1,0 +1,25 @@
+﻿@model GiveAid.Application.DTOs.AdminDonationFilter
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Donated At</th>
+            <th>User</th>
+            <th>Cause</th>
+            <th>Amount</th>
+            <th>Transaction</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var d in Model.Donations)
+        {
+            <tr>
+                <td>@d.DonatedAt.ToString("yyyy-MM-dd")</td>
+                <td>@d.UserName</td>
+                <td>@d.CauseName</td>
+                <td>@d.Amount.ToString("C")</td>
+                <td>@d.TransactionId</td>
+            </tr>
+        }
+    </tbody>
+</table>

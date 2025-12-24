@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\Dot Net Core\\MVC CORE\\GiveAid\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{965FF0B7-9DCB-4995-8DF5-57F1ED7C735C}|GiveAid.Web\\GiveAid.Web.csproj|d:\\projects\\dot net core\\mvc core\\giveaid\\giveaid.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{965FF0B7-9DCB-4995-8DF5-57F1ED7C735C}|GiveAid.Web\\GiveAid.Web.csproj|solutionrelative:giveaid.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{965FF0B7-9DCB-4995-8DF5-57F1ED7C735C}|GiveAid.Web\\GiveAid.Web.csproj|d:\\projects\\dot net core\\mvc core\\giveaid\\giveaid.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{965FF0B7-9DCB-4995-8DF5-57F1ED7C735C}|GiveAid.Web\\GiveAid.Web.csproj|solutionrelative:giveaid.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{965FF0B7-9DCB-4995-8DF5-57F1ED7C735C}|GiveAid.Web\\GiveAid.Web.csproj|d:\\projects\\dot net core\\mvc core\\giveaid\\giveaid.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{965FF0B7-9DCB-4995-8DF5-57F1ED7C735C}|GiveAid.Web\\GiveAid.Web.csproj|solutionrelative:giveaid.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Projects\\Dot Net Core\\MVC CORE\\GiveAid\\GiveAid.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "GiveAid.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Projects\\Dot Net Core\\MVC CORE\\GiveAid\\GiveAid.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "GiveAid.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T11:31:43.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\Projects\\Dot Net Core\\MVC CORE\\GiveAid\\GiveAid.Web\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "GiveAid.Web\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\Projects\\Dot Net Core\\MVC CORE\\GiveAid\\GiveAid.Web\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "GiveAid.Web\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAIUIAAAAAAAAAAAgwJkIAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-21T11:30:30.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Projects\\Dot Net Core\\MVC CORE\\GiveAid\\GiveAid.Web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "GiveAid.Web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Projects\\Dot Net Core\\MVC CORE\\GiveAid\\GiveAid.Web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "GiveAid.Web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T11:26:08.382Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
